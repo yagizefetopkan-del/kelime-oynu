@@ -1,0 +1,274 @@
+# En çok kullanılan İngilizce kalıplar — bu proje için yazılmıştır.
+# Biçim: kalıp|tür|Türkçe|seviye|örnek cümle (kalıbı aynen içerir)|cümlenin Türkçesi|yaygın yanlışlar (; ile, isteğe bağlı)
+# Tür: c = collocation (kelime ortaklığı), p = phrasal verb, e = edatlı kalıp, s = cümle kalıbı
+make a decision|c|karar vermek|B1|We have to make a decision before Friday.|Cuma'dan önce bir karar vermeliyiz.|do a decision;give a decision;put a decision
+make friends|c|arkadaş edinmek|A2|It is easy to make friends at a new school.|Yeni bir okulda arkadaş edinmek kolaydır.|do friends;take friends;get friends
+make money|c|para kazanmak|A2|He wants to make money with his blog.|Bloğuyla para kazanmak istiyor.|do money;take money;build money
+make a noise|c|gürültü yapmak|A2|Please don't make a noise in the library.|Lütfen kütüphanede gürültü yapma.|do a noise;give a noise;take a noise
+make progress|c|ilerleme kaydetmek|B1|You make progress when you practise every day.|Her gün pratik yaptığında ilerleme kaydedersin.|do progress;take progress;give progress
+make an effort|c|çaba göstermek|B1|Try to make an effort to speak English in class.|Derste İngilizce konuşmak için çaba göster.|do an effort;give an effort;put an effort
+make sure|c|emin olmak|A2|Make sure you lock the door.|Kapıyı kilitlediğinden emin ol.|do sure;get sure;take sure
+make a phone call|c|telefon etmek|A2|I need to make a phone call.|Bir telefon etmem gerekiyor.|do a phone call;give a phone call;put a phone call
+make an appointment|c|randevu almak|B1|I want to make an appointment with the dentist.|Dişçiden randevu almak istiyorum.|take an appointment;do an appointment;give an appointment
+make a list|c|liste yapmak|A1|Let's make a list before we go shopping.|Alışverişe gitmeden önce bir liste yapalım.|do a list;take a list;build a list
+make a mistake|c|hata yapmak|A2|Everyone can make a mistake.|Herkes hata yapabilir.|do a mistake;take a mistake;have a mistake
+make a plan|c|plan yapmak|A2|Let's make a plan for the weekend.|Hafta sonu için bir plan yapalım.|do a plan;take a plan;give a plan
+make a suggestion|c|öneride bulunmak|B1|Can I make a suggestion?|Bir öneride bulunabilir miyim?|do a suggestion;give a suggestion;say a suggestion
+do the shopping|c|alışveriş yapmak|A2|I usually do the shopping on Saturdays.|Genellikle cumartesileri alışveriş yaparım.|make the shopping;take the shopping;have the shopping
+do the washing-up|c|bulaşık yıkamak|A2|Can you do the washing-up after dinner?|Akşam yemeğinden sonra bulaşıkları yıkayabilir misin?|make the washing-up;take the washing-up;have the washing-up
+do your best|c|elinden geleni yapmak|A2|Just do your best in the exam.|Sınavda sadece elinden gelenin en iyisini yap.|make your best;take your best;have your best
+do business|c|iş yapmak|B1|We do business with companies in Germany.|Almanya'daki şirketlerle iş yapıyoruz.|make business;take business;give business
+do research|c|araştırma yapmak|B1|Students do research for their projects.|Öğrenciler projeleri için araştırma yapar.|make research;take research;have research
+do exercise|c|egzersiz yapmak|A2|I do exercise three times a week.|Haftada üç kez egzersiz yaparım.|make exercise;play exercise;have exercise
+do homework|c|ödev yapmak|A1|I do homework after dinner.|Akşam yemeğinden sonra ödev yaparım.|make homework;take homework;play homework
+do the housework|c|ev işi yapmak|A2|We do the housework together on Sundays.|Pazar günleri ev işlerini birlikte yaparız.|make the housework;take the housework;have the housework
+take a break|c|mola vermek|A2|Let's take a break for ten minutes.|On dakika mola verelim.|make a break;give a break;do a break
+take a seat|c|oturmak, yer almak|A2|Please take a seat and wait.|Lütfen oturun ve bekleyin.|make a seat;do a seat;put a seat
+take care of|c|bakmak, ilgilenmek|A2|Who will take care of your cat?|Kedine kim bakacak?|make care of;do care of;have care of
+take part in|c|katılmak|B1|Many students take part in the competition.|Birçok öğrenci yarışmaya katılır.|take part on;take part at;make part in
+take place|c|gerçekleşmek, yer almak|B1|The concert will take place in the park.|Konser parkta gerçekleşecek.|make place;have place;do place
+take advantage of|c|-den yararlanmak|B2|You should take advantage of this offer.|Bu tekliften yararlanmalısın.|make advantage of;take advantage from;get advantage of
+take responsibility for|c|sorumluluk almak|B2|Leaders must take responsibility for their decisions.|Liderler kararlarının sorumluluğunu almalıdır.|make responsibility for;take responsibility of;give responsibility for
+take a risk|c|risk almak|B1|Sometimes you have to take a risk.|Bazen risk alman gerekir.|make a risk;do a risk;give a risk
+take notes|c|not almak|A2|I always take notes in class.|Derste hep not alırım.|do notes;give notes;put notes
+take an exam|c|sınava girmek|A2|I will take an exam next week.|Gelecek hafta bir sınava gireceğim.|enter an exam;make an exam;join an exam
+take medicine|c|ilaç almak|A2|You should take medicine for your cough.|Öksürüğün için ilaç almalısın.|drink medicine;eat medicine;make medicine
+take a photo|c|fotoğraf çekmek|A1|Can you take a photo of us?|Bizim bir fotoğrafımızı çekebilir misin?|pull a photo;draw a photo;do a photo
+take a shower|c|duş almak|A1|I take a shower every morning.|Her sabah duş alırım.|make a shower;do a shower;get a shower
+have a good time|c|iyi vakit geçirmek|A1|I hope you have a good time at the party.|Umarım partide iyi vakit geçirirsin.|make a good time;do a good time;pass a good time
+have breakfast|c|kahvaltı yapmak|A1|I have breakfast at seven.|Saat yedide kahvaltı yaparım.|do breakfast;drink breakfast;play breakfast
+have fun|c|eğlenmek|A1|We always have fun at the beach.|Plajda hep eğleniriz.|do fun;take fun;get fun
+have a look|c|bakmak, göz atmak|A2|Can I have a look at your photos?|Fotoğraflarına bir göz atabilir miyim?|make a look;do a look;give a look
+have a rest|c|dinlenmek|A2|You look tired, have a rest.|Yorgun görünüyorsun, biraz dinlen.|make a rest;do a rest;give a rest
+have a party|c|parti vermek|A1|We want to have a party on Saturday.|Cumartesi parti vermek istiyoruz.|do a party;give a party;take a party
+pay a visit|c|ziyaret etmek|B1|We will pay a visit to our grandparents.|Büyükanne ve büyükbabamızı ziyaret edeceğiz.|do a visit;give a visit;take a visit
+pay attention|c|dikkat etmek|A2|Please pay attention in class.|Lütfen derste dikkat et.|give attention;make attention;do attention
+pay a compliment|c|iltifat etmek|B2|He likes to pay a compliment to everyone.|Herkese iltifat etmeyi sever.|make a compliment;do a compliment;say a compliment
+keep a secret|c|sır tutmak|A2|Can you keep a secret?|Sır tutabilir misin?|hold a secret;save a secret;protect a secret
+keep in touch|c|iletişimde kalmak|B1|Let's keep in touch after school.|Okuldan sonra iletişimde kalalım.|
+keep calm|c|sakin kalmak|A2|Try to keep calm during the test.|Sınav sırasında sakin kalmaya çalış.|
+keep a promise|c|sözünü tutmak|B1|I always keep a promise.|Sözümü her zaman tutarım.|hold a promise;catch a promise;take a promise
+break a promise|c|sözünü bozmak|B1|Never break a promise to a friend.|Bir arkadaşına verdiğin sözü asla bozma.|crack a promise;tear a promise;lose a promise
+break the rules|c|kuralları çiğnemek|B1|Players who break the rules must leave.|Kuralları çiğneyen oyuncular ayrılmalıdır.|crush the rules;cut the rules;tear the rules
+break the law|c|yasayı çiğnemek|B1|It is wrong to break the law.|Yasayı çiğnemek yanlıştır.|crush the law;cut the law;tear the law
+lose weight|c|kilo vermek|A2|He wants to lose weight before summer.|Yazdan önce kilo vermek istiyor.|give weight;throw weight;make weight
+gain weight|c|kilo almak|B1|It is easy to gain weight in winter.|Kışın kilo almak kolaydır.|take weight;buy weight;get weight
+tell the truth|c|doğruyu söylemek|A2|Please tell the truth.|Lütfen doğruyu söyle.|say the truth;talk the truth;give the truth
+tell a lie|c|yalan söylemek|A2|It is wrong to tell a lie.|Yalan söylemek yanlıştır.|say a lie;speak a lie;talk a lie
+tell a story|c|hikâye anlatmak|A1|My grandfather likes to tell a story every night.|Büyükbabam her gece hikâye anlatmayı sever.|say a story;speak a story;talk a story
+say goodbye|c|veda etmek|A1|It's time to say goodbye.|Veda etme zamanı.|tell goodbye;speak goodbye;talk goodbye
+go shopping|c|alışverişe gitmek|A1|Let's go shopping on Sunday.|Pazar günü alışverişe gidelim.|go to shopping;go for shopping;do to shopping
+go home|c|eve gitmek|A1|I want to go home now.|Şimdi eve gitmek istiyorum.|go to home;go at home;go in home
+go abroad|c|yurt dışına gitmek|A2|She wants to go abroad next year.|Gelecek yıl yurt dışına gitmek istiyor.|go to abroad;go in abroad;go at abroad
+go to bed|c|yatmak|A1|I go to bed at eleven.|Saat on birde yatarım.|go to the bed;go in bed;go at bed
+catch the bus|c|otobüse yetişmek|A2|I run every morning to catch the bus.|Otobüse yetişmek için her sabah koşarım.|
+miss the bus|c|otobüsü kaçırmak|A2|Hurry up or you will miss the bus.|Acele et yoksa otobüsü kaçıracaksın.|lose the bus;escape the bus;run the bus
+catch a cold|c|üşütmek|B1|Wear a coat or you'll catch a cold.|Mont giy yoksa üşüteceksin.|take a cold;hold a cold;make a cold
+strong coffee|c|sert kahve|B1|I need a cup of strong coffee.|Bir fincan sert kahveye ihtiyacım var.|hard coffee;powerful coffee;heavy coffee
+heavy rain|c|şiddetli yağmur|B1|Heavy rain is expected tonight.|Bu gece şiddetli yağmur bekleniyor.|strong rain;big rain;fat rain
+heavy traffic|c|yoğun trafik|B1|We were late because of heavy traffic.|Yoğun trafik yüzünden geç kaldık.|strong traffic;thick traffic;crowded traffic
+high price|c|yüksek fiyat|B1|We paid a high price for the tickets.|Biletler için yüksek bir fiyat ödedik.|tall price;long price;upper price
+best friend|c|en iyi arkadaş|A1|My best friend lives next door.|En iyi arkadaşım yan evde oturuyor.|
+fast food|c|hazır yemek|A1|I don't eat fast food very often.|Çok sık hazır yemek yemem.|
+common sense|c|sağduyu|B2|It's just common sense to wear a seatbelt.|Emniyet kemeri takmak sadece sağduyu meselesi.|
+save time|c|zaman kazanmak|B1|Taking the train will save time.|Trenle gitmek zaman kazandıracak.|win time;earn time;collect time
+waste time|c|vakit kaybetmek|B1|Don't waste time on your phone.|Telefonunda vakit kaybetme.|
+spend time|c|vakit geçirmek|A2|I like to spend time with my family.|Ailemle vakit geçirmeyi severim.|
+run a business|c|işletme yönetmek|B2|My aunt wants to run a business from home.|Teyzem evden bir işletme yönetmek istiyor.|
+meet a deadline|c|teslim tarihine yetişmek|B2|We worked all night to meet a deadline.|Teslim tarihine yetişmek için bütün gece çalıştık.|
+reach a conclusion|c|bir sonuca varmak|B2|The committee failed to reach a conclusion.|Komite bir sonuca varamadı.|arrive a conclusion;get a conclusion;make a conclusion
+raise awareness|c|farkındalık artırmak|B2|The campaign aims to raise awareness of climate change.|Kampanya iklim değişikliği konusunda farkındalık artırmayı amaçlıyor.|rise awareness;grow awareness;lift awareness
+pose a threat|c|tehdit oluşturmak|C1|Plastic waste can pose a threat to marine life.|Plastik atıklar deniz canlıları için tehdit oluşturabilir.|do a threat;put a threat;give a threat
+draw attention to|c|-e dikkat çekmek|C1|The report aims to draw attention to child poverty.|Rapor çocuk yoksulluğuna dikkat çekmeyi amaçlıyor.|pull attention to;take attention to;make attention to
+play a role|c|rol oynamak|B2|Parents play a role in their children's education.|Ebeveynler çocuklarının eğitiminde rol oynar.|
+bear in mind|c|aklında tutmak|C1|Bear in mind that the shop closes early today.|Dükkânın bugün erken kapandığını aklında tut.|carry in mind;hold in mind;keep on mind
+make ends meet|c|geçinmek, iki yakasını bir araya getirmek|C1|Many families struggle to make ends meet.|Birçok aile geçinmekte zorlanıyor.|
+fall in love|c|âşık olmak|A2|They fall in love in the first chapter of the book.|Kitabın ilk bölümünde birbirlerine âşık oluyorlar.|fall on love;drop in love;go in love
+get married|c|evlenmek|A2|My sister will get married in June.|Kız kardeşim haziranda evlenecek.|do married;make married;take married
+get lost|c|kaybolmak|A2|It is easy to get lost in this city.|Bu şehirde kaybolmak kolay.|go lost;make lost;be lose
+get ready|c|hazırlanmak|A1|I need ten minutes to get ready.|Hazırlanmak için on dakikaya ihtiyacım var.|make ready;do ready;take ready
+change your mind|c|fikrini değiştirmek|B1|It's not too late to change your mind.|Fikrini değiştirmek için çok geç değil.|turn your mind;swap your mind;move your mind
+give advice|c|tavsiye vermek|B1|My teacher likes to give advice about exams.|Öğretmenim sınavlar hakkında tavsiye vermeyi sever.|make advice;do advice;say advice
+ask a question|c|soru sormak|A1|Can I ask a question?|Bir soru sorabilir miyim?|make a question;do a question;say a question
+answer the phone|c|telefonu açmak|A2|Can you answer the phone, please?|Telefonu açabilir misin lütfen?|open the phone;turn the phone;start the phone
+turn on the light|c|ışığı açmak|A1|Please turn on the light.|Lütfen ışığı aç.|open the light;start the light;fire the light
+turn off the TV|c|televizyonu kapatmak|A1|Turn off the TV and go to bed.|Televizyonu kapat ve yatağa git.|close the TV;shut the TV;end the TV
+wake up|p|uyanmak|A1|I wake up at seven every day.|Her gün yedide uyanırım.|
+get up|p|kalkmak (yataktan)|A1|I get up early on Mondays.|Pazartesileri erken kalkarım.|
+sit down|p|oturmak|A1|Please sit down here.|Lütfen buraya otur.|
+stand up|p|ayağa kalkmak|A1|Stand up when the teacher comes in.|Öğretmen girince ayağa kalk.|
+put on|p|giymek|A1|Put on your coat, it's cold.|Montunu giy, hava soğuk.|
+take off|p|çıkarmak (giysi); havalanmak|A2|Please take off your shoes inside.|Lütfen içeride ayakkabılarını çıkar.|
+try on|p|üstünde denemek|A2|Can I try on this jacket?|Bu ceketi deneyebilir miyim?|
+look after|p|bakmak, ilgilenmek|A2|I look after my little brother after school.|Okuldan sonra küçük kardeşime bakarım.|
+look up|p|(sözlükte) bakmak|A2|Look up the new words in a dictionary.|Yeni kelimelere sözlükten bak.|
+look for|p|aramak|A1|I'm looking for my keys, can you look for them too?|Anahtarlarımı arıyorum, sen de arar mısın?|
+look forward to|p|dört gözle beklemek|B1|I look forward to the summer holiday.|Yaz tatilini dört gözle bekliyorum.|
+find out|p|öğrenmek, ortaya çıkarmak|A2|I want to find out the truth.|Gerçeği öğrenmek istiyorum.|
+give up|p|vazgeçmek, bırakmak|B1|Don't give up so easily.|Bu kadar kolay vazgeçme.|
+turn down|p|reddetmek; sesini kısmak|B1|Please turn down the music.|Lütfen müziğin sesini kıs.|
+turn up|p|sesini açmak; gelmek|B1|Can you turn up the radio?|Radyonun sesini açar mısın?|
+fill in|p|doldurmak (form)|A2|Please fill in this form.|Lütfen bu formu doldur.|
+pick up|p|almak (birini), yerden almak|A2|I will pick up the kids at five.|Çocukları beşte alacağım.|
+drop off|p|bırakmak (birini bir yere)|B1|Can you drop off the kids at school?|Çocukları okula bırakabilir misin?|
+get on|p|binmek (otobüs, tren)|A2|We get on the bus at the next stop.|Bir sonraki durakta otobüse biniyoruz.|
+get off|p|inmek (otobüs, tren)|A2|You get off the train at the last station.|Trenden son istasyonda inersin.|
+check in|p|giriş yapmak (otel, havalimanı)|A2|We can check in at two o'clock.|Saat ikide giriş yapabiliriz.|
+grow up|p|büyümek|A2|I want to be a pilot when I grow up.|Büyüyünce pilot olmak istiyorum.|
+run out of|p|-i bitmek, tükenmek|B1|We always run out of milk on Fridays.|Cuma günleri sütümüz hep bitiyor.|
+get along with|p|ile iyi geçinmek|B1|I get along with my new classmates.|Yeni sınıf arkadaşlarımla iyi geçiniyorum.|
+break down|p|bozulmak (araç, makine)|B1|Old cars often break down.|Eski arabalar sık sık bozulur.|
+call back|p|geri aramak|A2|I'll call back in ten minutes.|On dakika sonra geri arayacağım.|
+give back|p|geri vermek|A2|Please give back my book tomorrow.|Lütfen kitabımı yarın geri ver.|
+go out|p|dışarı çıkmak|A1|Do you want to go out tonight?|Bu akşam dışarı çıkmak ister misin?|
+come back|p|geri gelmek|A1|When will you come back?|Ne zaman geri geleceksin?|
+hurry up|p|acele etmek|A2|Hurry up, the film starts soon.|Acele et, film birazdan başlıyor.|
+calm down|p|sakinleşmek|B1|Calm down and tell me what happened.|Sakinleş ve bana ne olduğunu anlat.|
+cheer up|p|neşelenmek|B1|Cheer up, it's not the end of the world.|Neşelen, dünyanın sonu değil.|
+set off|p|yola çıkmak|B1|We set off early to avoid the traffic.|Trafiğe takılmamak için erken yola çıkıyoruz.|
+show off|p|hava atmak|B1|He likes to show off his new phone.|Yeni telefonuyla hava atmayı sever.|
+take up|p|(hobiye) başlamak|B1|I want to take up yoga this year.|Bu yıl yogaya başlamak istiyorum.|
+work out|p|spor yapmak; çözmek|B1|I work out at the gym after work.|İşten sonra spor salonunda antrenman yaparım.|
+figure out|p|anlamak, çözmek|B1|I can't figure out this puzzle.|Bu bulmacayı çözemiyorum.|
+look into|p|incelemek, araştırmak|B2|The police will look into the case.|Polis davayı inceleyecek.|
+bring up|p|(konu) açmak; yetiştirmek|B2|Don't bring up politics at dinner.|Akşam yemeğinde siyaset konusunu açma.|
+cut down on|p|azaltmak|B2|I'm trying to cut down on sugar.|Şekeri azaltmaya çalışıyorum.|
+deal with|p|ile başa çıkmak, ilgilenmek|B1|I don't know how to deal with stress.|Stresle nasıl başa çıkacağımı bilmiyorum.|
+end up|p|sonunda … olmak|B2|If you don't plan, you'll end up stressed.|Plan yapmazsan sonunda stresli olursun.|
+get over|p|atlatmak|B2|It took weeks to get over the flu.|Gribi atlatmak haftalar sürdü.|
+go through|p|(zor dönem) geçirmek|B2|Many people go through hard times.|Birçok insan zor zamanlardan geçer.|
+hold on|p|beklemek (telefonda)|B1|Hold on, I'll get my pen.|Bekle, kalemimi alayım.|
+keep up with|p|ayak uydurmak|B2|It's hard to keep up with new technology.|Yeni teknolojiye ayak uydurmak zor.|
+let down|p|hayal kırıklığına uğratmak|B2|Please don't let down your team.|Lütfen takımını hayal kırıklığına uğratma.|
+look down on|p|küçümsemek|B2|You shouldn't look down on other people.|Başka insanları küçümsememelisin.|
+make up|p|uydurmak; barışmak|B2|Don't make up excuses.|Bahane uydurma.|
+put up with|p|katlanmak|B2|I can't put up with this noise any more.|Bu gürültüye artık katlanamıyorum.|
+put off|p|ertelemek|B1|Stop trying to put off your homework.|Ödevini ertelemeye çalışmayı bırak.|
+set up|p|kurmak (şirket, sistem)|B1|She wants to set up her own company.|Kendi şirketini kurmak istiyor.|
+carry out|p|yürütmek, gerçekleştirmek|B2|The scientists will carry out an experiment.|Bilim insanları bir deney gerçekleştirecek.|
+come up with|p|(fikir) bulmak|B1|We need to come up with a new idea.|Yeni bir fikir bulmamız lazım.|
+point out|p|belirtmek, dikkat çekmek|B2|I want to point out a mistake in the report.|Rapordaki bir hataya dikkat çekmek istiyorum.|
+turn out|p|… olduğu ortaya çıkmak|B2|Things often turn out better than we expect.|İşler çoğu zaman beklediğimizden iyi çıkar.|
+rule out|p|olasılık dışı bırakmak|C1|We cannot rule out the possibility of rain.|Yağmur olasılığını göz ardı edemeyiz.|
+set out|p|ortaya koymak|C1|The report will set out the main goals.|Rapor ana hedefleri ortaya koyacak.|
+account for|p|açıklamak; oluşturmak (oran)|C1|Young people account for 40% of users.|Gençler kullanıcıların %40'ını oluşturuyor.|
+phase out|p|aşamalı olarak kaldırmak|C1|The city plans to phase out diesel buses.|Şehir dizel otobüsleri aşamalı olarak kaldırmayı planlıyor.|
+bring about|p|yol açmak, neden olmak|C1|New laws can bring about real change.|Yeni yasalar gerçek bir değişime yol açabilir.|
+call off|p|iptal etmek|B2|They had to call off the match because of rain.|Yağmur yüzünden maçı iptal etmek zorunda kaldılar.|
+come across|p|rastlamak|B2|I often come across old photos at home.|Evde sık sık eski fotoğraflara rastlarım.|
+run into|p|tesadüfen karşılaşmak|B2|I sometimes run into my teacher at the market.|Bazen pazarda öğretmenimle karşılaşıyorum.|
+break up|p|ayrılmak (sevgililer)|B1|Many couples break up after the holidays.|Birçok çift tatillerden sonra ayrılır.|
+fall behind|p|geride kalmak|B2|If you miss classes, you will fall behind.|Dersleri kaçırırsan geride kalırsın.|
+carry on|p|devam etmek|B1|Carry on reading, please.|Lütfen okumaya devam et.|
+take over|p|devralmak|B2|A big company wants to take over our firm.|Büyük bir şirket firmamızı devralmak istiyor.|
+wait for|e|beklemek|A1|I wait for the bus every morning.|Her sabah otobüsü beklerim.|wait to;wait from;wait with
+look at|e|-e bakmak|A1|Look at this picture!|Şu resme bak!|look to;look from;look with
+listen to|e|dinlemek|A1|I listen to music on the bus.|Otobüste müzik dinlerim.|listen at;listen on;listen from
+belong to|e|-e ait olmak|A2|This bag doesn't belong to me.|Bu çanta bana ait değil.|belong at;belong for;belong from
+talk about|e|hakkında konuşmak|A1|Let's talk about your holiday.|Tatilin hakkında konuşalım.|talk for;talk at;talk from
+think about|e|hakkında düşünmek|A2|I often think about my future.|Sık sık geleceğimi düşünürüm.|think at;think for;think to
+worry about|e|için endişelenmek|A2|Don't worry about the exam.|Sınav için endişelenme.|worry from;worry at;worry with
+agree with|e|-e katılmak (fikir)|A2|I agree with you.|Sana katılıyorum.|agree at;agree from;agree of
+apologise for|e|için özür dilemek|B1|I want to apologise for being late.|Geç kaldığım için özür dilemek istiyorum.|apologise of;apologise from;apologise at
+ask for|e|istemek, talep etmek|A2|You can ask for help at any time.|İstediğin zaman yardım isteyebilirsin.|ask to;ask from;ask at
+pay for|e|-in parasını ödemek|A2|Who will pay for the tickets?|Biletleri kim ödeyecek?|pay to;pay from;pay at
+laugh at|e|-e gülmek|A2|Don't laugh at his mistakes.|Onun hatalarına gülme.|laugh to;laugh on;laugh from
+proud of|e|-den gurur duyan|A2|My parents are proud of me.|Ailem benimle gurur duyuyor.|proud with;proud from;proud on
+tired of|e|-den bıkmış|B1|I'm tired of waiting.|Beklemekten bıktım.|tired with;tired at;tired on
+famous for|e|ile ünlü|A2|This city is famous for its food.|Bu şehir yemekleriyle ünlüdür.|famous with;famous of;famous from
+full of|e|ile dolu|A2|The room is full of books.|Oda kitaplarla dolu.|full with;full from;full in
+good at|e|-de iyi|A2|She is good at maths.|Matematikte iyidir.|good on;good of;good from
+bad at|e|-de kötü|A2|I'm bad at drawing.|Resim çizmede kötüyüm.|bad on;bad of;bad from
+interested in|e|-e ilgi duyan|A2|I'm interested in history.|Tarihe ilgi duyuyorum.|interested on;interested at;interested about
+afraid of|e|-den korkan|A2|My brother is afraid of dogs.|Kardeşim köpeklerden korkar.|afraid from;afraid at;afraid with
+keen on|e|-e meraklı|B1|My brother is keen on football.|Kardeşim futbola meraklı.|keen in;keen at;keen for
+fond of|e|-e düşkün|B1|She is fond of animals.|Hayvanlara düşkündür.|fond with;fond to;fond on
+capable of|e|-ebilecek kapasitede|B2|He is capable of winning the race.|Yarışı kazanabilecek kapasitede.|capable to;capable for;capable at
+aware of|e|-in farkında|B1|Are you aware of the risks?|Risklerin farkında mısın?|aware for;aware with;aware on
+different from|e|-den farklı|A2|My new school is different from my old one.|Yeni okulum eskisinden farklı.|different of;different as;different with
+similar to|e|-e benzer|B1|Your phone is similar to mine.|Telefonun benimkine benziyor.|similar with;similar as;similar from
+depend on|e|-e bağlı olmak|B1|It may depend on the weather.|Havaya bağlı olabilir.|depend to;depend from;depend at
+rely on|e|-e güvenmek|B2|You can rely on me.|Bana güvenebilirsin.|rely to;rely at;rely from
+married to|e|ile evli|B1|She is married to a doctor.|Bir doktorla evli.|married with;married by;married at
+responsible for|e|-den sorumlu|B1|Who is responsible for this project?|Bu projeden kim sorumlu?|responsible of;responsible from;responsible on
+succeed in|e|-de başarılı olmak|B2|She wants to succeed in business.|İş dünyasında başarılı olmak istiyor.|succeed on;succeed to;succeed for
+insist on|e|-de ısrar etmek|B2|They insist on paying for dinner.|Akşam yemeğini ödemekte ısrar ediyorlar.|insist to;insist for;insist at
+concentrate on|e|-e odaklanmak|B1|I can't concentrate on my work.|İşime odaklanamıyorum.|concentrate to;concentrate in;concentrate at
+focus on|e|-e odaklanmak|B1|Let's focus on the main problem.|Asıl soruna odaklanalım.|focus to;focus at;focus in
+believe in|e|-e inanmak|B1|Do you believe in ghosts?|Hayaletlere inanır mısın?|believe to;believe on;believe at
+approve of|e|-i onaylamak|B2|My parents don't approve of my plan.|Ailem planımı onaylamıyor.|approve to;approve for;approve with
+accused of|e|ile suçlanan|B2|He was accused of stealing money.|Para çalmakla suçlandı.|accused for;accused with;accused from
+object to|e|-e itiraz etmek|C1|Many residents object to the new airport.|Birçok sakin yeni havalimanına itiraz ediyor.|object against;object for;object at
+comply with|e|-e uymak|C1|All products must comply with safety rules.|Tüm ürünler güvenlik kurallarına uymalıdır.|comply to;comply for;comply at
+adapt to|e|-e uyum sağlamak|B2|It takes time to adapt to a new culture.|Yeni bir kültüre uyum sağlamak zaman alır.|adapt with;adapt at;adapt in
+recover from|e|-den iyileşmek|B2|It took her months to recover from the accident.|Kazadan iyileşmesi aylar sürdü.|recover of;recover at;recover to
+suffer from|e|-den muzdarip olmak|B2|Millions of people suffer from allergies.|Milyonlarca insan alerjiden muzdarip.|suffer of;suffer at;suffer to
+benefit from|e|-den yararlanmak|B2|Students benefit from regular feedback.|Öğrenciler düzenli geri bildirimden faydalanır.|benefit of;benefit with;benefit at
+consist of|e|-den oluşmak|B2|The team will consist of five people.|Takım beş kişiden oluşacak.|consist from;consist with;consist by
+contribute to|e|-e katkıda bulunmak|B2|Exercise can contribute to good health.|Egzersiz sağlığa katkıda bulunabilir.|contribute in;contribute for;contribute at
+result in|e|ile sonuçlanmak|B2|Bad planning can result in failure.|Kötü planlama başarısızlıkla sonuçlanabilir.|result to;result with;result on
+in charge of|e|-den sorumlu|B2|Who is in charge of this department?|Bu departmandan kim sorumlu?|in charge for;in charge with;on charge of
+on time|e|zamanında|A2|Please be on time tomorrow.|Lütfen yarın zamanında gel.|at time;by time;with time
+at the moment|e|şu anda|A2|I'm busy at the moment.|Şu anda meşgulüm.|on the moment;by the moment;to the moment
+by bus|e|otobüsle|A1|I go to school by bus.|Okula otobüsle giderim.|with bus;on bus;in bus
+on foot|e|yürüyerek|A2|We go to the park on foot.|Parka yürüyerek gideriz.|with foot;in foot;at foot
+in the morning|e|sabahleyin|A1|I drink tea in the morning.|Sabahları çay içerim.|at the morning;by the morning;to the morning
+at night|e|geceleyin|A1|I can't sleep at night.|Geceleri uyuyamıyorum.|in night;on night;to night
+on Monday|e|pazartesi günü|A1|We have English on Monday.|Pazartesi günü İngilizce dersimiz var.|in Monday;at Monday;to Monday
+according to|e|-e göre|B1|According to the news, it will snow.|Haberlere göre kar yağacak.|according with;according for;according of
+because of|e|yüzünden|A2|The match was cancelled because of the rain.|Maç yağmur yüzünden iptal edildi.|because from;because with;because to
+instead of|e|yerine|B1|I drink tea instead of coffee.|Kahve yerine çay içerim.|instead from;instead to;instead for
+in front of|e|-in önünde|A1|There is a car in front of the house.|Evin önünde bir araba var.|in front from;on front of;at front of
+next to|e|-in yanında|A1|The bank is next to the school.|Banka okulun yanında.|next of;next from;next with
+due to|e|nedeniyle|B2|The flight was delayed due to fog.|Uçuş sis nedeniyle ertelendi.|due of;due for;due from
+in spite of|e|-e rağmen|B2|In spite of the rain, we went out.|Yağmura rağmen dışarı çıktık.|in spite from;in spite to;in spite with
+as well as|e|-in yanı sıra|B2|She speaks French as well as English.|İngilizcenin yanı sıra Fransızca da konuşuyor.|
+used to|s|eskiden …-erdi|A2|I used to play football every day.|Eskiden her gün futbol oynardım.|
+going to|s|-ecek (plan)|A1|I'm going to visit my aunt.|Teyzemi ziyaret edeceğim.|
+would like to|s|-mek isterim|A1|I would like to order a pizza.|Bir pizza sipariş etmek istiyorum.|
+would rather|s|tercih ederim|B1|I would rather stay at home tonight.|Bu akşam evde kalmayı tercih ederim.|
+had better|s|-se iyi olur|B1|You had better leave now.|Şimdi çıksan iyi olur.|
+have to|s|zorunda olmak|A1|I have to work on Saturday.|Cumartesi çalışmak zorundayım.|
+don't have to|s|zorunda değil|A2|You don't have to come.|Gelmek zorunda değilsin.|
+there is|s|var (tekil)|A1|There is a cat on the sofa.|Kanepede bir kedi var.|
+there are|s|var (çoğul)|A1|There are five people in my family.|Ailemde beş kişi var.|
+how long|s|ne kadar (süre)|A2|How long does the film last?|Film ne kadar sürüyor?|
+how often|s|ne sıklıkla|A2|How often do you go to the gym?|Spor salonuna ne sıklıkla gidiyorsun?|
+how much|s|ne kadar (fiyat, miktar)|A1|How much is this shirt?|Bu gömlek ne kadar?|
+what about|s|… ne dersin?|A1|What about a walk in the park?|Parkta bir yürüyüşe ne dersin?|
+why don't we|s|neden … -mıyoruz? (öneri)|A2|Why don't we go to the cinema?|Neden sinemaya gitmiyoruz?|
+let's|s|hadi …-elim|A1|Let's start the lesson.|Hadi derse başlayalım.|
+as soon as|s|-er -mez|B1|Call me as soon as you arrive.|Varır varmaz beni ara.|
+as long as|s|… sürece|B1|You can stay as long as you are quiet.|Sessiz olduğun sürece kalabilirsin.|
+in order to|s|-mek amacıyla|B1|She studies hard in order to pass the exam.|Sınavı geçmek için çok çalışıyor.|
+so that|s|… sın diye|B1|Speak slowly so that everyone understands.|Herkes anlasın diye yavaş konuş.|
+not only|s|sadece … değil|B2|She is not only smart but also kind.|Sadece zeki değil, aynı zamanda nazik.|
+the more|s|ne kadar … o kadar|B2|The more you read, the more you learn.|Ne kadar çok okursan o kadar çok öğrenirsin.|
+it is worth|s|-e değer|B2|It is worth visiting the old town.|Eski şehri ziyaret etmeye değer.|
+it's no use|s|faydası yok|B2|It's no use crying about it.|Bunun için ağlamanın faydası yok.|
+get used to|s|-e alışmak|B1|You will get used to the cold weather.|Soğuk havaya alışacaksın.|
+can't help|s|-meden edememek|B2|I can't help laughing at his jokes.|Şakalarına gülmeden edemiyorum.|
+look like|s|-e benzemek|A2|You look like your father.|Babana benziyorsun.|
+feel like|s|canı istemek|B1|I feel like eating pizza tonight.|Bu akşam canım pizza yemek istiyor.|
+about to|s|-mek üzere|B2|The train is about to leave.|Tren kalkmak üzere.|
+no matter what|s|ne olursa olsun|B2|I will help you no matter what.|Ne olursa olsun sana yardım edeceğim.|
+as a result|s|sonuç olarak|B1|He didn't study. As a result, he failed.|Çalışmadı. Sonuç olarak kaldı.|
+on the other hand|s|öte yandan|B1|The city is exciting. On the other hand, it is expensive.|Şehir heyecan verici. Öte yandan pahalı.|
+in my opinion|s|bence|A2|In my opinion, this film is great.|Bence bu film harika.|
+for example|s|örneğin|A2|I love fruit, for example apples.|Meyveyi severim, örneğin elmayı.|
+in addition|s|buna ek olarak|B2|In addition, the hotel has a pool.|Buna ek olarak otelin bir havuzu var.|
+on the whole|s|genel olarak|C1|On the whole, the project was a success.|Genel olarak proje başarılıydı.|
+it is widely believed that|s|yaygın olarak inanılır ki|C1|It is widely believed that exercise improves mood.|Egzersizin ruh hâlini iyileştirdiğine yaygın olarak inanılır.|
+there is no doubt that|s|… olduğuna şüphe yok|B2|There is no doubt that she is talented.|Onun yetenekli olduğuna şüphe yok.|
+it could be argued that|s|… iddia edilebilir|C1|It could be argued that social media harms young people.|Sosyal medyanın gençlere zarar verdiği iddia edilebilir.|
+with regard to|s|ile ilgili olarak|C1|With regard to your question, we will reply soon.|Sorunuzla ilgili olarak yakında yanıt vereceğiz.|
+in terms of|s|… açısından|C1|In terms of price, this phone is the best.|Fiyat açısından bu telefon en iyisi.|
+to a great extent|s|büyük ölçüde|C1|Success depends to a great extent on effort.|Başarı büyük ölçüde çabaya bağlıdır.|
+by no means|s|hiçbir şekilde|C1|This problem is by no means simple.|Bu sorun hiçbir şekilde basit değil.|
+it goes without saying|s|söylemeye gerek yok|C1|It goes without saying that safety comes first.|Güvenliğin önce geldiğini söylemeye gerek yok.|
+not only that|s|sadece bu değil|B2|Not only that, he was also late.|Sadece bu değil, bir de geç kaldı.|
+as far as I know|s|bildiğim kadarıyla|B1|As far as I know, the shop is closed today.|Bildiğim kadarıyla dükkân bugün kapalı.|
+if I were you|s|senin yerinde olsam|B1|If I were you, I would call her.|Senin yerinde olsam onu arardım.|
+I'm afraid|s|maalesef, korkarım ki|A2|I'm afraid we are closed.|Maalesef kapalıyız.|
+do you mind|s|sakıncası var mı|B1|Do you mind if I open the window?|Pencereyi açmamın sakıncası var mı?|
+how about|s|… ne dersin?|A2|How about a cup of tea?|Bir fincan çaya ne dersin?|

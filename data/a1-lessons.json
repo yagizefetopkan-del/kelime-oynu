@@ -1,0 +1,195 @@
+{
+  "_note": "A1 dünyasının ilk 10 bölümü. Örnek cümleler bu proje için yazılmıştır (source = manual). Bölüme ayrıca data/patterns.json içindeki aynı 'topic' değerine sahip A1 kalıpları eklenir.",
+  "lessons": [
+    {
+      "order": 1,
+      "topic": "greetings",
+      "title": "Selamlaşma ve tanışma",
+      "words": [
+        { "term": "hello", "meaning_tr": "merhaba", "pos": "interj", "example_en": "Hello, my name is Ali.", "example_tr": "Merhaba, benim adım Ali." },
+        { "term": "goodbye", "meaning_tr": "hoşça kal, güle güle", "pos": "interj", "example_en": "Goodbye, see you tomorrow!", "example_tr": "Hoşça kal, yarın görüşürüz!" },
+        { "term": "please", "meaning_tr": "lütfen", "pos": "adv", "example_en": "Can I have some water, please?", "example_tr": "Biraz su alabilir miyim, lütfen?" },
+        { "term": "thank you", "meaning_tr": "teşekkür ederim", "pos": "phrase", "example_en": "Thank you for your help.", "example_tr": "Yardımın için teşekkür ederim." },
+        { "term": "sorry", "meaning_tr": "üzgünüm, özür dilerim", "pos": "adj", "example_en": "Sorry, I am late.", "example_tr": "Özür dilerim, geç kaldım." },
+        { "term": "name", "meaning_tr": "isim, ad", "pos": "noun", "example_en": "What is your name?", "example_tr": "Adın ne?" },
+        { "term": "friend", "meaning_tr": "arkadaş", "pos": "noun", "example_en": "Ece is my best friend.", "example_tr": "Ece benim en iyi arkadaşım." },
+        { "term": "meet", "meaning_tr": "tanışmak, buluşmak", "pos": "verb", "example_en": "Nice to meet you.", "example_tr": "Tanıştığımıza memnun oldum." },
+        { "term": "welcome", "meaning_tr": "hoş geldin", "pos": "interj", "example_en": "Welcome to our school!", "example_tr": "Okulumuza hoş geldin!" },
+        { "term": "morning", "meaning_tr": "sabah", "pos": "noun", "example_en": "Good morning, everyone.", "example_tr": "Herkese günaydın." },
+        { "term": "evening", "meaning_tr": "akşam", "pos": "noun", "example_en": "We watch TV in the evening.", "example_tr": "Akşamları televizyon izleriz." },
+        { "term": "fine", "meaning_tr": "iyi", "pos": "adj", "example_en": "I'm fine, thanks.", "example_tr": "İyiyim, teşekkürler." }
+      ]
+    },
+    {
+      "order": 2,
+      "topic": "family",
+      "title": "Aile",
+      "words": [
+        { "term": "family", "meaning_tr": "aile", "pos": "noun", "example_en": "My family is very big.", "example_tr": "Ailem çok kalabalık." },
+        { "term": "mother", "meaning_tr": "anne", "pos": "noun", "example_en": "My mother is a teacher.", "example_tr": "Annem öğretmen." },
+        { "term": "father", "meaning_tr": "baba", "pos": "noun", "example_en": "My father works in a bank.", "example_tr": "Babam bir bankada çalışıyor." },
+        { "term": "sister", "meaning_tr": "kız kardeş, abla", "pos": "noun", "example_en": "My sister is ten years old.", "example_tr": "Kız kardeşim on yaşında." },
+        { "term": "brother", "meaning_tr": "erkek kardeş, ağabey", "pos": "noun", "example_en": "I have one brother.", "example_tr": "Bir erkek kardeşim var." },
+        { "term": "son", "meaning_tr": "oğul", "pos": "noun", "example_en": "Their son is a doctor.", "example_tr": "Oğulları doktor." },
+        { "term": "daughter", "meaning_tr": "kız (evlat)", "pos": "noun", "example_en": "She has two daughters.", "example_tr": "Onun iki kızı var." },
+        { "term": "husband", "meaning_tr": "koca, eş", "pos": "noun", "example_en": "Her husband cooks every day.", "example_tr": "Kocası her gün yemek yapar." },
+        { "term": "wife", "meaning_tr": "karı, eş", "pos": "noun", "example_en": "His wife is from Izmir.", "example_tr": "Karısı İzmirli." },
+        { "term": "child", "meaning_tr": "çocuk", "pos": "noun", "example_en": "The child is playing in the garden.", "example_tr": "Çocuk bahçede oynuyor." },
+        { "term": "parents", "meaning_tr": "anne baba, ebeveynler", "pos": "noun", "example_en": "My parents live in Ankara.", "example_tr": "Annemle babam Ankara'da yaşıyor." },
+        { "term": "grandmother", "meaning_tr": "büyükanne, nine", "pos": "noun", "example_en": "My grandmother makes great cakes.", "example_tr": "Büyükannem harika kekler yapar." }
+      ]
+    },
+    {
+      "order": 3,
+      "topic": "numbers-time",
+      "title": "Sayılar ve zaman",
+      "words": [
+        { "term": "number", "meaning_tr": "sayı, numara", "pos": "noun", "example_en": "What is your phone number?", "example_tr": "Telefon numaran ne?" },
+        { "term": "first", "meaning_tr": "birinci, ilk", "pos": "adj", "example_en": "This is my first day here.", "example_tr": "Bu benim buradaki ilk günüm." },
+        { "term": "hundred", "meaning_tr": "yüz (sayı)", "pos": "num", "example_en": "There are a hundred students.", "example_tr": "Yüz öğrenci var." },
+        { "term": "half", "meaning_tr": "yarım, yarı", "pos": "noun", "example_en": "It's half past three.", "example_tr": "Saat üç buçuk." },
+        { "term": "hour", "meaning_tr": "saat (süre)", "pos": "noun", "example_en": "The lesson is one hour long.", "example_tr": "Ders bir saat sürüyor." },
+        { "term": "minute", "meaning_tr": "dakika", "pos": "noun", "example_en": "Wait a minute, please.", "example_tr": "Bir dakika bekle, lütfen." },
+        { "term": "week", "meaning_tr": "hafta", "pos": "noun", "example_en": "I go swimming twice a week.", "example_tr": "Haftada iki kez yüzmeye giderim." },
+        { "term": "month", "meaning_tr": "ay (takvim)", "pos": "noun", "example_en": "My birthday is next month.", "example_tr": "Doğum günüm gelecek ay." },
+        { "term": "year", "meaning_tr": "yıl", "pos": "noun", "example_en": "I am twenty years old.", "example_tr": "Yirmi yaşındayım." },
+        { "term": "today", "meaning_tr": "bugün", "pos": "adv", "example_en": "Today is Monday.", "example_tr": "Bugün pazartesi." },
+        { "term": "tomorrow", "meaning_tr": "yarın", "pos": "adv", "example_en": "We have an exam tomorrow.", "example_tr": "Yarın sınavımız var." },
+        { "term": "yesterday", "meaning_tr": "dün", "pos": "adv", "example_en": "It rained yesterday.", "example_tr": "Dün yağmur yağdı." }
+      ]
+    },
+    {
+      "order": 4,
+      "topic": "colors",
+      "title": "Renkler ve tanımlama",
+      "words": [
+        { "term": "red", "meaning_tr": "kırmızı", "pos": "adj", "example_en": "She has a red car.", "example_tr": "Onun kırmızı bir arabası var." },
+        { "term": "blue", "meaning_tr": "mavi", "pos": "adj", "example_en": "The sky is blue today.", "example_tr": "Bugün gökyüzü mavi." },
+        { "term": "green", "meaning_tr": "yeşil", "pos": "adj", "example_en": "I like green apples.", "example_tr": "Yeşil elmaları severim." },
+        { "term": "yellow", "meaning_tr": "sarı", "pos": "adj", "example_en": "Bananas are yellow.", "example_tr": "Muzlar sarıdır." },
+        { "term": "black", "meaning_tr": "siyah", "pos": "adj", "example_en": "He is wearing black shoes.", "example_tr": "Siyah ayakkabı giyiyor." },
+        { "term": "white", "meaning_tr": "beyaz", "pos": "adj", "example_en": "The walls are white.", "example_tr": "Duvarlar beyaz." },
+        { "term": "big", "meaning_tr": "büyük", "pos": "adj", "example_en": "They live in a big house.", "example_tr": "Büyük bir evde yaşıyorlar." },
+        { "term": "small", "meaning_tr": "küçük", "pos": "adj", "example_en": "I have a small dog.", "example_tr": "Küçük bir köpeğim var." },
+        { "term": "long", "meaning_tr": "uzun", "pos": "adj", "example_en": "She has long hair.", "example_tr": "Onun uzun saçları var." },
+        { "term": "short", "meaning_tr": "kısa", "pos": "adj", "example_en": "It's a short film.", "example_tr": "Bu kısa bir film." },
+        { "term": "new", "meaning_tr": "yeni", "pos": "adj", "example_en": "I bought a new phone.", "example_tr": "Yeni bir telefon aldım." },
+        { "term": "old", "meaning_tr": "eski, yaşlı", "pos": "adj", "example_en": "This is a very old bridge.", "example_tr": "Bu çok eski bir köprü." }
+      ]
+    },
+    {
+      "order": 5,
+      "topic": "food",
+      "title": "Yiyecek ve içecek",
+      "words": [
+        { "term": "breakfast", "meaning_tr": "kahvaltı", "pos": "noun", "example_en": "We have breakfast at eight.", "example_tr": "Sekizde kahvaltı yaparız." },
+        { "term": "bread", "meaning_tr": "ekmek", "pos": "noun", "example_en": "Can you buy some bread?", "example_tr": "Biraz ekmek alabilir misin?" },
+        { "term": "cheese", "meaning_tr": "peynir", "pos": "noun", "example_en": "I eat cheese and olives for breakfast.", "example_tr": "Kahvaltıda peynir ve zeytin yerim." },
+        { "term": "egg", "meaning_tr": "yumurta", "pos": "noun", "example_en": "I'd like two boiled eggs.", "example_tr": "İki haşlanmış yumurta istiyorum." },
+        { "term": "water", "meaning_tr": "su", "pos": "noun", "example_en": "Drink more water.", "example_tr": "Daha çok su iç." },
+        { "term": "milk", "meaning_tr": "süt", "pos": "noun", "example_en": "The milk is in the fridge.", "example_tr": "Süt buzdolabında." },
+        { "term": "apple", "meaning_tr": "elma", "pos": "noun", "example_en": "An apple a day is good for you.", "example_tr": "Günde bir elma sağlığa iyi gelir." },
+        { "term": "chicken", "meaning_tr": "tavuk", "pos": "noun", "example_en": "We are having chicken and rice.", "example_tr": "Tavuk ve pilav yiyoruz." },
+        { "term": "rice", "meaning_tr": "pirinç, pilav", "pos": "noun", "example_en": "My mother cooks rice every day.", "example_tr": "Annem her gün pilav pişirir." },
+        { "term": "tea", "meaning_tr": "çay", "pos": "noun", "example_en": "Would you like a cup of tea?", "example_tr": "Bir fincan çay ister misin?" },
+        { "term": "hungry", "meaning_tr": "aç", "pos": "adj", "example_en": "I'm hungry. Let's eat.", "example_tr": "Acıktım. Hadi yiyelim." },
+        { "term": "delicious", "meaning_tr": "lezzetli", "pos": "adj", "example_en": "This soup is delicious.", "example_tr": "Bu çorba çok lezzetli." }
+      ]
+    },
+    {
+      "order": 6,
+      "topic": "daily-routine",
+      "title": "Günlük rutin",
+      "words": [
+        { "term": "always", "meaning_tr": "her zaman", "pos": "adv", "example_en": "I always drink tea in the morning.", "example_tr": "Sabahları her zaman çay içerim." },
+        { "term": "usually", "meaning_tr": "genellikle", "pos": "adv", "example_en": "I usually walk to school.", "example_tr": "Okula genellikle yürüyerek giderim." },
+        { "term": "sometimes", "meaning_tr": "bazen", "pos": "adv", "example_en": "We sometimes eat out.", "example_tr": "Bazen dışarıda yemek yeriz." },
+        { "term": "never", "meaning_tr": "asla, hiç", "pos": "adv", "example_en": "He never gets up early.", "example_tr": "O asla erken kalkmaz." },
+        { "term": "often", "meaning_tr": "sık sık", "pos": "adv", "example_en": "I often read before bed.", "example_tr": "Yatmadan önce sık sık kitap okurum." },
+        { "term": "early", "meaning_tr": "erken", "pos": "adv", "example_en": "I go to bed early on Sundays.", "example_tr": "Pazar günleri erken yatarım." },
+        { "term": "late", "meaning_tr": "geç", "pos": "adv", "example_en": "Don't be late for class.", "example_tr": "Derse geç kalma." },
+        { "term": "sleep", "meaning_tr": "uyumak", "pos": "verb", "example_en": "I sleep eight hours a night.", "example_tr": "Gecede sekiz saat uyurum." },
+        { "term": "wash", "meaning_tr": "yıkamak", "pos": "verb", "example_en": "Wash your hands before dinner.", "example_tr": "Yemekten önce ellerini yıka." },
+        { "term": "work", "meaning_tr": "çalışmak; iş", "pos": "verb", "example_en": "My parents work from nine to five.", "example_tr": "Annemle babam dokuzdan beşe çalışır." },
+        { "term": "start", "meaning_tr": "başlamak", "pos": "verb", "example_en": "Classes start at nine.", "example_tr": "Dersler dokuzda başlar." },
+        { "term": "tired", "meaning_tr": "yorgun", "pos": "adj", "example_en": "I'm tired after work.", "example_tr": "İşten sonra yorgunum." }
+      ]
+    },
+    {
+      "order": 7,
+      "topic": "home",
+      "title": "Ev",
+      "words": [
+        { "term": "house", "meaning_tr": "ev", "pos": "noun", "example_en": "Their house has a garden.", "example_tr": "Evlerinin bir bahçesi var." },
+        { "term": "kitchen", "meaning_tr": "mutfak", "pos": "noun", "example_en": "Mum is in the kitchen.", "example_tr": "Annem mutfakta." },
+        { "term": "bedroom", "meaning_tr": "yatak odası", "pos": "noun", "example_en": "My bedroom is small but nice.", "example_tr": "Yatak odam küçük ama güzel." },
+        { "term": "bathroom", "meaning_tr": "banyo", "pos": "noun", "example_en": "Where is the bathroom?", "example_tr": "Banyo nerede?" },
+        { "term": "door", "meaning_tr": "kapı", "pos": "noun", "example_en": "Please close the door.", "example_tr": "Lütfen kapıyı kapat." },
+        { "term": "window", "meaning_tr": "pencere", "pos": "noun", "example_en": "Can I open the window?", "example_tr": "Pencereyi açabilir miyim?" },
+        { "term": "table", "meaning_tr": "masa", "pos": "noun", "example_en": "The keys are on the table.", "example_tr": "Anahtarlar masanın üstünde." },
+        { "term": "chair", "meaning_tr": "sandalye", "pos": "noun", "example_en": "Sit on this chair.", "example_tr": "Bu sandalyeye otur." },
+        { "term": "bed", "meaning_tr": "yatak", "pos": "noun", "example_en": "I make my bed every morning.", "example_tr": "Her sabah yatağımı toplarım." },
+        { "term": "open", "meaning_tr": "açmak; açık", "pos": "verb", "example_en": "The shop is open until ten.", "example_tr": "Dükkân saat ona kadar açık." },
+        { "term": "close", "meaning_tr": "kapatmak", "pos": "verb", "example_en": "Close your books, please.", "example_tr": "Kitaplarınızı kapatın, lütfen." },
+        { "term": "clean", "meaning_tr": "temiz; temizlemek", "pos": "adj", "example_en": "Your room is very clean.", "example_tr": "Odan çok temiz." }
+      ]
+    },
+    {
+      "order": 8,
+      "topic": "city",
+      "title": "Şehir ve ulaşım",
+      "words": [
+        { "term": "city", "meaning_tr": "şehir", "pos": "noun", "example_en": "Istanbul is a big city.", "example_tr": "İstanbul büyük bir şehir." },
+        { "term": "street", "meaning_tr": "sokak, cadde", "pos": "noun", "example_en": "I live on this street.", "example_tr": "Bu sokakta yaşıyorum." },
+        { "term": "bus", "meaning_tr": "otobüs", "pos": "noun", "example_en": "I take the bus to school.", "example_tr": "Okula otobüsle giderim." },
+        { "term": "train", "meaning_tr": "tren", "pos": "noun", "example_en": "The train leaves at six.", "example_tr": "Tren altıda kalkıyor." },
+        { "term": "ticket", "meaning_tr": "bilet", "pos": "noun", "example_en": "Two tickets to Ankara, please.", "example_tr": "Ankara'ya iki bilet, lütfen." },
+        { "term": "station", "meaning_tr": "istasyon", "pos": "noun", "example_en": "The station is near my house.", "example_tr": "İstasyon evime yakın." },
+        { "term": "left", "meaning_tr": "sol; sola", "pos": "adv", "example_en": "Turn left at the bank.", "example_tr": "Bankadan sola dön." },
+        { "term": "right", "meaning_tr": "sağ; doğru", "pos": "adv", "example_en": "The café is on the right.", "example_tr": "Kafe sağda." },
+        { "term": "near", "meaning_tr": "yakın, yakınında", "pos": "prep", "example_en": "Is there a bank near here?", "example_tr": "Buraya yakın bir banka var mı?" },
+        { "term": "far", "meaning_tr": "uzak", "pos": "adj", "example_en": "The airport is far from the city.", "example_tr": "Havalimanı şehirden uzak." },
+        { "term": "shop", "meaning_tr": "dükkân, mağaza", "pos": "noun", "example_en": "The shop opens at nine.", "example_tr": "Dükkân dokuzda açılıyor." },
+        { "term": "hospital", "meaning_tr": "hastane", "pos": "noun", "example_en": "My aunt works at a hospital.", "example_tr": "Teyzem bir hastanede çalışıyor." }
+      ]
+    },
+    {
+      "order": 9,
+      "topic": "shopping",
+      "title": "Alışveriş ve para",
+      "words": [
+        { "term": "buy", "meaning_tr": "satın almak", "pos": "verb", "example_en": "I want to buy a new bag.", "example_tr": "Yeni bir çanta almak istiyorum." },
+        { "term": "sell", "meaning_tr": "satmak", "pos": "verb", "example_en": "They sell fresh fruit here.", "example_tr": "Burada taze meyve satıyorlar." },
+        { "term": "cheap", "meaning_tr": "ucuz", "pos": "adj", "example_en": "These shoes are cheap.", "example_tr": "Bu ayakkabılar ucuz." },
+        { "term": "expensive", "meaning_tr": "pahalı", "pos": "adj", "example_en": "That watch is too expensive.", "example_tr": "O saat çok pahalı." },
+        { "term": "money", "meaning_tr": "para", "pos": "noun", "example_en": "I don't have much money.", "example_tr": "Fazla param yok." },
+        { "term": "price", "meaning_tr": "fiyat", "pos": "noun", "example_en": "What is the price of this shirt?", "example_tr": "Bu gömleğin fiyatı ne?" },
+        { "term": "pay", "meaning_tr": "ödemek", "pos": "verb", "example_en": "Can I pay by card?", "example_tr": "Kartla ödeyebilir miyim?" },
+        { "term": "market", "meaning_tr": "pazar, market", "pos": "noun", "example_en": "We go to the market on Saturdays.", "example_tr": "Cumartesileri pazara gideriz." },
+        { "term": "clothes", "meaning_tr": "kıyafetler", "pos": "noun", "example_en": "I need some new clothes.", "example_tr": "Biraz yeni kıyafete ihtiyacım var." },
+        { "term": "shoes", "meaning_tr": "ayakkabı(lar)", "pos": "noun", "example_en": "Take off your shoes, please.", "example_tr": "Ayakkabılarını çıkar, lütfen." },
+        { "term": "want", "meaning_tr": "istemek", "pos": "verb", "example_en": "Do you want a bag?", "example_tr": "Poşet ister misin?" },
+        { "term": "how much", "meaning_tr": "ne kadar (fiyat, miktar)", "pos": "phrase", "example_en": "How much is this cake?", "example_tr": "Bu pasta ne kadar?" }
+      ]
+    },
+    {
+      "order": 10,
+      "topic": "weather",
+      "title": "Hava ve doğa",
+      "words": [
+        { "term": "weather", "meaning_tr": "hava (durumu)", "pos": "noun", "example_en": "The weather is nice today.", "example_tr": "Bugün hava güzel." },
+        { "term": "sun", "meaning_tr": "güneş", "pos": "noun", "example_en": "The sun is very hot in July.", "example_tr": "Temmuzda güneş çok sıcak." },
+        { "term": "rain", "meaning_tr": "yağmur; yağmur yağmak", "pos": "noun", "example_en": "Take an umbrella. It's going to rain.", "example_tr": "Şemsiye al. Yağmur yağacak." },
+        { "term": "snow", "meaning_tr": "kar; kar yağmak", "pos": "noun", "example_en": "Children love playing in the snow.", "example_tr": "Çocuklar karda oynamayı sever." },
+        { "term": "cold", "meaning_tr": "soğuk", "pos": "adj", "example_en": "It's cold outside.", "example_tr": "Dışarısı soğuk." },
+        { "term": "hot", "meaning_tr": "sıcak", "pos": "adj", "example_en": "It's very hot in summer.", "example_tr": "Yazın hava çok sıcak." },
+        { "term": "warm", "meaning_tr": "ılık, sıcak", "pos": "adj", "example_en": "Wear a warm jacket.", "example_tr": "Sıcak tutan bir ceket giy." },
+        { "term": "wind", "meaning_tr": "rüzgâr", "pos": "noun", "example_en": "The wind is very strong today.", "example_tr": "Bugün rüzgâr çok sert." },
+        { "term": "cloudy", "meaning_tr": "bulutlu", "pos": "adj", "example_en": "It's cloudy, but it isn't raining.", "example_tr": "Hava bulutlu ama yağmur yağmıyor." },
+        { "term": "sky", "meaning_tr": "gökyüzü", "pos": "noun", "example_en": "Look at the stars in the sky.", "example_tr": "Gökyüzündeki yıldızlara bak." },
+        { "term": "tree", "meaning_tr": "ağaç", "pos": "noun", "example_en": "There is a big tree in our garden.", "example_tr": "Bahçemizde büyük bir ağaç var." },
+        { "term": "sea", "meaning_tr": "deniz", "pos": "noun", "example_en": "We swim in the sea every summer.", "example_tr": "Her yaz denizde yüzeriz." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "_note": "A2 (Temel) dünyası. Türkçe anlamlar ve örnek cümleler bu proje için yazıldı (Oxford listelerinden kopyalanmadı). Örnek cümle kelimenin kendisini içerirse Boşluk Doldur sorusunda kullanılır.",
+  "lessons": [
+    {
+      "order": 1,
+      "topic": "shopping-services",
+      "title": "Alışveriş ve hizmetler",
+      "words": [
+        { "term": "receipt", "meaning_tr": "fiş, makbuz", "pos": "noun", "example_en": "Can I have the receipt, please?", "example_tr": "Fişi alabilir miyim, lütfen?" },
+        { "term": "discount", "meaning_tr": "indirim", "pos": "noun", "example_en": "There is a big discount on shoes today.", "example_tr": "Bugün ayakkabılarda büyük bir indirim var." },
+        { "term": "refund", "meaning_tr": "para iadesi", "pos": "noun", "example_en": "I would like a refund for this jacket.", "example_tr": "Bu ceket için para iadesi istiyorum." },
+        { "term": "borrow", "meaning_tr": "ödünç almak", "pos": "verb", "example_en": "Can I borrow your pen?", "example_tr": "Kalemini ödünç alabilir miyim?" },
+        { "term": "lend", "meaning_tr": "ödünç vermek", "pos": "verb", "example_en": "I can lend you some money.", "example_tr": "Sana biraz para ödünç verebilirim." },
+        { "term": "crowded", "meaning_tr": "kalabalık", "pos": "adj", "example_en": "The market is very crowded on Saturdays.", "example_tr": "Pazar yeri cumartesileri çok kalabalık." },
+        { "term": "customer", "meaning_tr": "müşteri", "pos": "noun", "example_en": "The customer is waiting at the desk.", "example_tr": "Müşteri tezgâhta bekliyor." },
+        { "term": "deliver", "meaning_tr": "teslim etmek, getirmek", "pos": "verb", "example_en": "They deliver the pizza in thirty minutes.", "example_tr": "Pizzayı otuz dakikada getiriyorlar." },
+        { "term": "order", "meaning_tr": "sipariş vermek; sipariş", "pos": "verb", "example_en": "I want to order a new phone online.", "example_tr": "İnternetten yeni bir telefon sipariş etmek istiyorum." },
+        { "term": "size", "meaning_tr": "beden, boyut", "pos": "noun", "example_en": "Do you have this shirt in a bigger size?", "example_tr": "Bu gömleğin daha büyük bedeni var mı?" },
+        { "term": "prefer", "meaning_tr": "tercih etmek", "pos": "verb", "example_en": "I prefer tea to coffee.", "example_tr": "Çayı kahveye tercih ederim." },
+        { "term": "comfortable", "meaning_tr": "rahat", "pos": "adj", "example_en": "These shoes are very comfortable.", "example_tr": "Bu ayakkabılar çok rahat." }
+      ]
+    },
+    {
+      "order": 2,
+      "topic": "travel",
+      "title": "Seyahat ve tatil",
+      "words": [
+        { "term": "journey", "meaning_tr": "yolculuk", "pos": "noun", "example_en": "The journey takes three hours.", "example_tr": "Yolculuk üç saat sürüyor." },
+        { "term": "luggage", "meaning_tr": "bagaj, valiz", "pos": "noun", "example_en": "My luggage is too heavy.", "example_tr": "Valizim çok ağır." },
+        { "term": "arrive", "meaning_tr": "varmak, ulaşmak", "pos": "verb", "example_en": "We arrive in Izmir at noon.", "example_tr": "İzmir'e öğlen varıyoruz." },
+        { "term": "delay", "meaning_tr": "gecikme", "pos": "noun", "example_en": "There is a delay of one hour.", "example_tr": "Bir saatlik gecikme var." },
+        { "term": "passport", "meaning_tr": "pasaport", "pos": "noun", "example_en": "Don't forget your passport!", "example_tr": "Pasaportunu unutma!" },
+        { "term": "flight", "meaning_tr": "uçuş", "pos": "noun", "example_en": "Our flight leaves at six.", "example_tr": "Uçuşumuz altıda kalkıyor." },
+        { "term": "abroad", "meaning_tr": "yurt dışında, yurt dışına", "pos": "adv", "example_en": "She wants to study abroad.", "example_tr": "Yurt dışında okumak istiyor." },
+        { "term": "reservation", "meaning_tr": "rezervasyon", "pos": "noun", "example_en": "I have a reservation for two nights.", "example_tr": "İki gecelik rezervasyonum var." },
+        { "term": "guide", "meaning_tr": "rehber", "pos": "noun", "example_en": "Our guide speaks three languages.", "example_tr": "Rehberimiz üç dil konuşuyor." },
+        { "term": "souvenir", "meaning_tr": "hediyelik eşya", "pos": "noun", "example_en": "I bought a souvenir for my mother.", "example_tr": "Annem için bir hediyelik eşya aldım." },
+        { "term": "platform", "meaning_tr": "peron", "pos": "noun", "example_en": "The train leaves from platform two.", "example_tr": "Tren ikinci perondan kalkıyor." },
+        { "term": "departure", "meaning_tr": "kalkış, gidiş", "pos": "noun", "example_en": "Check the departure time on the screen.", "example_tr": "Kalkış saatini ekrandan kontrol et." }
+      ]
+    },
+    {
+      "order": 3,
+      "topic": "health",
+      "title": "Sağlık",
+      "words": [
+        { "term": "healthy", "meaning_tr": "sağlıklı", "pos": "adj", "example_en": "Fruit is healthy food.", "example_tr": "Meyve sağlıklı bir yiyecektir." },
+        { "term": "headache", "meaning_tr": "baş ağrısı", "pos": "noun", "example_en": "I have a headache today.", "example_tr": "Bugün başım ağrıyor." },
+        { "term": "medicine", "meaning_tr": "ilaç", "pos": "noun", "example_en": "Take this medicine after dinner.", "example_tr": "Bu ilacı akşam yemeğinden sonra al." },
+        { "term": "fever", "meaning_tr": "ateş (hastalıkta)", "pos": "noun", "example_en": "The child has a high fever.", "example_tr": "Çocuğun ateşi yüksek." },
+        { "term": "cough", "meaning_tr": "öksürük; öksürmek", "pos": "noun", "example_en": "He has a bad cough.", "example_tr": "Kötü bir öksürüğü var." },
+        { "term": "pharmacy", "meaning_tr": "eczane", "pos": "noun", "example_en": "The pharmacy is next to the bank.", "example_tr": "Eczane bankanın yanında." },
+        { "term": "appointment", "meaning_tr": "randevu", "pos": "noun", "example_en": "I have an appointment with the doctor.", "example_tr": "Doktordan randevum var." },
+        { "term": "injury", "meaning_tr": "yaralanma", "pos": "noun", "example_en": "It was a small injury.", "example_tr": "Küçük bir yaralanmaydı." },
+        { "term": "pain", "meaning_tr": "ağrı, acı", "pos": "noun", "example_en": "I feel pain in my back.", "example_tr": "Sırtımda ağrı hissediyorum." },
+        { "term": "rest", "meaning_tr": "dinlenmek; dinlenme", "pos": "verb", "example_en": "You need to rest for two days.", "example_tr": "İki gün dinlenmen gerekiyor." },
+        { "term": "exercise", "meaning_tr": "egzersiz, spor", "pos": "noun", "example_en": "Exercise is good for your heart.", "example_tr": "Egzersiz kalbin için iyidir." },
+        { "term": "dentist", "meaning_tr": "diş hekimi", "pos": "noun", "example_en": "I go to the dentist twice a year.", "example_tr": "Yılda iki kez diş hekimine giderim." }
+      ]
+    },
+    {
+      "order": 4,
+      "topic": "past-events",
+      "title": "Geçmiş olaylar",
+      "words": [
+        { "term": "ago", "meaning_tr": "önce (zaman)", "pos": "adv", "example_en": "I moved here two years ago.", "example_tr": "Buraya iki yıl önce taşındım." },
+        { "term": "happen", "meaning_tr": "olmak, meydana gelmek", "pos": "verb", "example_en": "When did it happen?", "example_tr": "Bu ne zaman oldu?" },
+        { "term": "remember", "meaning_tr": "hatırlamak", "pos": "verb", "example_en": "Do you remember our first trip?", "example_tr": "İlk gezimizi hatırlıyor musun?" },
+        { "term": "forget", "meaning_tr": "unutmak", "pos": "verb", "example_en": "Don't forget to call me.", "example_tr": "Beni aramayı unutma." },
+        { "term": "decide", "meaning_tr": "karar vermek", "pos": "verb", "example_en": "We could not decide where to go.", "example_tr": "Nereye gideceğimize karar veremedik." },
+        { "term": "invite", "meaning_tr": "davet etmek", "pos": "verb", "example_en": "Did they invite you to the wedding?", "example_tr": "Seni düğüne davet ettiler mi?" },
+        { "term": "wedding", "meaning_tr": "düğün", "pos": "noun", "example_en": "The wedding was in June.", "example_tr": "Düğün hazirandaydı." },
+        { "term": "holiday", "meaning_tr": "tatil", "pos": "noun", "example_en": "We had a great holiday last summer.", "example_tr": "Geçen yaz harika bir tatil geçirdik." },
+        { "term": "accident", "meaning_tr": "kaza", "pos": "noun", "example_en": "He saw the accident on his way home.", "example_tr": "Eve dönerken kazayı gördü." },
+        { "term": "once", "meaning_tr": "bir kez; bir zamanlar", "pos": "adv", "example_en": "I visited Paris once.", "example_tr": "Paris'i bir kez ziyaret ettim." },
+        { "term": "recently", "meaning_tr": "son zamanlarda", "pos": "adv", "example_en": "Have you seen him recently?", "example_tr": "Onu son zamanlarda gördün mü?" },
+        { "term": "suddenly", "meaning_tr": "aniden", "pos": "adv", "example_en": "Suddenly, the lights went out.", "example_tr": "Aniden ışıklar söndü." }
+      ]
+    },
+    {
+      "order": 5,
+      "topic": "free-time",
+      "title": "Boş zaman ve hobiler",
+      "words": [
+        { "term": "hobby", "meaning_tr": "hobi", "pos": "noun", "example_en": "My hobby is taking photos.", "example_tr": "Hobim fotoğraf çekmek." },
+        { "term": "rarely", "meaning_tr": "nadiren", "pos": "adv", "example_en": "I rarely watch TV.", "example_tr": "Nadiren televizyon izlerim." },
+        { "term": "concert", "meaning_tr": "konser", "pos": "noun", "example_en": "We went to a concert on Friday.", "example_tr": "Cuma günü bir konsere gittik." },
+        { "term": "exhibition", "meaning_tr": "sergi", "pos": "noun", "example_en": "The exhibition opens next week.", "example_tr": "Sergi gelecek hafta açılıyor." },
+        { "term": "team", "meaning_tr": "takım", "pos": "noun", "example_en": "Which team do you support?", "example_tr": "Hangi takımı tutuyorsun?" },
+        { "term": "enjoy", "meaning_tr": "keyif almak, hoşlanmak", "pos": "verb", "example_en": "I enjoy cooking at the weekend.", "example_tr": "Hafta sonu yemek yapmaktan keyif alırım." },
+        { "term": "relax", "meaning_tr": "rahatlamak, dinlenmek", "pos": "verb", "example_en": "I listen to music to relax.", "example_tr": "Rahatlamak için müzik dinlerim." },
+        { "term": "camping", "meaning_tr": "kamp yapma", "pos": "noun", "example_en": "We go camping every summer.", "example_tr": "Her yaz kampa gideriz." },
+        { "term": "novel", "meaning_tr": "roman", "pos": "noun", "example_en": "She is reading a long novel.", "example_tr": "Uzun bir roman okuyor." },
+        { "term": "board game", "meaning_tr": "kutu oyunu", "pos": "noun", "example_en": "Let's play a board game tonight.", "example_tr": "Bu akşam bir kutu oyunu oynayalım." },
+        { "term": "interested", "meaning_tr": "ilgili, meraklı", "pos": "adj", "example_en": "I am interested in art.", "example_tr": "Sanatla ilgileniyorum." },
+        { "term": "competition", "meaning_tr": "yarışma", "pos": "noun", "example_en": "He won the singing competition.", "example_tr": "Şarkı yarışmasını kazandı." }
+      ]
+    }
+  ]
+}

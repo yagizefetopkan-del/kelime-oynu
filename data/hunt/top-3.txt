@@ -1,0 +1,496 @@
+# En sık kullanılan İngilizce kelimeler — 3. bölüm
+accept|v|kabul etmek
+achieve|v|başarmak
+act|v|harekete geçmek, rol yapmak
+admit|v|itiraf etmek
+advise|v|tavsiye etmek
+afford|v|parası yetmek
+aim|v|amaçlamak
+apply|v|başvurmak, uygulamak
+argue|v|tartışmak
+arrange|v|düzenlemek
+attack|v|saldırmak
+attend|v|katılmak (toplantı, ders)
+avoid|v|kaçınmak
+beat|v|yenmek, dövmek
+belong|v|ait olmak
+blow|v|esmek, üflemek
+boil|v|kaynamak, haşlamak
+bother|v|rahatsız etmek
+celebrate|v|kutlamak
+charge|v|ücret almak, şarj etmek
+cheat|v|kopya çekmek, aldatmak
+claim|v|iddia etmek
+communicate|v|iletişim kurmak
+compete|v|yarışmak
+complete|v|tamamlamak
+concentrate|v|odaklanmak
+confirm|v|onaylamak, doğrulamak
+connect|v|bağlamak
+contain|v|içermek
+control|v|kontrol etmek
+convince|v|ikna etmek
+cost|v|mal olmak, tutmak
+deal|v|ilgilenmek, başa çıkmak
+defend|v|savunmak
+delay|v|geciktirmek
+demand|v|talep etmek
+deny|v|inkâr etmek
+deserve|v|hak etmek
+determine|v|belirlemek
+disappear|v|kaybolmak
+encourage|v|cesaretlendirmek
+establish|v|kurmak
+examine|v|incelemek
+exchange|v|değiş tokuş etmek
+exercise|v|egzersiz yapmak
+express|v|ifade etmek
+face|v|yüzleşmek
+feed|v|beslemek
+force|v|zorlamak
+form|v|oluşturmak
+gain|v|kazanmak, elde etmek
+greet|v|selamlamak
+guide|v|rehberlik etmek
+handle|v|başa çıkmak, ele almak
+identify|v|tanımlamak, belirlemek
+ignore|v|görmezden gelmek
+influence|v|etkilemek
+inform|v|bilgilendirmek
+injure|v|yaralamak
+insist|v|ısrar etmek
+introduce|v|tanıtmak
+invent|v|icat etmek
+investigate|v|soruşturmak, araştırmak
+involve|v|içermek, kapsamak
+manage|v|yönetmek, becermek
+mention|v|bahsetmek
+organize|v|düzenlemek, organize etmek
+persuade|v|ikna etmek
+predict|v|tahmin etmek
+present|v|sunmak
+pretend|v|rol yapmak
+produce|v|üretmek
+progress|v|ilerlemek
+propose|v|önermek, evlenme teklif etmek
+react|v|tepki vermek
+recover|v|iyileşmek
+reflect|v|yansıtmak
+regret|v|pişman olmak
+relate|v|ilişkilendirmek
+rely|v|güvenmek, bel bağlamak
+remind|v|hatırlatmak
+repair|v|onarmak
+represent|v|temsil etmek
+respect|v|saygı duymak
+respond|v|yanıt vermek
+reveal|v|açığa çıkarmak
+review|v|gözden geçirmek
+satisfy|v|tatmin etmek
+score|v|sayı/gol atmak
+seek|v|aramak, peşinde olmak
+select|v|seçmek
+settle|v|yerleşmek, çözmek
+struggle|v|mücadele etmek
+succeed|v|başarılı olmak
+support|v|desteklemek
+suppose|v|sanmak, varsaymak
+treat|v|davranmak, tedavi etmek
+vary|v|değişmek, çeşitlenmek
+wonder|v|merak etmek
+ability|n|yetenek
+accident|n|kaza
+account|n|hesap
+address|n|adres
+adult|n|yetişkin
+advantage|n|avantaj
+advice|n|tavsiye
+agreement|n|anlaşma
+amount|n|miktar
+anger|n|öfke
+animal|n|hayvan
+apartment|n|daire
+appointment|n|randevu
+army|n|ordu
+article|n|makale
+attempt|n|girişim, deneme
+attitude|n|tutum
+audience|n|seyirci, izleyici
+author|n|yazar
+average|n|ortalama
+balance|n|denge
+band|n|müzik grubu; bant
+battle|n|muharebe, mücadele
+beauty|n|güzellik
+behaviour|n|davranış
+belief|n|inanç
+benefit|n|fayda
+bill|n|fatura, hesap
+birth|n|doğum
+blood|n|kan
+border|n|sınır
+bottom|n|dip, alt
+branch|n|dal, şube
+budget|n|bütçe
+career|n|kariyer
+cause|n|neden
+celebration|n|kutlama
+challenge|n|zorluk, meydan okuma
+champion|n|şampiyon
+chance|n|şans, fırsat
+character|n|karakter
+choice|n|seçim, tercih
+citizen|n|vatandaş
+climate|n|iklim
+coast|n|kıyı, sahil
+coin|n|madeni para
+comment|n|yorum
+competition|n|yarışma, rekabet
+condition|n|koşul, durum
+conference|n|konferans
+confidence|n|özgüven
+conversation|n|sohbet
+copy|n|kopya
+corner|n|köşe
+course|n|kurs, ders
+crime|n|suç
+crowd|n|kalabalık
+culture|n|kültür
+currency|n|para birimi
+danger|n|tehlike
+date|n|tarih; randevu
+debt|n|borç
+degree|n|derece; diploma
+department|n|bölüm, departman
+desert|n|çöl
+detail|n|ayrıntı
+diet|n|diyet, beslenme
+direction|n|yön
+disease|n|hastalık
+distance|n|mesafe
+duty|n|görev
+economy|n|ekonomi
+election|n|seçim (oylama)
+emotion|n|duygu
+employee|n|çalışan
+energy|n|enerji
+engine|n|motor
+entrance|n|giriş
+environment|n|çevre
+equipment|n|ekipman
+error|n|hata
+exhibition|n|sergi
+exit|n|çıkış
+expert|n|uzman
+explanation|n|açıklama
+factor|n|etken
+failure|n|başarısızlık
+fashion|n|moda
+feature|n|özellik
+feeling|n|duygu, his
+fight|n|kavga
+flight|n|uçuş
+fuel|n|yakıt
+function|n|işlev
+fun|n|eğlence
+furniture|n|mobilya
+gas|n|gaz
+generation|n|nesil
+goal|n|hedef; gol
+growth|n|büyüme
+guard|n|bekçi, muhafız
+guide|n|rehber
+habit|n|alışkanlık
+heat|n|ısı, sıcaklık
+height|n|yükseklik, boy
+hero|n|kahraman
+hole|n|delik
+honour|n|onur
+hope|n|umut
+human|n|insan
+humour|n|mizah
+ice|n|buz
+income|n|gelir
+increase|n|artış
+injury|n|yaralanma
+insect|n|böcek
+instrument|n|alet, enstrüman
+interview|n|mülakat, röportaj
+invitation|n|davetiye
+island|n|ada
+item|n|öğe, madde
+journalist|n|gazeteci
+judge|n|hâkim, yargıç
+knowledge|n|bilgi (birikim)
+lack|n|eksiklik
+language|n|dil
+leaf|n|yaprak
+length|n|uzunluk
+limit|n|sınır, limit
+list|n|liste
+loss|n|kayıp
+machine|n|makine
+mark|n|işaret, not
+material|n|malzeme
+memory|n|hafıza, anı
+method|n|yöntem
+mile|n|mil
+mood|n|ruh hâli
+movement|n|hareket
+nature|n|doğa
+network|n|ağ
+noise|n|gürültü
+note|n|not
+object|n|nesne
+opinion|n|görüş, fikir
+opportunity|n|fırsat
+option|n|seçenek
+owner|n|sahip
+pair|n|çift
+passenger|n|yolcu
+path|n|patika, yol
+peace|n|barış
+period|n|dönem
+permission|n|izin
+personality|n|kişilik
+plant|n|bitki
+pleasure|n|zevk, memnuniyet
+pocket|n|cep
+poem|n|şiir
+pollution|n|kirlilik
+possibility|n|olasılık
+poverty|n|yoksulluk
+pressure|n|baskı, basınç
+prison|n|hapishane
+process|n|süreç
+profit|n|kâr
+progress|n|ilerleme
+property|n|mülk
+purpose|n|amaç
+quality|n|kalite
+quantity|n|miktar, nicelik
+range|n|aralık, yelpaze
+receipt|n|fiş, makbuz
+recipe|n|yemek tarifi
+religion|n|din
+resource|n|kaynak
+response|n|yanıt, tepki
+rest|n|dinlenme; geri kalanı
+reward|n|ödül
+risk|n|risk
+rule|n|kural
+safety|n|güvenlik
+salary|n|maaş
+sale|n|satış, indirim
+sample|n|örnek, numune
+scene|n|sahne
+science|n|bilim
+screen|n|ekran
+secret|n|sır
+section|n|bölüm, kısım
+security|n|güvenlik (koruma)
+series|n|dizi
+shadow|n|gölge
+skill|n|beceri
+smell|n|koku
+solution|n|çözüm
+sound|n|ses
+speed|n|hız
+stage|n|aşama; sahne
+standard|n|standart
+stress|n|stres
+structure|n|yapı
+style|n|tarz, stil
+subject|n|konu, ders
+success|n|başarı
+suggestion|n|öneri
+surface|n|yüzey
+survey|n|anket
+symbol|n|sembol
+talent|n|yetenek (doğuştan)
+target|n|hedef
+task|n|görev
+taste|n|tat, zevk
+term|n|terim; dönem
+theory|n|teori, kuram
+thought|n|düşünce
+topic|n|konu
+tour|n|tur
+tourist|n|turist
+tradition|n|gelenek
+traffic|n|trafik
+truth|n|gerçek, doğruluk
+university|n|üniversite
+victim|n|kurban
+victory|n|zafer
+violence|n|şiddet
+volume|n|hacim, ses düzeyi
+weight|n|ağırlık
+wildlife|n|yaban hayatı
+wing|n|kanat
+youth|n|gençlik
+absent|adj|yok, devamsız
+accurate|adj|doğru, kesin
+active|adj|aktif, etkin
+additional|adj|ek, ilave
+advanced|adj|ileri, gelişmiş
+amazing|adj|şaşırtıcı, muhteşem
+annual|adj|yıllık
+anxious|adj|endişeli
+attractive|adj|çekici
+awful|adj|berbat
+aware|adj|farkında
+basic|adj|temel
+brave|adj|cesur
+brief|adj|kısa, öz
+broad|adj|geniş
+calm|adj|sakin
+careful|adj|dikkatli
+careless|adj|dikkatsiz
+cheerful|adj|neşeli
+comfortable|adj|rahat
+complete|adj|tam, eksiksiz
+complex|adj|karmaşık
+confident|adj|kendinden emin
+confused|adj|kafası karışık
+crazy|adj|deli, çılgın
+creative|adj|yaratıcı
+cruel|adj|zalim
+curious|adj|meraklı
+daily|adj|günlük
+direct|adj|doğrudan
+disappointed|adj|hayal kırıklığına uğramış
+efficient|adj|verimli
+embarrassed|adj|utanmış, mahcup
+equal|adj|eşit
+essential|adj|temel, zorunlu
+exact|adj|tam, kesin
+excellent|adj|mükemmel
+extra|adj|fazladan, ekstra
+extreme|adj|aşırı
+fair|adj|adil
+false|adj|yanlış, sahte
+familiar|adj|tanıdık
+fantastic|adj|harika
+fit|adj|formda, zinde
+flat|adj|düz
+fluent|adj|akıcı
+frightened|adj|korkmuş, ürkmüş
+frozen|adj|donmuş
+generous|adj|cömert
+gentle|adj|nazik, yumuşak huylu
+global|adj|küresel
+grateful|adj|minnettar
+guilty|adj|suçlu
+healthy|adj|sağlıklı
+helpful|adj|yardımsever, yararlı
+honest|adj|dürüst
+huge|adj|devasa
+ideal|adj|ideal
+independent|adj|bağımsız
+individual|adj|bireysel
+initial|adj|ilk, başlangıçtaki
+innocent|adj|masum
+jealous|adj|kıskanç
+local|adj|yerel
+lonely|adj|yalnız (hisseden)
+loose|adj|gevşek, bol
+lovely|adj|çok hoş
+mental|adj|zihinsel
+mild|adj|ılıman, hafif
+missing|adj|kayıp, eksik
+nervous|adj|gergin, sinirli
+normal|adj|normal
+obvious|adj|apaçık, belli
+official|adj|resmî
+original|adj|orijinal, özgün
+patient|adj|sabırlı
+peaceful|adj|huzurlu
+perfect|adj|mükemmel, kusursuz
+pleasant|adj|hoş
+positive|adj|olumlu
+negative|adj|olumsuz
+powerful|adj|güçlü, etkili
+practical|adj|pratik, kullanışlı
+previous|adj|önceki
+proper|adj|uygun, düzgün
+proud|adj|gururlu
+pure|adj|saf
+rare|adj|nadir
+reasonable|adj|makul
+regular|adj|düzenli
+relaxed|adj|rahatlamış
+reliable|adj|güvenilir
+responsible|adj|sorumlu
+rough|adj|pürüzlü, kaba
+royal|adj|kraliyet
+scared|adj|korkmuş
+sensible|adj|mantıklı
+sharp|adj|keskin
+shy|adj|utangaç
+silly|adj|saçma, aptalca
+smooth|adj|pürüzsüz
+specific|adj|belirli, özel
+spicy|adj|baharatlı, acı
+strange|adj|tuhaf
+strict|adj|katı, sıkı
+successful|adj|başarılı
+sudden|adj|ani
+suitable|adj|uygun
+surprised|adj|şaşırmış
+terrible|adj|korkunç, berbat
+tiny|adj|minicik
+total|adj|toplam
+typical|adj|tipik
+unusual|adj|alışılmadık
+upset|adj|üzgün, keyfi kaçmış
+useful|adj|yararlı
+useless|adj|işe yaramaz
+valuable|adj|değerli
+violent|adj|şiddetli, saldırgan
+visible|adj|görünür
+weak|adj|zayıf, güçsüz
+wild|adj|vahşi
+wise|adj|bilge, akıllıca
+worried|adj|endişeli
+worth|adj|değer
+accidentally|adv|yanlışlıkla
+anyway|adv|zaten, her neyse
+badly|adv|kötü bir şekilde
+carefully|adv|dikkatlice
+clearly|adv|açıkça
+completely|adv|tamamen
+easily|adv|kolayca
+especially|adv|özellikle
+exactly|adv|tam olarak
+fortunately|adv|neyse ki
+unfortunately|adv|ne yazık ki
+hardly|adv|neredeyse hiç
+honestly|adv|dürüst olmak gerekirse
+immediately|adv|hemen
+indeed|adv|gerçekten de
+mainly|adv|çoğunlukla, esas olarak
+naturally|adv|doğal olarak
+normally|adv|normalde
+obviously|adv|belli ki
+otherwise|adv|aksi hâlde
+particularly|adv|bilhassa
+properly|adv|düzgünce
+rarely|adv|nadiren
+slowly|adv|yavaşça
+suddenly|adv|aniden
+therefore|adv|bu nedenle
+anywhere|adv|herhangi bir yer
+everywhere|adv|her yer
+somewhere|adv|bir yerde
+abroad|adv|yurt dışında
+ahead|adv|ileride, önde
+alright|adv|tamam, iyi
+downstairs|adv|alt katta
+upstairs|adv|üst katta
+inside|adv|içeride
+outside|adv|dışarıda
+forward|adv|ileri
+nowadays|adv|günümüzde
+moreover|adv|üstelik
+meanwhile|adv|bu arada

@@ -1,0 +1,100 @@
+{
+  "_note": "B1 (Orta) dünyası. Türkçe anlamlar ve örnek cümleler bu proje için yazıldı (Oxford listelerinden kopyalanmadı).",
+  "lessons": [
+    {
+      "order": 1,
+      "topic": "work",
+      "title": "İş hayatı",
+      "words": [
+        { "term": "salary", "meaning_tr": "maaş", "pos": "noun", "example_en": "She gets a good salary.", "example_tr": "İyi bir maaş alıyor." },
+        { "term": "colleague", "meaning_tr": "iş arkadaşı", "pos": "noun", "example_en": "My colleague helped me with the report.", "example_tr": "İş arkadaşım rapor konusunda bana yardım etti." },
+        { "term": "interview", "meaning_tr": "mülakat, görüşme", "pos": "noun", "example_en": "I have a job interview tomorrow.", "example_tr": "Yarın bir iş mülakatım var." },
+        { "term": "experience", "meaning_tr": "deneyim, tecrübe", "pos": "noun", "example_en": "Do you have any experience in sales?", "example_tr": "Satış alanında deneyimin var mı?" },
+        { "term": "deadline", "meaning_tr": "son teslim tarihi", "pos": "noun", "example_en": "The deadline for the project is Friday.", "example_tr": "Projenin son teslim tarihi cuma." },
+        { "term": "manager", "meaning_tr": "yönetici, müdür", "pos": "noun", "example_en": "The manager wants to see you.", "example_tr": "Müdür seni görmek istiyor." },
+        { "term": "apply", "meaning_tr": "başvurmak", "pos": "verb", "example_en": "I want to apply for this job.", "example_tr": "Bu işe başvurmak istiyorum." },
+        { "term": "employ", "meaning_tr": "işe almak, istihdam etmek", "pos": "verb", "example_en": "The company will employ fifty people.", "example_tr": "Şirket elli kişiyi işe alacak." },
+        { "term": "responsible", "meaning_tr": "sorumlu", "pos": "adj", "example_en": "Who is responsible for this task?", "example_tr": "Bu görevden kim sorumlu?" },
+        { "term": "achieve", "meaning_tr": "başarmak, ulaşmak", "pos": "verb", "example_en": "We can achieve our goals together.", "example_tr": "Hedeflerimize birlikte ulaşabiliriz." },
+        { "term": "attend", "meaning_tr": "katılmak (toplantı, ders vb.)", "pos": "verb", "example_en": "All staff must attend the meeting.", "example_tr": "Tüm personel toplantıya katılmalı." },
+        { "term": "require", "meaning_tr": "gerektirmek", "pos": "verb", "example_en": "Does this job require a degree?", "example_tr": "Bu iş diploma gerektiriyor mu?" }
+      ]
+    },
+    {
+      "order": 2,
+      "topic": "education",
+      "title": "Eğitim",
+      "words": [
+        { "term": "degree", "meaning_tr": "üniversite diploması, derece", "pos": "noun", "example_en": "She has a degree in chemistry.", "example_tr": "Kimya diploması var." },
+        { "term": "improve", "meaning_tr": "geliştirmek, iyileştirmek", "pos": "verb", "example_en": "I want to improve my English.", "example_tr": "İngilizcemi geliştirmek istiyorum." },
+        { "term": "knowledge", "meaning_tr": "bilgi", "pos": "noun", "example_en": "Reading increases your knowledge.", "example_tr": "Okumak bilgini artırır." },
+        { "term": "subject", "meaning_tr": "ders, konu", "pos": "noun", "example_en": "Maths is my favourite subject.", "example_tr": "Matematik en sevdiğim ders." },
+        { "term": "research", "meaning_tr": "araştırma", "pos": "noun", "example_en": "He is doing research on climate.", "example_tr": "İklim üzerine araştırma yapıyor." },
+        { "term": "fail", "meaning_tr": "başarısız olmak, (sınavdan) kalmak", "pos": "verb", "example_en": "If you don't study, you will fail the exam.", "example_tr": "Çalışmazsan sınavdan kalırsın." },
+        { "term": "pass", "meaning_tr": "(sınavı) geçmek", "pos": "verb", "example_en": "I hope I pass the test.", "example_tr": "Umarım sınavı geçerim." },
+        { "term": "scholarship", "meaning_tr": "burs", "pos": "noun", "example_en": "She won a scholarship to study in London.", "example_tr": "Londra'da okumak için burs kazandı." },
+        { "term": "describe", "meaning_tr": "tarif etmek, anlatmak", "pos": "verb", "example_en": "Can you describe the picture?", "example_tr": "Resmi anlatabilir misin?" },
+        { "term": "confident", "meaning_tr": "kendinden emin", "pos": "adj", "example_en": "I feel confident about the exam.", "example_tr": "Sınav konusunda kendimden eminim." },
+        { "term": "solution", "meaning_tr": "çözüm", "pos": "noun", "example_en": "We need a solution to this problem.", "example_tr": "Bu soruna bir çözüm bulmalıyız." },
+        { "term": "attention", "meaning_tr": "dikkat", "pos": "noun", "example_en": "Please pay attention to the teacher.", "example_tr": "Lütfen öğretmene dikkat edin." }
+      ]
+    },
+    {
+      "order": 3,
+      "topic": "feelings",
+      "title": "Duygular",
+      "words": [
+        { "term": "anxious", "meaning_tr": "endişeli, kaygılı", "pos": "adj", "example_en": "I feel anxious before exams.", "example_tr": "Sınavlardan önce kaygılı hissederim." },
+        { "term": "proud", "meaning_tr": "gururlu", "pos": "adj", "example_en": "Her parents are proud of her.", "example_tr": "Ailesi onunla gurur duyuyor." },
+        { "term": "disappointed", "meaning_tr": "hayal kırıklığına uğramış", "pos": "adj", "example_en": "He was disappointed with the result.", "example_tr": "Sonuç onu hayal kırıklığına uğrattı." },
+        { "term": "embarrassed", "meaning_tr": "utanmış, mahcup", "pos": "adj", "example_en": "I was embarrassed when I fell.", "example_tr": "Düştüğümde utandım." },
+        { "term": "grateful", "meaning_tr": "minnettar", "pos": "adj", "example_en": "I am grateful for your help.", "example_tr": "Yardımın için minnettarım." },
+        { "term": "jealous", "meaning_tr": "kıskanç", "pos": "adj", "example_en": "He is jealous of his brother.", "example_tr": "Erkek kardeşini kıskanıyor." },
+        { "term": "lonely", "meaning_tr": "yalnız (hisseden)", "pos": "adj", "example_en": "She felt lonely in the new city.", "example_tr": "Yeni şehirde kendini yalnız hissetti." },
+        { "term": "relieved", "meaning_tr": "rahatlamış", "pos": "adj", "example_en": "I was relieved to hear the news.", "example_tr": "Haberi duyunca rahatladım." },
+        { "term": "upset", "meaning_tr": "üzgün, morali bozuk", "pos": "adj", "example_en": "Why are you so upset?", "example_tr": "Neden bu kadar üzgünsün?" },
+        { "term": "mood", "meaning_tr": "ruh hâli, keyif", "pos": "noun", "example_en": "She is in a good mood today.", "example_tr": "Bugün keyfi yerinde." },
+        { "term": "calm", "meaning_tr": "sakin", "pos": "adj", "example_en": "Stay calm and listen.", "example_tr": "Sakin ol ve dinle." },
+        { "term": "fear", "meaning_tr": "korku", "pos": "noun", "example_en": "He has a fear of heights.", "example_tr": "Yükseklik korkusu var." }
+      ]
+    },
+    {
+      "order": 4,
+      "topic": "technology",
+      "title": "Teknoloji",
+      "words": [
+        { "term": "device", "meaning_tr": "cihaz", "pos": "noun", "example_en": "This device charges very fast.", "example_tr": "Bu cihaz çok hızlı şarj oluyor." },
+        { "term": "download", "meaning_tr": "indirmek", "pos": "verb", "example_en": "You can download the app for free.", "example_tr": "Uygulamayı ücretsiz indirebilirsin." },
+        { "term": "password", "meaning_tr": "şifre, parola", "pos": "noun", "example_en": "Never share your password.", "example_tr": "Şifreni asla paylaşma." },
+        { "term": "screen", "meaning_tr": "ekran", "pos": "noun", "example_en": "The screen is too bright.", "example_tr": "Ekran çok parlak." },
+        { "term": "update", "meaning_tr": "güncellemek; güncelleme", "pos": "verb", "example_en": "Please update your software.", "example_tr": "Lütfen yazılımını güncelle." },
+        { "term": "battery", "meaning_tr": "pil, batarya", "pos": "noun", "example_en": "My phone battery is low.", "example_tr": "Telefonumun şarjı az." },
+        { "term": "connection", "meaning_tr": "bağlantı", "pos": "noun", "example_en": "The internet connection is slow.", "example_tr": "İnternet bağlantısı yavaş." },
+        { "term": "invent", "meaning_tr": "icat etmek", "pos": "verb", "example_en": "People invent new tools every year.", "example_tr": "İnsanlar her yıl yeni aletler icat ediyor." },
+        { "term": "software", "meaning_tr": "yazılım", "pos": "noun", "example_en": "This software is easy to use.", "example_tr": "Bu yazılımın kullanımı kolay." },
+        { "term": "delete", "meaning_tr": "silmek", "pos": "verb", "example_en": "Did you delete the photos?", "example_tr": "Fotoğrafları sildin mi?" },
+        { "term": "online", "meaning_tr": "çevrim içi, internette", "pos": "adv", "example_en": "I buy most things online.", "example_tr": "Çoğu şeyi internetten alırım." },
+        { "term": "afford", "meaning_tr": "(parası) yetmek, karşılayabilmek", "pos": "verb", "example_en": "I can't afford a new laptop.", "example_tr": "Yeni bir dizüstü bilgisayara param yetmiyor." }
+      ]
+    },
+    {
+      "order": 5,
+      "topic": "opinions",
+      "title": "Fikir bildirme",
+      "words": [
+        { "term": "opinion", "meaning_tr": "fikir, görüş", "pos": "noun", "example_en": "In my opinion, it is a good idea.", "example_tr": "Bence bu iyi bir fikir." },
+        { "term": "suggest", "meaning_tr": "önermek", "pos": "verb", "example_en": "I suggest that we leave early.", "example_tr": "Erken çıkmamızı öneririm." },
+        { "term": "advantage", "meaning_tr": "avantaj, üstünlük", "pos": "noun", "example_en": "One advantage of the city is transport.", "example_tr": "Şehrin bir avantajı ulaşımdır." },
+        { "term": "disadvantage", "meaning_tr": "dezavantaj", "pos": "noun", "example_en": "The main disadvantage is the cost.", "example_tr": "Asıl dezavantaj maliyet." },
+        { "term": "probably", "meaning_tr": "muhtemelen", "pos": "adv", "example_en": "It will probably rain tomorrow.", "example_tr": "Yarın muhtemelen yağmur yağacak." },
+        { "term": "agree", "meaning_tr": "katılmak (bir fikre)", "pos": "verb", "example_en": "I agree with you.", "example_tr": "Sana katılıyorum." },
+        { "term": "disagree", "meaning_tr": "katılmamak", "pos": "verb", "example_en": "I disagree with this idea.", "example_tr": "Bu fikre katılmıyorum." },
+        { "term": "believe", "meaning_tr": "inanmak", "pos": "verb", "example_en": "I believe that people can change.", "example_tr": "İnsanların değişebileceğine inanıyorum." },
+        { "term": "reason", "meaning_tr": "sebep, neden", "pos": "noun", "example_en": "What is the reason for the delay?", "example_tr": "Gecikmenin sebebi ne?" },
+        { "term": "argue", "meaning_tr": "tartışmak", "pos": "verb", "example_en": "My brothers argue about football.", "example_tr": "Erkek kardeşlerim futbol hakkında tartışır." },
+        { "term": "however", "meaning_tr": "ancak, fakat", "pos": "adv", "example_en": "It is cheap. However, it is not very good.", "example_tr": "Ucuz. Ancak çok iyi değil." },
+        { "term": "point of view", "meaning_tr": "bakış açısı", "pos": "noun", "example_en": "I understand your point of view.", "example_tr": "Bakış açını anlıyorum." }
+      ]
+    }
+  ]
+}

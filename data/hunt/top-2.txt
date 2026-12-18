@@ -1,0 +1,479 @@
+# En sık kullanılan İngilizce kelimeler — 2. bölüm
+eat|v|yemek yemek
+drink|v|içmek
+sleep|v|uyumak
+cook|v|yemek pişirmek
+clean|v|temizlemek
+wash|v|yıkamak
+swim|v|yüzmek
+sing|v|şarkı söylemek
+dance|v|dans etmek
+draw|v|çizmek
+drive|v|araba sürmek
+fly|v|uçmak
+travel|v|seyahat etmek
+visit|v|ziyaret etmek
+listen|v|dinlemek
+answer|v|cevap vermek
+close|v|kapatmak
+carry|v|taşımak
+choose|v|seçmek
+explain|v|açıklamak
+agree|v|aynı fikirde olmak
+arrive|v|varmak, ulaşmak
+return|v|geri dönmek
+receive|v|almak, teslim almak
+describe|v|tarif etmek, betimlemek
+develop|v|geliştirmek
+produce|v|üretmek
+increase|v|artmak, artırmak
+reduce|v|azaltmak
+improve|v|iyileştirmek
+prepare|v|hazırlamak
+prefer|v|tercih etmek
+protect|v|korumak
+prove|v|kanıtlamak
+realize|v|farkına varmak
+recognize|v|tanımak
+refuse|v|reddetmek
+remove|v|kaldırmak, çıkarmak
+repeat|v|tekrarlamak
+replace|v|yerine koymak
+save|v|kurtarmak, biriktirmek
+share|v|paylaşmak
+smile|v|gülümsemek
+laugh|v|gülmek
+cry|v|ağlamak
+shout|v|bağırmak
+throw|v|atmak, fırlatmak
+catch|v|yakalamak
+push|v|itmek
+touch|v|dokunmak
+fill|v|doldurmak
+finish|v|bitirmek
+forget|v|unutmak
+forgive|v|affetmek
+hate|v|nefret etmek
+hope|v|ummak
+hurt|v|incitmek, acımak
+join|v|katılmak
+jump|v|zıplamak
+kiss|v|öpmek
+knock|v|kapıyı çalmak, vurmak
+lie|v|uzanmak; yalan söylemek
+lift|v|kaldırmak
+mind|v|aldırmak, sakıncası olmak
+miss|v|özlemek, kaçırmak
+order|v|sipariş etmek, emretmek
+own|v|sahip olmak
+pick|v|seçmek, toplamak
+plan|v|planlamak
+pray|v|dua etmek
+print|v|yazdırmak, basmak
+promise|v|söz vermek
+rain|v|yağmur yağmak
+relax|v|rahatlamak, dinlenmek
+rent|v|kiralamak
+rest|v|dinlenmek
+ride|v|binmek, sürmek (bisiklet, at)
+ring|v|çalmak (zil), telefon etmek
+rise|v|yükselmek, doğmak (güneş)
+rob|v|soymak
+shake|v|sallamak, titremek
+shine|v|parlamak
+shoot|v|ateş etmek, çekim yapmak
+shop|v|alışveriş yapmak
+shut|v|kapatmak
+sink|v|batmak
+smell|v|kokmak, koklamak
+snow|v|kar yağmak
+solve|v|çözmek
+sound|v|kulağa gelmek, ses çıkarmak
+spell|v|hecelemek
+steal|v|çalmak (hırsızlık)
+study|v|ders çalışmak
+taste|v|tadına bakmak, tadı olmak
+teach|v|öğretmek
+thank|v|teşekkür etmek
+tie|v|bağlamak
+train|v|eğitmek, antrenman yapmak
+visit|v|ziyaret etmek
+wake|v|uyanmak, uyandırmak
+wear|v|giymek, takmak
+worry|v|endişelenmek
+wonder|v|merak etmek
+borrow|v|ödünç almak
+lend|v|ödünç vermek
+break|v|kırmak, bozmak
+burn|v|yanmak, yakmak
+check|v|kontrol etmek
+climb|v|tırmanmak
+collect|v|toplamak, biriktirmek
+compare|v|karşılaştırmak
+complain|v|şikâyet etmek
+count|v|saymak
+cover|v|örtmek, kapsamak
+cross|v|karşıdan karşıya geçmek
+damage|v|zarar vermek
+deliver|v|teslim etmek
+depend|v|bağlı olmak
+design|v|tasarlamak
+destroy|v|yok etmek
+discover|v|keşfetmek
+discuss|v|tartışmak, görüşmek
+divide|v|bölmek
+dream|v|hayal etmek, rüya görmek
+drop|v|düşürmek
+earn|v|kazanmak (para)
+enjoy|v|keyif almak
+enter|v|girmek
+escape|v|kaçmak
+exist|v|var olmak
+fail|v|başarısız olmak
+fight|v|kavga etmek, savaşmak
+fit|v|uymak, sığmak
+fix|v|tamir etmek
+fold|v|katlamak
+guess|v|tahmin etmek
+hang|v|asmak
+hide|v|saklamak, saklanmak
+hit|v|vurmak, çarpmak
+hurry|v|acele etmek
+imagine|v|hayal etmek
+invite|v|davet etmek
+kick|v|tekmelemek
+marry|v|evlenmek
+measure|v|ölçmek
+mix|v|karıştırmak
+notice|v|fark etmek
+obtain|v|elde etmek
+paint|v|boyamak
+park|v|park etmek
+perform|v|sahnelemek, gerçekleştirmek
+plant|v|dikmek (bitki)
+point|v|işaret etmek
+post|v|postalamak, paylaşmak
+pour|v|dökmek
+practise|v|pratik yapmak
+press|v|basmak, bastırmak
+pretend|v|-miş gibi yapmak
+prevent|v|önlemek
+produce|v|üretmek
+publish|v|yayımlamak
+recommend|v|tavsiye etmek
+reply|v|yanıtlamak
+rescue|v|kurtarmak
+search|v|aramak (bir şeyi)
+separate|v|ayırmak
+shop|v|alışveriş yapmak
+sign|v|imzalamak
+skip|v|atlamak, geçmek
+slip|v|kaymak
+spread|v|yaymak, yayılmak
+store|v|depolamak, saklamak
+suffer|v|acı çekmek
+supply|v|tedarik etmek
+surprise|v|şaşırtmak
+survive|v|hayatta kalmak
+swing|v|sallanmak
+tear|v|yırtmak
+test|v|denemek, test etmek
+trust|v|güvenmek
+type|v|yazmak (klavyede)
+vote|v|oy vermek
+warn|v|uyarmak
+waste|v|israf etmek
+weigh|v|tartmak
+whisper|v|fısıldamak
+wish|v|dilemek
+food|n|yemek, yiyecek
+bread|n|ekmek
+meat|n|et
+fish|n|balık
+chicken|n|tavuk
+egg|n|yumurta
+milk|n|süt
+cheese|n|peynir
+rice|n|pirinç, pilav
+fruit|n|meyve
+apple|n|elma
+orange|n|portakal
+banana|n|muz
+vegetable|n|sebze
+potato|n|patates
+tomato|n|domates
+onion|n|soğan
+sugar|n|şeker
+salt|n|tuz
+coffee|n|kahve
+tea|n|çay
+juice|n|meyve suyu
+soup|n|çorba
+cake|n|kek, pasta
+chocolate|n|çikolata
+breakfast|n|kahvaltı
+lunch|n|öğle yemeği
+dinner|n|akşam yemeği
+meal|n|öğün, yemek
+restaurant|n|restoran
+kitchen|n|mutfak
+bedroom|n|yatak odası
+bathroom|n|banyo
+garden|n|bahçe
+floor|n|zemin, kat
+roof|n|çatı
+stairs|n|merdiven
+bed|n|yatak
+chair|n|sandalye
+sofa|n|kanepe
+desk|n|çalışma masası
+lamp|n|lamba
+mirror|n|ayna
+clock|n|duvar saati
+key|n|anahtar
+box|n|kutu
+bag|n|çanta
+bottle|n|şişe
+cup|n|fincan
+glass|n|bardak, cam
+plate|n|tabak
+knife|n|bıçak
+fork|n|çatal
+spoon|n|kaşık
+towel|n|havlu
+soap|n|sabun
+clothes|n|giysiler
+shirt|n|gömlek
+dress|n|elbise
+skirt|n|etek
+trousers|n|pantolon
+jacket|n|ceket
+coat|n|palto, mont
+shoe|n|ayakkabı
+sock|n|çorap
+hat|n|şapka
+glove|n|eldiven
+umbrella|n|şemsiye
+wallet|n|cüzdan
+ring|n|yüzük
+watch|n|kol saati
+dog|n|köpek
+cat|n|kedi
+bird|n|kuş
+horse|n|at
+cow|n|inek
+sheep|n|koyun
+pig|n|domuz
+animal|n|hayvan
+flower|n|çiçek
+grass|n|çimen
+forest|n|orman
+mountain|n|dağ
+river|n|nehir
+lake|n|göl
+sea|n|deniz
+beach|n|plaj, sahil
+island|n|ada
+hill|n|tepe
+sky|n|gökyüzü
+sun|n|güneş
+moon|n|ay (gökyüzü)
+cloud|n|bulut
+rain|n|yağmur
+snow|n|kar
+wind|n|rüzgâr
+weather|n|hava durumu
+temperature|n|sıcaklık
+spring|n|ilkbahar; yay
+summer|n|yaz
+autumn|n|sonbahar
+winter|n|kış
+fire|n|ateş, yangın
+stone|n|taş
+gold|n|altın
+metal|n|metal
+wood|n|tahta, odun; koru
+plastic|n|plastik
+bus|n|otobüs
+train|n|tren
+plane|n|uçak
+ship|n|gemi
+boat|n|tekne
+bike|n|bisiklet
+taxi|n|taksi
+ticket|n|bilet
+station|n|istasyon
+airport|n|havalimanı
+hotel|n|otel
+hospital|n|hastane
+bank|n|banka; kıyı
+shop|n|dükkân
+library|n|kütüphane
+museum|n|müze
+church|n|kilise
+mosque|n|cami
+park|n|park
+bridge|n|köprü
+village|n|köy
+farm|n|çiftlik
+factory|n|fabrika
+map|n|harita
+holiday|n|tatil
+trip|n|gezi
+journey|n|yolculuk
+passport|n|pasaport
+luggage|n|bagaj
+uncle|n|amca, dayı
+aunt|n|teyze, hala
+cousin|n|kuzen
+brother|n|erkek kardeş
+sister|n|kız kardeş
+daughter|n|kız evlat
+husband|n|koca, eş (erkek)
+grandmother|n|büyükanne
+grandfather|n|büyükbaba
+neighbour|n|komşu
+guest|n|misafir
+nurse|n|hemşire
+driver|n|sürücü
+farmer|n|çiftçi
+waiter|n|garson
+artist|n|sanatçı
+writer|n|yazar
+singer|n|şarkıcı
+engineer|n|mühendis
+lawyer|n|avukat
+soldier|n|asker
+pilot|n|pilot
+manager|n|yönetici
+boss|n|patron
+customer|n|müşteri
+nose|n|burun
+mouth|n|ağız
+ear|n|kulak
+tooth|n|diş
+neck|n|boyun
+shoulder|n|omuz
+finger|n|parmak
+leg|n|bacak
+knee|n|diz
+skin|n|deri, cilt
+blood|n|kan
+bone|n|kemik
+brain|n|beyin
+stomach|n|mide
+pain|n|ağrı, acı
+illness|n|hastalık
+medicine|n|ilaç
+colour|n|renk
+shape|n|şekil
+size|n|beden, boyut
+song|n|şarkı
+letter|n|mektup, harf
+email|n|e-posta
+message|n|mesaj
+page|n|sayfa
+pen|n|tükenmez kalem
+pencil|n|kurşun kalem
+dictionary|n|sözlük
+homework|n|ödev
+exam|n|sınav
+lesson|n|ders
+mistake|n|hata
+hobby|n|hobi
+sport|n|spor
+ball|n|top
+match|n|maç; kibrit
+race|n|yarış; ırk
+prize|n|ödül
+gift|n|hediye
+birthday|n|doğum günü
+wedding|n|düğün
+toy|n|oyuncak
+noise|n|gürültü
+luck|n|şans
+dream|n|rüya, hayal
+fear|n|korku
+joke|n|şaka, fıkra
+smile|n|gülümseme
+question|n|soru
+answer|n|cevap
+weekend|n|hafta sonu
+afternoon|n|öğleden sonra
+evening|n|akşam
+tomorrow|n|yarın
+yesterday|n|dün
+future|n|gelecek
+beautiful|adj|güzel
+ugly|adj|çirkin
+pretty|adj|sevimli, güzel
+tall|adj|uzun boylu
+fat|adj|şişman
+thin|adj|ince, zayıf
+heavy|adj|ağır
+light|adj|hafif; açık (renk)
+fast|adj|hızlı
+slow|adj|yavaş
+quick|adj|çabuk
+rich|adj|zengin
+cheap|adj|ucuz
+expensive|adj|pahalı
+busy|adj|meşgul
+tired|adj|yorgun
+hungry|adj|aç
+thirsty|adj|susamış
+sad|adj|üzgün
+angry|adj|kızgın
+afraid|adj|korkmuş
+sick|adj|hasta
+ill|adj|rahatsız, hasta
+well|adj|iyi, sağlıklı
+sure|adj|emin
+glad|adj|memnun
+kind|adj|nazik, iyi kalpli
+friendly|adj|arkadaş canlısı
+polite|adj|kibar
+rude|adj|kaba
+lazy|adj|tembel
+clever|adj|zeki
+stupid|adj|aptal
+funny|adj|komik
+boring|adj|sıkıcı
+interesting|adj|ilginç
+exciting|adj|heyecan verici
+dangerous|adj|tehlikeli
+safe|adj|güvenli
+quiet|adj|sessiz
+loud|adj|yüksek sesli
+clean|adj|temiz
+dirty|adj|kirli
+wet|adj|ıslak
+dry|adj|kuru
+warm|adj|ılık, sıcak
+cool|adj|serin; havalı
+fresh|adj|taze
+sweet|adj|tatlı
+delicious|adj|lezzetli
+empty|adj|boş
+deep|adj|derin
+wide|adj|geniş
+narrow|adj|dar
+bright|adj|parlak
+soft|adj|yumuşak
+famous|adj|ünlü
+favourite|adj|en sevilen
+different|adj|farklı
+correct|adj|doğru
+real|adj|gerçek
+modern|adj|modern
+ancient|adj|antik, çok eski
+lucky|adj|şanslı
+alone|adj|yalnız
+married|adj|evli
+black|adj|siyah
+white|adj|beyaz
+yellow|adj|sarı
+brown|adj|kahverengi
+grey|adj|gri
+pink|adj|pembe
+purple|adj|mor

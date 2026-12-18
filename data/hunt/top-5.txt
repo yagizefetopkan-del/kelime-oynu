@@ -1,0 +1,655 @@
+# En sık kullanılan İngilizce kelimeler — 5. bölüm
+system|n|sistem
+table|n|masa
+talk|n|konuşma, sohbet
+technique|n|teknik
+teenager|n|genç (13-19 yaş)
+telephone|n|telefon
+television|n|televizyon
+temple|n|tapınak
+tension|n|gerginlik
+territory|n|bölge, toprak
+text|n|metin
+theatre|n|tiyatro
+theme|n|tema
+therapy|n|terapi
+threat|n|tehdit
+thumb|n|başparmak
+tip|n|bahşiş; ipucu; uç
+title|n|başlık, unvan
+tool|n|alet
+tournament|n|turnuva
+tower|n|kule
+track|n|iz, pist
+trade|n|ticaret
+tragedy|n|trajedi
+transport|n|ulaşım
+treasure|n|hazine
+treatment|n|tedavi
+trend|n|eğilim, trend
+trial|n|dava; deneme
+trick|n|numara, hile
+troop|n|birlik (asker)
+trouble|n|sorun, dert
+tune|n|melodi
+tunnel|n|tünel
+union|n|birlik, sendika
+unit|n|birim, ünite
+universe|n|evren
+vacation|n|tatil
+variety|n|çeşitlilik
+vehicle|n|araç, taşıt
+version|n|sürüm
+video|n|video
+view|n|manzara
+village|n|köy
+virus|n|virüs
+vision|n|görme; vizyon
+visitor|n|ziyaretçi
+vote|n|oy
+wage|n|ücret, yevmiye
+warning|n|uyarı
+wealth|n|zenginlik
+weapon|n|silah
+website|n|web sitesi
+welfare|n|refah
+wheel|n|tekerlek
+witness|n|tanık
+wood|n|ahşap, odun
+wool|n|yün
+workshop|n|atölye
+yard|n|avlu, bahçe
+zone|n|bölge
+absence|n|yokluk, devamsızlık
+abuse|n|istismar, kötüye kullanım
+academy|n|akademi
+acid|n|asit
+actor|n|aktör
+actress|n|aktris
+adjustment|n|ayarlama, uyum
+admiration|n|hayranlık
+adolescent|n|ergen
+alliance|n|ittifak
+alternative|n|alternatif, seçenek
+angle|n|açı
+ankle|n|ayak bileği
+announcement|n|duyuru
+appetite|n|iştah
+architect|n|mimar
+architecture|n|mimari
+aspect|n|yön
+assumption|n|varsayım
+asset|n|varlık, değer
+athlete|n|atlet, sporcu
+attraction|n|cazibe, turistik yer
+auction|n|açık artırma
+authority|n|yetki, otorite
+automobile|n|otomobil
+autumn|n|sonbahar
+awareness|n|farkındalık
+bacteria|n|bakteri
+bargain|n|kelepir, pazarlık
+basement|n|bodrum
+bean|n|fasulye
+beef|n|sığır eti
+beer|n|bira
+beginning|n|başlangıç
+bell|n|zil, çan
+belt|n|kemer
+bench|n|bank (oturak)
+bet|n|bahis
+bin|n|çöp kutusu
+biography|n|biyografi
+blade|n|bıçak ağzı
+blind|adj|kör
+block|n|blok
+board|n|tahta; yönetim kurulu
+bomb|n|bomba
+bond|n|bağ; tahvil
+boom|n|patlama, ani artış
+boundary|n|sınır
+bowl|n|kâse
+brain|n|beyin
+bread|n|ekmek
+breakthrough|n|atılım, buluş
+bride|n|gelin
+broadcast|n|yayın
+bubble|n|kabarcık
+bucket|n|kova
+bug|n|böcek; yazılım hatası
+bulb|n|ampul
+bullet|n|kurşun (mermi)
+bunch|n|demet, salkım
+cabin|n|kabin, kulübe
+cable|n|kablo
+cage|n|kafes
+calendar|n|takvim
+camera|n|fotoğraf makinesi
+campaign|n|kampanya
+camp|n|kamp
+cancer|n|kanser
+candle|n|mum
+canal|n|kanal (su)
+cap|n|kasket, kapak
+captain|n|kaptan
+carpet|n|halı
+cartoon|n|çizgi film
+castle|n|kale, şato
+cattle|n|sığır
+cave|n|mağara
+ceiling|n|tavan
+certificate|n|sertifika
+champagne|n|şampanya
+championship|n|şampiyona
+chaos|n|kaos
+charm|n|çekicilik
+chart|n|grafik, çizelge
+cheek|n|yanak
+chef|n|aşçıbaşı, şef
+chip|n|cips; çip
+cigarette|n|sigara
+cinema|n|sinema
+circus|n|sirk
+cliff|n|uçurum
+clinic|n|klinik
+cloth|n|kumaş, bez
+coal|n|kömür
+code|n|kod
+coffee|n|kahve
+cognitive|adj|bilişsel
+collapse|n|çöküş
+colony|n|koloni
+comb|n|tarak
+comfort|n|rahatlık
+command|n|komut, emir
+commission|n|komisyon
+companion|n|yol arkadaşı
+compass|n|pusula
+compensation|n|tazminat
+competitor|n|rakip
+component|n|bileşen
+composer|n|besteci
+compromise|n|uzlaşma
+confusion|n|karışıklık
+congress|n|kongre
+conscience|n|vicdan
+consent|n|rıza, onay
+conservation|n|koruma (doğa)
+constitution|n|anayasa
+consultant|n|danışman
+container|n|kap, konteyner
+contest|n|yarışma
+continent|n|kıta
+convention|n|kongre; gelenek
+cookie|n|kurabiye
+corn|n|mısır
+corporation|n|şirket
+cottage|n|kır evi
+cotton|n|pamuk
+council|n|konsey, belediye
+counter|n|tezgâh
+courage|n|cesaret
+cousin|n|kuzen
+craft|n|el sanatı, zanaat
+creature|n|yaratık
+crew|n|ekip
+criminal|n|suçlu
+crown|n|taç
+cruise|n|gemi turu
+crystal|n|kristal
+cup|n|fincan
+cupboard|n|dolap
+curtain|n|perde
+cushion|n|yastık (koltuk)
+dairy|n|süt ürünleri
+dam|n|baraj
+dawn|n|şafak
+deck|n|güverte
+decline|n|düşüş
+defeat|n|yenilgi
+defence|n|savunma
+delight|n|büyük sevinç
+dentist|n|diş hekimi
+deposit|n|depozito
+designer|n|tasarımcı
+dessert|n|tatlı (yemek)
+detective|n|dedektif
+diamond|n|elmas
+diary|n|günlük, ajanda
+dinosaur|n|dinozor
+diploma|n|diploma
+disability|n|engellilik
+discipline|n|disiplin
+dish|n|tabak; yemek
+dispute|n|anlaşmazlık
+diversity|n|çeşitlilik
+divorce|n|boşanma
+dose|n|doz
+dozen|n|düzine
+drawer|n|çekmece
+drawing|n|çizim
+drought|n|kuraklık
+drum|n|davul
+dust|n|toz
+eagle|n|kartal
+earth|n|dünya; toprak
+ecology|n|ekoloji
+elbow|n|dirsek
+electricity|n|elektrik
+elephant|n|fil
+embassy|n|büyükelçilik
+enemy|n|düşman
+engagement|n|nişan; katılım
+enterprise|n|girişim, işletme
+envelope|n|zarf
+equation|n|denklem
+equator|n|ekvator
+essence|n|öz, esas
+evolution|n|evrim
+exception|n|istisna
+excitement|n|heyecan
+excuse|n|bahane
+executive|n|yönetici
+exhaustion|n|bitkinlik
+expedition|n|keşif gezisi
+explosion|n|patlama
+exposure|n|maruz kalma
+fabric|n|kumaş
+faculty|n|fakülte
+fairy|n|peri
+fame|n|ün
+fantasy|n|fantezi, hayal
+fare|n|bilet ücreti
+fate|n|kader
+fence|n|çit
+fever|n|ateş (hastalık)
+fiction|n|kurgu
+file|n|dosya
+filter|n|filtre
+fist|n|yumruk
+flame|n|alev
+fleet|n|filo
+flesh|n|et (vücut)
+flour|n|un
+fluid|n|sıvı
+folk|n|halk
+football|n|futbol
+footprint|n|ayak izi
+forehead|n|alın
+forecast|n|tahmin (hava)
+format|n|biçim
+fountain|n|çeşme
+fraction|n|kesir
+frame|n|çerçeve
+fraud|n|dolandırıcılık
+frog|n|kurbağa
+frontier|n|sınır
+fruit|n|meyve
+funding|n|finansman
+fur|n|kürk
+gallery|n|galeri
+gang|n|çete
+garage|n|garaj
+gate|n|kapı (bahçe), geçit
+gear|n|vites; teçhizat
+gene|n|gen
+genius|n|dâhi
+ghost|n|hayalet
+giant|n|dev
+glacier|n|buzul
+goat|n|keçi
+god|n|tanrı
+grain|n|tahıl, tane
+grandchild|n|torun
+grape|n|üzüm
+grave|n|mezar
+gravity|n|yer çekimi
+greeting|n|selamlama
+grief|n|derin üzüntü
+grocery|n|bakkal
+guitar|n|gitar
+gun|n|silah, tabanca
+gym|n|spor salonu
+habitat|n|yaşam alanı
+hall|n|salon, koridor
+hammer|n|çekiç
+harbour|n|liman
+harm|n|zarar
+harvest|n|hasat
+headache|n|baş ağrısı
+headquarters|n|genel merkez
+heating|n|ısıtma
+helicopter|n|helikopter
+helmet|n|kask
+herb|n|ot, baharat bitkisi
+heritage|n|miras
+hip|n|kalça
+hockey|n|hokey
+honey|n|bal
+hook|n|kanca
+horizon|n|ufuk
+hostage|n|rehine
+housing|n|konut
+hunger|n|açlık
+hunter|n|avcı
+hurricane|n|kasırga
+hypothesis|n|hipotez
+iceberg|n|buzdağı
+icon|n|simge
+ideology|n|ideoloji
+immigrant|n|göçmen
+immigration|n|göç (ülkeye)
+infant|n|bebek
+infection|n|enfeksiyon
+infrastructure|n|altyapı
+inhabitant|n|sakin
+injection|n|iğne, enjeksiyon
+ink|n|mürekkep
+innovation|n|yenilik
+input|n|girdi
+inquiry|n|soruşturma, sorgu
+inspector|n|müfettiş
+instinct|n|içgüdü
+integrity|n|dürüstlük, bütünlük
+interval|n|aralık, ara
+invasion|n|istila
+inventor|n|mucit
+investigation|n|soruşturma
+investor|n|yatırımcı
+iron|n|demir; ütü
+jam|n|reçel; trafik sıkışıklığı
+jaw|n|çene
+jewellery|n|mücevher
+journal|n|dergi, günlük
+joy|n|neşe, sevinç
+jungle|n|orman (tropik)
+jury|n|jüri
+keyboard|n|klavye
+kidney|n|böbrek
+knee|n|diz
+knot|n|düğüm
+ladder|n|merdiven (seyyar)
+lamb|n|kuzu
+lane|n|şerit, dar yol
+laughter|n|kahkaha
+lawn|n|çim alan
+leather|n|deri (malzeme)
+lemon|n|limon
+lens|n|mercek
+liberty|n|özgürlük
+licence|n|ehliyet, lisans
+lid|n|kapak
+lifetime|n|ömür
+lightning|n|şimşek
+lip|n|dudak
+liquid|n|sıvı
+liver|n|karaciğer
+lizard|n|kertenkele
+lobby|n|lobi
+lorry|n|kamyon
+lung|n|akciğer
+magazine|n|dergi
+magic|n|sihir
+mammal|n|memeli
+mansion|n|konak
+manual|n|kılavuz
+marathon|n|maraton
+marble|n|mermer
+mask|n|maske
+mate|n|arkadaş, eş
+mayor|n|belediye başkanı
+meadow|n|çayır
+medal|n|madalya
+melody|n|melodi
+merchant|n|tüccar
+mess|n|karmaşa
+microphone|n|mikrofon
+midnight|n|gece yarısı
+migration|n|göç
+mineral|n|mineral
+minister|n|bakan
+miracle|n|mucize
+missile|n|füze
+mobile|n|cep telefonu
+moisture|n|nem
+monkey|n|maymun
+monument|n|anıt
+mosquito|n|sivrisinek
+motorway|n|otoyol
+mouse|n|fare
+mud|n|çamur
+mushroom|n|mantar
+musician|n|müzisyen
+nail|n|tırnak; çivi
+narrative|n|anlatı
+navy|n|deniz kuvvetleri
+needle|n|iğne
+nest|n|yuva (kuş)
+net|n|ağ, file
+newspaper|n|gazete
+nightmare|n|kâbus
+noon|n|öğle
+nurse|n|hemşire
+nut|n|kuruyemiş, fındık
+oak|n|meşe
+obesity|n|obezite
+obstacle|n|engel
+odour|n|koku (kötü)
+offence|n|suç; hakaret
+offspring|n|yavru, çocuk
+onion|n|soğan
+orbit|n|yörünge
+orchestra|n|orkestra
+organ|n|organ
+outbreak|n|salgın, patlak verme
+oven|n|fırın
+owl|n|baykuş
+oxygen|n|oksijen
+painter|n|ressam
+painting|n|tablo, resim
+palace|n|saray
+palm|n|avuç içi; palmiye
+pan|n|tava
+parade|n|geçit töreni
+parliament|n|meclis, parlamento
+patience|n|sabır
+pavement|n|kaldırım
+pea|n|bezelye
+peak|n|zirve
+pear|n|armut
+pepper|n|biber
+pharmacy|n|eczane
+photograph|n|fotoğraf
+piano|n|piyano
+pile|n|yığın
+pillow|n|yastık
+pin|n|toplu iğne
+pipe|n|boru
+pitch|n|saha; perde (ses)
+pity|n|acıma; yazık
+pizza|n|pizza
+plot|n|olay örgüsü; arsa
+plug|n|fiş, tıkaç
+pole|n|direk; kutup
+portrait|n|portre
+post|n|posta; gönderi
+poster|n|afiş
+pottery|n|çömlekçilik
+powder|n|toz (madde)
+prayer|n|dua
+predator|n|yırtıcı hayvan
+pregnancy|n|hamilelik
+prey|n|av
+prince|n|prens
+princess|n|prenses
+printer|n|yazıcı
+prisoner|n|mahkûm
+privacy|n|mahremiyet
+producer|n|yapımcı, üretici
+pump|n|pompa
+pupil|n|öğrenci; göz bebeği
+puzzle|n|bulmaca
+pyramid|n|piramit
+rabbit|n|tavşan
+racism|n|ırkçılık
+rail|n|ray
+rainbow|n|gökkuşağı
+razor|n|ustura, tıraş bıçağı
+receptionist|n|resepsiyonist
+recording|n|kayıt
+reef|n|resif
+referee|n|hakem
+refrigerator|n|buzdolabı
+refugee|n|mülteci
+rent|n|kira
+reptile|n|sürüngen
+rescue|n|kurtarma
+researcher|n|araştırmacı
+resort|n|tatil yeri
+restriction|n|kısıtlama
+retirement|n|emeklilik
+rib|n|kaburga
+rice|n|pirinç
+riot|n|isyan, ayaklanma
+ritual|n|ritüel
+rocket|n|roket
+rope|n|halat
+rose|n|gül
+route|n|güzergâh
+row|n|sıra; kavga
+rubber|n|lastik, silgi
+rug|n|kilim, küçük halı
+ruin|n|harabe
+rumour|n|söylenti
+sack|n|çuval
+sailor|n|denizci
+saint|n|aziz
+salmon|n|somon
+sand|n|kum
+sandwich|n|sandviç
+sauce|n|sos
+sausage|n|sosis
+scandal|n|skandal
+scar|n|yara izi
+scarf|n|atkı, eşarp
+scheme|n|plan, düzen
+scissors|n|makas
+sculpture|n|heykel
+seal|n|fok; mühür
+seed|n|tohum
+servant|n|hizmetçi
+settlement|n|yerleşim; uzlaşma
+shark|n|köpekbalığı
+sheet|n|çarşaf; sayfa
+shell|n|kabuk
+shield|n|kalkan
+shore|n|kıyı
+shortage|n|kıtlık, eksiklik
+shower|n|duş
+sibling|n|kardeş
+sight|n|görme; manzara
+silk|n|ipek
+sink|n|lavabo
+skeleton|n|iskelet
+sketch|n|taslak çizim
+skull|n|kafatası
+slope|n|yokuş, eğim
+smoke|n|duman
+snack|n|atıştırmalık
+snake|n|yılan
+sock|n|çorap
+soldier|n|asker
+spider|n|örümcek
+spine|n|omurga
+sport|n|spor
+spot|n|benek; yer
+squad|n|ekip, kadro
+square|n|kare; meydan
+stable|adj|istikrarlı
+stamp|n|pul; damga
+statue|n|heykel (anıt)
+steak|n|biftek
+steel|n|çelik
+stem|n|sap, gövde
+stick|n|sopa, çubuk
+sting|n|iğne, sokma
+stock|n|stok; hisse
+storage|n|depolama
+stove|n|ocak, soba
+straw|n|saman; pipet
+strawberry|n|çilek
+stream|n|dere; akış
+stripe|n|çizgi (desen)
+submarine|n|denizaltı
+sum|n|toplam, miktar
+sunrise|n|gün doğumu
+sunset|n|gün batımı
+supper|n|akşam yemeği (hafif)
+surgeon|n|cerrah
+swan|n|kuğu
+sweat|n|ter
+switch|n|şalter, düğme
+sword|n|kılıç
+syllable|n|hece
+tablet|n|tablet; hap
+tail|n|kuyruk
+tale|n|masal
+tank|n|tank; depo
+tap|n|musluk
+tape|n|bant
+tattoo|n|dövme
+taxpayer|n|vergi mükellefi
+tear|n|gözyaşı
+teaspoon|n|çay kaşığı
+telescope|n|teleskop
+tent|n|çadır
+terrorism|n|terörizm
+thief|n|hırsız
+thread|n|iplik
+throat|n|boğaz
+thunder|n|gök gürültüsü
+tide|n|gelgit
+tiger|n|kaplan
+timber|n|kereste
+tin|n|teneke kutu
+toe|n|ayak parmağı
+toilet|n|tuvalet
+tomb|n|türbe, mezar
+tongue|n|dil (organ)
+torch|n|el feneri
+tornado|n|hortum
+tray|n|tepsi
+trophy|n|kupa
+truck|n|kamyon
+trunk|n|gövde; bagaj
+tube|n|tüp; metro
+turkey|n|hindi
+twin|n|ikiz
+tyre|n|lastik (araba)
+uniform|n|üniforma
+valley|n|vadi
+van|n|minibüs, kamyonet
+vase|n|vazo
+vein|n|damar
+venue|n|mekân
+vet|n|veteriner
+villa|n|villa
+vinegar|n|sirke
+violin|n|keman
+volcano|n|yanardağ
+waist|n|bel
+waiter|n|garson
+wardrobe|n|gardırop
+warmth|n|sıcaklık (his)
+wave|n|dalga
+wax|n|balmumu
+whale|n|balina
+wheat|n|buğday
+whistle|n|düdük
+widow|n|dul kadın
+wine|n|şarap
+wire|n|tel
+wolf|n|kurt
+worm|n|solucan
+wound|n|yara
+wrist|n|bilek

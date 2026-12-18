@@ -1,0 +1,557 @@
+# En sık kullanılan İngilizce kelimeler — 4. bölüm
+adapt|v|uyum sağlamak
+advertise|v|reklamını yapmak
+affect|v|etkilemek
+announce|v|duyurmak
+apologise|v|özür dilemek
+appreciate|v|takdir etmek
+approach|v|yaklaşmak
+approve|v|onaylamak
+assist|v|yardım etmek, destek olmak
+assume|v|varsaymak
+attach|v|eklemek, iliştirmek
+attract|v|çekmek, cezbetmek
+bake|v|fırında pişirmek
+bend|v|eğmek, bükmek
+bite|v|ısırmak
+bleed|v|kanamak
+breathe|v|nefes almak
+calculate|v|hesaplamak
+cancel|v|iptal etmek
+chat|v|sohbet etmek
+cheer|v|tezahürat yapmak
+combine|v|birleştirmek
+commit|v|işlemek (suç), adamak
+compare|v|karşılaştırmak
+concern|v|ilgilendirmek, endişelendirmek
+conclude|v|sonuca varmak
+conduct|v|yürütmek
+consist|v|oluşmak
+construct|v|inşa etmek
+consume|v|tüketmek
+contact|v|iletişime geçmek
+contribute|v|katkıda bulunmak
+convert|v|dönüştürmek
+copy|v|kopyalamak
+correct|v|düzeltmek
+create|v|yaratmak
+criticise|v|eleştirmek
+decline|v|azalmak; reddetmek
+decorate|v|süslemek
+decrease|v|azalmak
+define|v|tanımlamak
+delete|v|silmek
+demonstrate|v|göstermek, kanıtlamak
+depart|v|kalkmak, ayrılmak
+detect|v|tespit etmek
+differ|v|farklı olmak
+dig|v|kazmak
+disagree|v|katılmamak
+dislike|v|sevmemek
+download|v|indirmek
+educate|v|eğitmek
+elect|v|seçmek (oyla)
+emerge|v|ortaya çıkmak
+employ|v|işe almak
+encounter|v|karşılaşmak
+ensure|v|sağlamak, garanti etmek
+estimate|v|tahmin etmek
+evaluate|v|değerlendirmek
+exaggerate|v|abartmak
+expand|v|genişlemek
+explore|v|keşfetmek
+export|v|ihraç etmek
+import|v|ithal etmek
+extend|v|uzatmak
+fear|v|korkmak
+float|v|yüzmek (su üstünde)
+focus|v|odaklanmak
+found|v|kurmak (kurum)
+freeze|v|donmak
+frighten|v|korkutmak
+gather|v|toplamak, toplanmak
+glance|v|göz atmak
+grab|v|kapmak
+hesitate|v|tereddüt etmek
+hire|v|kiralamak, işe almak
+hunt|v|avlanmak
+illustrate|v|örneklemek, resimlemek
+indicate|v|göstermek, işaret etmek
+install|v|kurmak, yüklemek
+intend|v|niyet etmek
+interrupt|v|sözünü kesmek
+judge|v|yargılamak
+justify|v|haklı çıkarmak
+lack|v|eksik olmak
+land|v|iniş yapmak
+launch|v|başlatmak, piyasaya sürmek
+lock|v|kilitlemek
+maintain|v|sürdürmek, bakımını yapmak
+mark|v|işaretlemek, not vermek
+match|v|eşleşmek
+melt|v|erimek
+monitor|v|izlemek, takip etmek
+negotiate|v|pazarlık etmek
+observe|v|gözlemlemek
+occupy|v|işgal etmek, meşgul etmek
+occur|v|meydana gelmek
+operate|v|çalıştırmak, ameliyat etmek
+oppose|v|karşı çıkmak
+pack|v|toplamak (bavul), paketlemek
+participate|v|katılmak
+permit|v|izin vermek
+possess|v|sahip olmak
+postpone|v|ertelemek
+praise|v|övmek
+preserve|v|korumak, muhafaza etmek
+prevent|v|engellemek
+promote|v|tanıtmak, terfi ettirmek
+pronounce|v|telaffuz etmek
+protest|v|protesto etmek
+purchase|v|satın almak
+pursue|v|peşinden gitmek
+qualify|v|hak kazanmak
+quit|v|bırakmak
+rank|v|sıralamak
+recall|v|hatırlamak
+record|v|kaydetmek
+recycle|v|geri dönüştürmek
+reject|v|reddetmek
+release|v|serbest bırakmak, yayınlamak
+rescue|v|kurtarmak
+reserve|v|rezervasyon yapmak
+resign|v|istifa etmek
+resist|v|direnmek
+resolve|v|çözmek
+restore|v|onarmak, eski hâline getirmek
+retire|v|emekli olmak
+rush|v|acele etmek
+scan|v|taramak
+scream|v|çığlık atmak
+seize|v|ele geçirmek
+shift|v|değiştirmek, kaydırmak
+sign|v|imzalamak
+specialise|v|uzmanlaşmak
+spill|v|dökmek
+split|v|bölmek
+stare|v|dik dik bakmak
+steal|v|çalmak
+stick|v|yapıştırmak
+stretch|v|germek, esnemek
+strike|v|vurmak; grev yapmak
+submit|v|teslim etmek, sunmak
+substitute|v|yerine koymak
+surround|v|kuşatmak, çevrelemek
+suspect|v|şüphelenmek
+swallow|v|yutmak
+switch|v|değiştirmek, açıp kapamak
+threaten|v|tehdit etmek
+tidy|v|toplamak, düzenlemek
+transfer|v|aktarmak
+translate|v|çevirmek (dil)
+transport|v|taşımak
+trap|v|tuzağa düşürmek
+upload|v|yüklemek (internete)
+upset|v|üzmek
+urge|v|teşvik etmek, ısrar etmek
+volunteer|v|gönüllü olmak
+wander|v|dolaşmak
+wipe|v|silmek (bezle)
+wrap|v|sarmak, paketlemek
+yell|v|bağırmak
+access|n|erişim
+achievement|n|başarı (elde edilen)
+activity|n|etkinlik
+addition|n|ekleme
+administration|n|yönetim
+admission|n|giriş, kabul
+adventure|n|macera
+advertisement|n|reklam
+agency|n|ajans
+agriculture|n|tarım
+aid|n|yardım
+aim|n|amaç
+alarm|n|alarm
+alcohol|n|alkol
+ambition|n|hırs, tutku
+analysis|n|analiz
+ancestor|n|ata
+anniversary|n|yıl dönümü
+anxiety|n|kaygı
+appearance|n|görünüş
+application|n|başvuru; uygulama
+approval|n|onay
+argument|n|tartışma; argüman
+arrangement|n|düzenleme
+arrival|n|varış
+aspect|n|yön, boyut
+assessment|n|değerlendirme
+assignment|n|ödev, görev
+atmosphere|n|atmosfer, ortam
+attack|n|saldırı
+award|n|ödül
+background|n|geçmiş, arka plan
+baggage|n|bagaj
+barrier|n|engel
+basis|n|temel
+battery|n|pil
+bay|n|koy
+beard|n|sakal
+behalf|n|adına
+biology|n|biyoloji
+blanket|n|battaniye
+boot|n|bot, çizme
+brand|n|marka
+breath|n|nefes
+brick|n|tuğla
+burden|n|yük
+candidate|n|aday
+capital|n|başkent; sermaye
+capacity|n|kapasite
+carbon|n|karbon
+cash|n|nakit
+category|n|kategori
+cell|n|hücre
+century|n|yüzyıl
+ceremony|n|tören
+chain|n|zincir
+chairman|n|başkan (kurul)
+channel|n|kanal
+chapter|n|bölüm (kitap)
+charity|n|hayır kurumu
+chemical|n|kimyasal madde
+chemistry|n|kimya
+chest|n|göğüs; sandık
+childhood|n|çocukluk
+circle|n|daire, çember
+circumstance|n|koşul
+classroom|n|sınıf
+client|n|müşteri
+clue|n|ipucu
+coach|n|antrenör; otobüs
+collection|n|koleksiyon
+colleague|n|iş arkadaşı
+column|n|sütun
+comedy|n|komedi
+comfort|n|konfor, rahatlık
+commercial|n|reklam filmi
+commitment|n|bağlılık, taahhüt
+committee|n|komite
+communication|n|iletişim
+comparison|n|karşılaştırma
+complaint|n|şikâyet
+concept|n|kavram
+concern|n|endişe
+concert|n|konser
+conclusion|n|sonuç
+conflict|n|çatışma
+connection|n|bağlantı
+consequence|n|sonuç (genelde olumsuz)
+construction|n|inşaat
+consumer|n|tüketici
+contact|n|temas, iletişim
+content|n|içerik
+context|n|bağlam
+contract|n|sözleşme
+contrast|n|zıtlık
+contribution|n|katkı
+convenience|n|kolaylık
+cooperation|n|iş birliği
+crash|n|kaza, çarpışma
+credit|n|kredi
+crew|n|mürettebat, ekip
+crisis|n|kriz
+criticism|n|eleştiri
+crop|n|ekin, mahsul
+cure|n|tedavi, çare
+custom|n|gelenek, âdet
+cycle|n|döngü
+damage|n|hasar
+database|n|veritabanı
+deadline|n|son teslim tarihi
+debate|n|tartışma, münazara
+decade|n|on yıl
+definition|n|tanım
+delivery|n|teslimat
+demand|n|talep
+democracy|n|demokrasi
+departure|n|kalkış
+deposit|n|depozito
+depression|n|depresyon
+description|n|tarif, betimleme
+desire|n|arzu
+destination|n|varış yeri
+device|n|cihaz
+diagram|n|şema
+dialogue|n|diyalog
+difficulty|n|zorluk
+dinosaur|n|dinozor
+disaster|n|felaket
+discount|n|indirim
+discovery|n|keşif
+discussion|n|tartışma, görüşme
+display|n|sergileme, ekran
+document|n|belge
+domestic|adj|yerli, evle ilgili
+draft|n|taslak
+drama|n|drama
+duration|n|süre
+earthquake|n|deprem
+edge|n|kenar
+edition|n|baskı (kitap)
+editor|n|editör
+efficiency|n|verimlilik
+element|n|öğe, element
+emergency|n|acil durum
+emphasis|n|vurgu
+empire|n|imparatorluk
+employer|n|işveren
+employment|n|istihdam
+engineering|n|mühendislik
+entertainment|n|eğlence
+enthusiasm|n|coşku, heves
+entry|n|giriş, kayıt
+episode|n|bölüm (dizi)
+equality|n|eşitlik
+era|n|çağ, dönem
+essay|n|deneme, kompozisyon
+estate|n|mülk, emlak
+evening|n|akşam
+exam|n|sınav
+existence|n|varlık
+expansion|n|genişleme
+expectation|n|beklenti
+expense|n|masraf
+experiment|n|deney
+exploration|n|keşif, inceleme
+expression|n|ifade
+extent|n|ölçü, kapsam
+facility|n|tesis, olanak
+faith|n|inanç
+fame|n|şöhret
+fan|n|hayran; vantilatör
+fault|n|kusur, hata
+fee|n|ücret
+festival|n|festival
+fiction|n|kurgu
+finance|n|finans
+finding|n|bulgu
+flag|n|bayrak
+flavour|n|tat, aroma
+flood|n|sel
+fog|n|sis
+fortune|n|servet; talih
+foundation|n|temel; vakıf
+freedom|n|özgürlük
+frequency|n|sıklık
+funeral|n|cenaze töreni
+gap|n|boşluk, açık
+gender|n|cinsiyet
+genre|n|tür (sanat)
+grade|n|not; sınıf
+graduate|n|mezun
+guarantee|n|garanti
+guilt|n|suçluluk
+headline|n|manşet
+hell|n|cehennem
+heaven|n|cennet
+highlight|n|en önemli an
+horror|n|korku (tür)
+host|n|ev sahibi; sunucu
+household|n|hane
+identity|n|kimlik
+illusion|n|yanılsama
+imagination|n|hayal gücü
+impact|n|etki
+impression|n|izlenim
+improvement|n|gelişme, iyileşme
+incident|n|olay
+independence|n|bağımsızlık
+indication|n|belirti
+inflation|n|enflasyon
+ingredient|n|malzeme (yemek)
+initiative|n|girişim, inisiyatif
+insight|n|içgörü
+inspiration|n|ilham
+institution|n|kurum
+instruction|n|talimat
+insurance|n|sigorta
+intelligence|n|zekâ; istihbarat
+intention|n|niyet
+investment|n|yatırım
+jail|n|hapishane
+journey|n|yolculuk
+justice|n|adalet
+kingdom|n|krallık
+label|n|etiket
+laboratory|n|laboratuvar
+landscape|n|manzara
+laptop|n|dizüstü bilgisayar
+layer|n|katman
+leadership|n|liderlik
+league|n|lig
+lecture|n|ders, konferans
+legend|n|efsane
+leisure|n|boş zaman
+lifestyle|n|yaşam tarzı
+literature|n|edebiyat
+loan|n|kredi, borç
+location|n|konum
+logic|n|mantık
+luxury|n|lüks
+mail|n|posta
+majority|n|çoğunluk
+manner|n|tavır, şekil
+margin|n|kenar boşluğu; fark
+marriage|n|evlilik
+mass|n|kütle, yığın
+massage|n|masaj
+meaning|n|anlam
+measure|n|önlem; ölçü
+mechanic|n|tamirci
+media|n|medya
+membership|n|üyelik
+mess|n|dağınıklık
+minority|n|azınlık
+mission|n|görev, misyon
+mixture|n|karışım
+moment|n|an
+monster|n|canavar
+motivation|n|motivasyon
+motor|n|motor
+murder|n|cinayet
+muscle|n|kas
+mystery|n|gizem
+myth|n|efsane, mit
+neighbourhood|n|mahalle
+nerve|n|sinir
+novel|n|roman
+nutrition|n|beslenme
+obligation|n|yükümlülük
+occasion|n|vesile, durum
+ocean|n|okyanus
+operation|n|ameliyat; operasyon
+opponent|n|rakip
+origin|n|köken
+outcome|n|sonuç
+output|n|çıktı
+pace|n|tempo, hız
+panic|n|panik
+partner|n|ortak, partner
+passion|n|tutku
+pattern|n|desen, örüntü
+payment|n|ödeme
+penalty|n|ceza; penaltı
+pension|n|emekli maaşı
+percentage|n|yüzde
+performance|n|performans
+pet|n|evcil hayvan
+phase|n|aşama
+philosophy|n|felsefe
+phrase|n|ifade, söz öbeği
+physics|n|fizik
+planet|n|gezegen
+platform|n|platform, peron
+pleasure|n|zevk
+poet|n|şair
+poison|n|zehir
+politics|n|siyaset
+portion|n|porsiyon, pay
+pot|n|tencere, saksı
+potential|n|potansiyel
+preference|n|tercih
+presence|n|varlık, huzur
+presentation|n|sunum
+pride|n|gurur
+priest|n|rahip
+principle|n|ilke
+priority|n|öncelik
+procedure|n|prosedür, işlem
+profession|n|meslek
+professor|n|profesör
+proof|n|kanıt
+proportion|n|oran
+protection|n|koruma
+publication|n|yayın
+punishment|n|ceza
+qualification|n|nitelik, yeterlilik
+queen|n|kraliçe
+king|n|kral
+queue|n|kuyruk, sıra
+quote|n|alıntı
+radio|n|radyo
+rank|n|rütbe, sıra
+reaction|n|tepki
+reader|n|okuyucu
+reality|n|gerçeklik
+recession|n|durgunluk
+reference|n|referans, kaynak
+reform|n|reform
+region|n|bölge
+relative|n|akraba
+relief|n|rahatlama
+reputation|n|itibar, ün
+request|n|talep, rica
+requirement|n|gereklilik
+rescue|n|kurtarma
+reservation|n|rezervasyon
+resident|n|sakin, oturan
+revenue|n|gelir (kurum)
+revolution|n|devrim
+rhythm|n|ritim
+rival|n|rakip
+robot|n|robot
+routine|n|rutin
+rubbish|n|çöp; saçmalık
+salad|n|salata
+satellite|n|uydu
+scale|n|ölçek
+schedule|n|program, takvim
+scholarship|n|burs
+scientist|n|bilim insanı
+score|n|skor, puan
+script|n|senaryo
+sculpture|n|heykel
+seat|n|koltuk, yer
+sector|n|sektör
+self|n|benlik
+sentence|n|cümle; ceza
+session|n|oturum
+shame|n|utanç
+shelf|n|raf
+shelter|n|barınak
+shock|n|şok
+signal|n|sinyal
+silence|n|sessizlik
+silver|n|gümüş
+sir|n|efendim
+slave|n|köle
+slice|n|dilim
+soil|n|toprak
+soul|n|ruh
+speaker|n|konuşmacı; hoparlör
+species|n|tür (canlı)
+speech|n|konuşma, söylev
+spirit|n|ruh, moral
+sponsor|n|sponsor
+stadium|n|stadyum
+staff|n|personel
+statement|n|açıklama, beyan
+statistics|n|istatistik
+status|n|statü, durum
+steam|n|buhar
+stomach|n|mide
+storm|n|fırtına
+strategy|n|strateji
+strength|n|güç, kuvvet
+string|n|ip, tel
+studio|n|stüdyo
+substance|n|madde
+suburb|n|banliyö
+suitcase|n|bavul
+summary|n|özet
+supermarket|n|süpermarket
+surgery|n|ameliyat
+survival|n|hayatta kalma
+suspect|n|şüpheli
+sympathy|n|anlayış, sempati

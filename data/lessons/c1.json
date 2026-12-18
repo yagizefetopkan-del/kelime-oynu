@@ -1,0 +1,100 @@
+{
+  "_note": "C1 (İleri) dünyası. Türkçe anlamlar ve örnek cümleler bu proje için yazıldı (Oxford listelerinden kopyalanmadı).",
+  "lessons": [
+    {
+      "order": 1,
+      "topic": "academic",
+      "title": "Akademik dil",
+      "words": [
+        { "term": "comprehensive", "meaning_tr": "kapsamlı", "pos": "adj", "example_en": "The book gives a comprehensive overview.", "example_tr": "Kitap kapsamlı bir genel bakış sunuyor." },
+        { "term": "substantial", "meaning_tr": "önemli, büyük (miktar)", "pos": "adj", "example_en": "They received a substantial amount of money.", "example_tr": "Önemli miktarda para aldılar." },
+        { "term": "coherent", "meaning_tr": "tutarlı", "pos": "adj", "example_en": "Your essay should be coherent.", "example_tr": "Yazın tutarlı olmalı." },
+        { "term": "albeit", "meaning_tr": "-se de, gerçi", "pos": "conj", "example_en": "It worked, albeit slowly.", "example_tr": "Yavaş da olsa işe yaradı." },
+        { "term": "prevalent", "meaning_tr": "yaygın", "pos": "adj", "example_en": "This disease is prevalent in hot countries.", "example_tr": "Bu hastalık sıcak ülkelerde yaygındır." },
+        { "term": "methodology", "meaning_tr": "yöntem bilimi, metodoloji", "pos": "noun", "example_en": "The methodology of the study is clear.", "example_tr": "Çalışmanın metodolojisi açık." },
+        { "term": "empirical", "meaning_tr": "deneysel, gözleme dayalı", "pos": "adj", "example_en": "There is little empirical evidence.", "example_tr": "Çok az deneysel kanıt var." },
+        { "term": "framework", "meaning_tr": "çerçeve", "pos": "noun", "example_en": "We need a legal framework for AI.", "example_tr": "Yapay zekâ için yasal bir çerçeveye ihtiyacımız var." },
+        { "term": "cite", "meaning_tr": "kaynak göstermek, alıntılamak", "pos": "verb", "example_en": "You must cite your sources.", "example_tr": "Kaynaklarını göstermelisin." },
+        { "term": "thesis", "meaning_tr": "tez", "pos": "noun", "example_en": "She is writing her thesis on migration.", "example_tr": "Göç üzerine tezini yazıyor." },
+        { "term": "paradigm", "meaning_tr": "paradigma, model", "pos": "noun", "example_en": "This was a paradigm shift in science.", "example_tr": "Bu, bilimde bir paradigma değişimiydi." },
+        { "term": "hence", "meaning_tr": "bu nedenle, dolayısıyla", "pos": "adv", "example_en": "The data was incomplete; hence the error.", "example_tr": "Veri eksikti; hata bu nedenle oluştu." }
+      ]
+    },
+    {
+      "order": 2,
+      "topic": "abstract",
+      "title": "Soyut kavramlar",
+      "words": [
+        { "term": "notion", "meaning_tr": "kavram, fikir", "pos": "noun", "example_en": "The notion of freedom is complex.", "example_tr": "Özgürlük kavramı karmaşıktır." },
+        { "term": "inevitable", "meaning_tr": "kaçınılmaz", "pos": "adj", "example_en": "Change is inevitable.", "example_tr": "Değişim kaçınılmazdır." },
+        { "term": "integrity", "meaning_tr": "dürüstlük; bütünlük", "pos": "noun", "example_en": "He is a man of integrity.", "example_tr": "O dürüst bir adamdır." },
+        { "term": "ambiguity", "meaning_tr": "belirsizlik, muğlaklık", "pos": "noun", "example_en": "There is some ambiguity in the text.", "example_tr": "Metinde biraz belirsizlik var." },
+        { "term": "consciousness", "meaning_tr": "bilinç", "pos": "noun", "example_en": "The patient lost consciousness.", "example_tr": "Hasta bilincini kaybetti." },
+        { "term": "essence", "meaning_tr": "öz, esas", "pos": "noun", "example_en": "The essence of the problem is trust.", "example_tr": "Sorunun özü güvendir." },
+        { "term": "perception", "meaning_tr": "algı", "pos": "noun", "example_en": "Public perception of the brand changed.", "example_tr": "Markanın kamuoyundaki algısı değişti." },
+        { "term": "dilemma", "meaning_tr": "ikilem", "pos": "noun", "example_en": "She faced a difficult dilemma.", "example_tr": "Zor bir ikilemle karşılaştı." },
+        { "term": "autonomy", "meaning_tr": "özerklik", "pos": "noun", "example_en": "Students need more autonomy.", "example_tr": "Öğrencilerin daha fazla özerkliğe ihtiyacı var." },
+        { "term": "legitimacy", "meaning_tr": "meşruiyet", "pos": "noun", "example_en": "The legitimacy of the election was questioned.", "example_tr": "Seçimin meşruiyeti sorgulandı." },
+        { "term": "nuance", "meaning_tr": "nüans, ince ayrım", "pos": "noun", "example_en": "Good writers notice every nuance.", "example_tr": "İyi yazarlar her nüansı fark eder." },
+        { "term": "paradox", "meaning_tr": "paradoks, çelişki", "pos": "noun", "example_en": "It is a paradox that more choice can make us unhappy.", "example_tr": "Daha fazla seçeneğin bizi mutsuz edebilmesi bir paradokstur." }
+      ]
+    },
+    {
+      "order": 3,
+      "topic": "analysis",
+      "title": "Analiz ve değerlendirme",
+      "words": [
+        { "term": "mitigate", "meaning_tr": "hafifletmek, azaltmak", "pos": "verb", "example_en": "We must mitigate the risks.", "example_tr": "Riskleri azaltmalıyız." },
+        { "term": "undermine", "meaning_tr": "zayıflatmak, baltalamak", "pos": "verb", "example_en": "These lies undermine trust.", "example_tr": "Bu yalanlar güveni zayıflatır." },
+        { "term": "discrepancy", "meaning_tr": "tutarsızlık, fark", "pos": "noun", "example_en": "There is a discrepancy between the two reports.", "example_tr": "İki rapor arasında bir tutarsızlık var." },
+        { "term": "deteriorate", "meaning_tr": "kötüleşmek", "pos": "verb", "example_en": "His health began to deteriorate.", "example_tr": "Sağlığı kötüleşmeye başladı." },
+        { "term": "advocate", "meaning_tr": "savunmak; savunucu", "pos": "verb", "example_en": "Many experts advocate early education.", "example_tr": "Birçok uzman erken eğitimi savunuyor." },
+        { "term": "correlation", "meaning_tr": "ilişki, korelasyon", "pos": "noun", "example_en": "There is a strong correlation between sleep and health.", "example_tr": "Uyku ile sağlık arasında güçlü bir ilişki var." },
+        { "term": "implication", "meaning_tr": "olası sonuç, etki; ima", "pos": "noun", "example_en": "Think about the implication of this decision.", "example_tr": "Bu kararın olası sonucunu düşün." },
+        { "term": "scrutiny", "meaning_tr": "yakından inceleme", "pos": "noun", "example_en": "The plan is under close scrutiny.", "example_tr": "Plan yakından inceleniyor." },
+        { "term": "feasible", "meaning_tr": "uygulanabilir, yapılabilir", "pos": "adj", "example_en": "Is the plan feasible?", "example_tr": "Plan uygulanabilir mi?" },
+        { "term": "underlying", "meaning_tr": "temelde yatan", "pos": "adj", "example_en": "We must find the underlying cause.", "example_tr": "Temelde yatan nedeni bulmalıyız." },
+        { "term": "trend", "meaning_tr": "eğilim", "pos": "noun", "example_en": "This trend will continue.", "example_tr": "Bu eğilim devam edecek." },
+        { "term": "assess", "meaning_tr": "değerlendirmek", "pos": "verb", "example_en": "Teachers assess students in many ways.", "example_tr": "Öğretmenler öğrencileri birçok yolla değerlendirir." }
+      ]
+    },
+    {
+      "order": 4,
+      "topic": "writing",
+      "title": "IELTS Writing dili",
+      "words": [
+        { "term": "furthermore", "meaning_tr": "dahası, ayrıca", "pos": "adv", "example_en": "Furthermore, the cost is too high.", "example_tr": "Dahası, maliyet çok yüksek." },
+        { "term": "consequently", "meaning_tr": "sonuç olarak, bu yüzden", "pos": "adv", "example_en": "He missed the bus and consequently arrived late.", "example_tr": "Otobüsü kaçırdı ve bu yüzden geç kaldı." },
+        { "term": "nonetheless", "meaning_tr": "buna rağmen", "pos": "adv", "example_en": "The task was hard; nonetheless, they succeeded.", "example_tr": "Görev zordu; buna rağmen başardılar." },
+        { "term": "whereby", "meaning_tr": "(ki) onunla, aracılığıyla", "pos": "adv", "example_en": "They created a system whereby users vote online.", "example_tr": "Kullanıcıların çevrim içi oy verdiği bir sistem kurdular." },
+        { "term": "illustrate", "meaning_tr": "örneklerle açıklamak, göstermek", "pos": "verb", "example_en": "Let me illustrate this with an example.", "example_tr": "Bunu bir örnekle açıklayayım." },
+        { "term": "outweigh", "meaning_tr": "ağır basmak", "pos": "verb", "example_en": "The benefits outweigh the risks.", "example_tr": "Faydalar risklerden ağır basıyor." },
+        { "term": "detrimental", "meaning_tr": "zararlı", "pos": "adj", "example_en": "Smoking is detrimental to health.", "example_tr": "Sigara sağlığa zararlıdır." },
+        { "term": "beneficial", "meaning_tr": "faydalı, yararlı", "pos": "adj", "example_en": "Exercise is beneficial for the mind.", "example_tr": "Egzersiz zihin için faydalıdır." },
+        { "term": "predominantly", "meaning_tr": "ağırlıklı olarak", "pos": "adv", "example_en": "The audience was predominantly young.", "example_tr": "Seyirciler ağırlıklı olarak gençti." },
+        { "term": "fluctuate", "meaning_tr": "dalgalanmak, inip çıkmak", "pos": "verb", "example_en": "Prices fluctuate during the year.", "example_tr": "Fiyatlar yıl içinde dalgalanır." },
+        { "term": "considerable", "meaning_tr": "hatırı sayılır, epey", "pos": "adj", "example_en": "It took a considerable amount of time.", "example_tr": "Hatırı sayılır bir zaman aldı." },
+        { "term": "in conclusion", "meaning_tr": "sonuç olarak (yazının sonunda)", "pos": "phrase", "example_en": "In conclusion, both views have merit.", "example_tr": "Sonuç olarak, iki görüşün de haklı yanları var." }
+      ]
+    },
+    {
+      "order": 5,
+      "topic": "speaking",
+      "title": "IELTS Speaking dili",
+      "words": [
+        { "term": "arguably", "meaning_tr": "pek çoklarına göre, muhtemelen", "pos": "adv", "example_en": "She is arguably the best player.", "example_tr": "Muhtemelen en iyi oyuncu o." },
+        { "term": "by and large", "meaning_tr": "genel olarak", "pos": "phrase", "example_en": "By and large, the trip was a success.", "example_tr": "Genel olarak gezi başarılıydı." },
+        { "term": "to some extent", "meaning_tr": "bir dereceye kadar", "pos": "phrase", "example_en": "I agree to some extent.", "example_tr": "Bir dereceye kadar katılıyorum." },
+        { "term": "it goes without saying", "meaning_tr": "söylemeye gerek yok", "pos": "phrase", "example_en": "It goes without saying that health is important.", "example_tr": "Sağlığın önemli olduğunu söylemeye gerek yok." },
+        { "term": "compelling", "meaning_tr": "ikna edici, güçlü", "pos": "adj", "example_en": "She made a compelling argument.", "example_tr": "İkna edici bir argüman sundu." },
+        { "term": "eloquent", "meaning_tr": "etkili ve akıcı konuşan", "pos": "adj", "example_en": "He gave an eloquent speech.", "example_tr": "Etkili bir konuşma yaptı." },
+        { "term": "versatile", "meaning_tr": "çok yönlü", "pos": "adj", "example_en": "She is a versatile actress.", "example_tr": "Çok yönlü bir oyuncu." },
+        { "term": "tremendous", "meaning_tr": "muazzam, çok büyük", "pos": "adj", "example_en": "It was a tremendous experience.", "example_tr": "Muazzam bir deneyimdi." },
+        { "term": "reminisce", "meaning_tr": "(geçmişi) anmak, yâd etmek", "pos": "verb", "example_en": "We love to reminisce about our school days.", "example_tr": "Okul günlerimizi yâd etmeyi severiz." },
+        { "term": "overwhelming", "meaning_tr": "ezici, çok yoğun", "pos": "adj", "example_en": "The support was overwhelming.", "example_tr": "Destek çok büyüktü." },
+        { "term": "spontaneous", "meaning_tr": "kendiliğinden, plansız", "pos": "adj", "example_en": "It was a spontaneous decision.", "example_tr": "Plansız bir karardı." },
+        { "term": "elaborate", "meaning_tr": "ayrıntılandırmak, açmak", "pos": "verb", "example_en": "Could you elaborate on that?", "example_tr": "Bunu biraz açabilir misin?" }
+      ]
+    }
+  ]
+}

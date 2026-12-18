@@ -1,0 +1,33 @@
+{
+  "name": "ingilizce-kelime-oyunu",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "data:ngsl": "tsx scripts/seed/import-ngsl.ts",
+    "data:dictionary": "tsx scripts/seed/fetch-dictionary.ts",
+    "data:tatoeba": "tsx scripts/seed/import-tatoeba.ts"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.41.1",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "dotenv": "^16.4.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  }
+}

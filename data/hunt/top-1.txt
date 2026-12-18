@@ -1,0 +1,492 @@
+# En sık kullanılan İngilizce kelimeler — 1. bölüm (yaklaşık sıklık sırası).
+# Bu proje için yazılmıştır; Oxford 3000 listesinden kopyalanmamıştır.
+# Biçim: kelime|tür|Türkçe
+be|v|olmak
+have|v|sahip olmak
+do|v|yapmak
+say|v|söylemek
+go|v|gitmek
+get|v|almak, elde etmek
+make|v|yapmak, üretmek
+know|v|bilmek
+think|v|düşünmek
+take|v|almak, götürmek
+see|v|görmek
+come|v|gelmek
+want|v|istemek
+look|v|bakmak
+use|v|kullanmak
+find|v|bulmak
+give|v|vermek
+tell|v|anlatmak, söylemek
+work|v|çalışmak
+call|v|aramak, seslenmek
+try|v|denemek
+ask|v|sormak
+need|v|ihtiyaç duymak
+feel|v|hissetmek
+become|v|olmak, -leşmek
+leave|v|ayrılmak, bırakmak
+put|v|koymak
+mean|v|anlamına gelmek
+keep|v|tutmak, saklamak
+let|v|izin vermek
+begin|v|başlamak
+seem|v|görünmek, gibi gelmek
+help|v|yardım etmek
+talk|v|konuşmak
+turn|v|dönmek, çevirmek
+start|v|başlamak, başlatmak
+show|v|göstermek
+hear|v|duymak
+play|v|oynamak, çalmak
+run|v|koşmak
+move|v|hareket etmek, taşınmak
+like|v|sevmek, hoşlanmak
+live|v|yaşamak
+believe|v|inanmak
+hold|v|tutmak
+bring|v|getirmek
+happen|v|olmak, meydana gelmek
+write|v|yazmak
+provide|v|sağlamak
+sit|v|oturmak
+stand|v|ayakta durmak
+lose|v|kaybetmek
+pay|v|ödemek
+meet|v|tanışmak, buluşmak
+include|v|içermek
+continue|v|devam etmek
+set|v|ayarlamak, koymak
+learn|v|öğrenmek
+change|v|değiştirmek, değişmek
+lead|v|yönetmek, yol göstermek
+understand|v|anlamak
+watch|v|izlemek
+follow|v|takip etmek
+stop|v|durmak, durdurmak
+create|v|yaratmak, oluşturmak
+speak|v|konuşmak (bir dili)
+read|v|okumak
+allow|v|izin vermek, olanak tanımak
+add|v|eklemek
+spend|v|harcamak, geçirmek
+grow|v|büyümek, yetiştirmek
+open|v|açmak
+walk|v|yürümek
+win|v|kazanmak (yarış, oyun)
+offer|v|teklif etmek, sunmak
+remember|v|hatırlamak
+love|v|sevmek, aşık olmak
+consider|v|göz önünde bulundurmak
+appear|v|görünmek, ortaya çıkmak
+buy|v|satın almak
+wait|v|beklemek
+serve|v|hizmet etmek, servis yapmak
+die|v|ölmek
+send|v|göndermek
+expect|v|beklemek, ummak
+build|v|inşa etmek
+stay|v|kalmak
+fall|v|düşmek
+cut|v|kesmek
+reach|v|ulaşmak
+kill|v|öldürmek
+remain|v|kalmak, olduğu gibi durmak
+suggest|v|önermek
+raise|v|kaldırmak, yükseltmek
+pass|v|geçmek, uzatmak
+sell|v|satmak
+require|v|gerektirmek
+report|v|bildirmek, rapor etmek
+decide|v|karar vermek
+pull|v|çekmek
+time|n|zaman
+year|n|yıl
+people|n|insanlar
+way|n|yol, yöntem
+day|n|gün
+man|n|adam
+thing|n|şey
+woman|n|kadın
+life|n|hayat
+child|n|çocuk
+world|n|dünya
+school|n|okul
+state|n|devlet, durum
+family|n|aile
+student|n|öğrenci
+group|n|grup
+country|n|ülke
+problem|n|sorun
+hand|n|el
+part|n|parça, bölüm
+place|n|yer
+case|n|durum, dava
+week|n|hafta
+company|n|şirket
+system|n|sistem
+program|n|program
+question|n|soru
+government|n|hükümet
+number|n|sayı, numara
+night|n|gece
+point|n|nokta, mesele
+home|n|ev, yuva
+water|n|su
+room|n|oda
+mother|n|anne
+area|n|alan, bölge
+money|n|para
+story|n|hikâye
+fact|n|gerçek, olgu
+month|n|ay (takvim)
+lot|n|çok, bir sürü
+right|n|hak
+study|n|çalışma, araştırma
+book|n|kitap
+eye|n|göz
+job|n|iş, görev
+word|n|kelime, söz
+business|n|iş, ticaret
+issue|n|konu, mesele
+side|n|taraf, yan
+kind|n|tür, çeşit
+head|n|baş, kafa
+house|n|ev
+service|n|hizmet
+friend|n|arkadaş
+father|n|baba
+power|n|güç
+hour|n|saat (süre)
+game|n|oyun
+line|n|çizgi, sıra
+end|n|son
+member|n|üye
+law|n|yasa, kanun
+car|n|araba
+city|n|şehir
+community|n|topluluk
+name|n|isim, ad
+president|n|başkan
+team|n|takım
+minute|n|dakika
+idea|n|fikir
+kid|n|çocuk (gündelik dil)
+body|n|vücut
+information|n|bilgi
+back|n|sırt, arka
+parent|n|ebeveyn
+face|n|yüz
+level|n|seviye
+office|n|ofis, büro
+door|n|kapı
+health|n|sağlık
+person|n|kişi
+art|n|sanat
+war|n|savaş
+history|n|tarih
+party|n|parti, eğlence
+result|n|sonuç
+morning|n|sabah
+reason|n|neden, sebep
+research|n|araştırma
+girl|n|kız
+guy|n|adam, herif
+moment|n|an
+air|n|hava
+teacher|n|öğretmen
+force|n|kuvvet, güç
+education|n|eğitim
+foot|n|ayak
+boy|n|oğlan, erkek çocuk
+age|n|yaş, çağ
+policy|n|politika, ilke
+music|n|müzik
+market|n|pazar, piyasa
+sense|n|duyu, his, anlam
+nation|n|ulus, millet
+plan|n|plan
+college|n|üniversite, yüksekokul
+interest|n|ilgi, faiz
+death|n|ölüm
+experience|n|deneyim
+effect|n|etki
+class|n|sınıf, ders
+control|n|kontrol
+care|n|bakım, özen
+field|n|tarla, alan
+development|n|gelişme
+role|n|rol
+effort|n|çaba
+rate|n|oran, hız
+heart|n|kalp
+drug|n|ilaç, uyuşturucu
+show|n|gösteri, program
+leader|n|lider
+light|n|ışık
+voice|n|ses
+wife|n|eş (kadın), karı
+police|n|polis
+mind|n|zihin, akıl
+price|n|fiyat
+report|n|rapor
+decision|n|karar
+son|n|oğul
+view|n|manzara, görüş
+relationship|n|ilişki
+town|n|kasaba
+road|n|yol
+arm|n|kol
+difference|n|fark
+value|n|değer
+building|n|bina
+action|n|eylem, hareket
+model|n|model
+season|n|mevsim, sezon
+society|n|toplum
+tax|n|vergi
+director|n|müdür, yönetmen
+position|n|konum, pozisyon
+player|n|oyuncu
+record|n|kayıt, rekor
+paper|n|kâğıt, gazete
+space|n|uzay, boşluk
+ground|n|yer, zemin
+form|n|form, biçim
+event|n|olay, etkinlik
+official|n|yetkili, memur
+matter|n|mesele, madde
+center|n|merkez
+couple|n|çift
+site|n|yer, site
+project|n|proje
+activity|n|etkinlik, faaliyet
+star|n|yıldız
+table|n|masa, tablo
+need|n|ihtiyaç
+court|n|mahkeme, kort
+American|adj|Amerikan
+oil|n|yağ, petrol
+situation|n|durum
+cost|n|maliyet, bedel
+industry|n|sanayi, endüstri
+figure|n|rakam, şekil
+street|n|sokak
+image|n|görüntü, resim
+phone|n|telefon
+data|n|veri
+picture|n|resim, fotoğraf
+practice|n|uygulama, pratik
+piece|n|parça
+land|n|toprak, kara
+product|n|ürün
+doctor|n|doktor
+wall|n|duvar
+patient|n|hasta
+worker|n|işçi, çalışan
+news|n|haber
+test|n|sınav, test
+movie|n|film
+north|n|kuzey
+love|n|aşk, sevgi
+support|n|destek
+technology|n|teknoloji
+step|n|adım
+baby|n|bebek
+computer|n|bilgisayar
+type|n|tür, tip
+attention|n|dikkat
+film|n|film (sinema)
+tree|n|ağaç
+source|n|kaynak
+organization|n|kuruluş, örgüt
+hair|n|saç
+window|n|pencere
+evidence|n|kanıt
+population|n|nüfus
+site|n|alan, yer
+other|adj|diğer, başka
+new|adj|yeni
+good|adj|iyi
+high|adj|yüksek
+old|adj|eski, yaşlı
+great|adj|harika, büyük
+big|adj|büyük
+small|adj|küçük
+large|adj|geniş, iri
+long|adj|uzun
+little|adj|küçük, az
+own|adj|kendi
+young|adj|genç
+important|adj|önemli
+few|adj|az, birkaç
+public|adj|kamu, halka açık
+bad|adj|kötü
+same|adj|aynı
+able|adj|yapabilen, muktedir
+late|adj|geç
+hard|adj|sert, zor
+major|adj|başlıca, büyük
+better|adj|daha iyi
+economic|adj|ekonomik
+strong|adj|güçlü
+possible|adj|mümkün
+whole|adj|bütün, tüm
+free|adj|özgür, bedava
+military|adj|askerî
+true|adj|doğru, gerçek
+federal|adj|federal
+international|adj|uluslararası
+full|adj|dolu, tam
+special|adj|özel
+easy|adj|kolay
+clear|adj|açık, net
+recent|adj|yakın zamandaki
+certain|adj|kesin, emin
+personal|adj|kişisel
+open|adj|açık
+red|adj|kırmızı
+difficult|adj|zor
+available|adj|mevcut, müsait
+likely|adj|muhtemel
+short|adj|kısa
+single|adj|tek, bekâr
+medical|adj|tıbbi
+current|adj|şimdiki, güncel
+wrong|adj|yanlış
+private|adj|özel, kişiye ait
+past|adj|geçmiş
+foreign|adj|yabancı
+fine|adj|iyi, ince
+common|adj|yaygın, ortak
+poor|adj|fakir, zavallı
+natural|adj|doğal
+significant|adj|önemli, anlamlı
+similar|adj|benzer
+hot|adj|sıcak, acı
+dead|adj|ölü
+central|adj|merkezi
+happy|adj|mutlu
+serious|adj|ciddi
+ready|adj|hazır
+simple|adj|basit
+left|adj|sol
+physical|adj|fiziksel
+general|adj|genel
+environmental|adj|çevresel
+financial|adj|mali, finansal
+blue|adj|mavi
+democratic|adj|demokratik
+dark|adj|karanlık, koyu
+various|adj|çeşitli
+entire|adj|tüm, bütün
+close|adj|yakın
+legal|adj|yasal
+religious|adj|dini
+cold|adj|soğuk
+final|adj|son, nihai
+main|adj|ana, temel
+green|adj|yeşil
+nice|adj|hoş, güzel
+huge|adj|kocaman
+popular|adj|popüler, sevilen
+traditional|adj|geleneksel
+cultural|adj|kültürel
+just|adv|sadece, az önce
+also|adv|ayrıca, de/da
+very|adv|çok
+often|adv|sık sık
+however|adv|ancak, yine de
+too|adv|de/da, fazla
+usually|adv|genellikle
+really|adv|gerçekten
+early|adv|erken
+never|adv|asla, hiç
+always|adv|her zaman
+sometimes|adv|bazen
+together|adv|birlikte
+likely|adv|muhtemelen
+simply|adv|sadece, basitçe
+generally|adv|genel olarak
+instead|adv|onun yerine
+actually|adv|aslında
+already|adv|zaten, çoktan
+enough|adv|yeterince
+both|det|her ikisi
+again|adv|tekrar
+still|adv|hâlâ
+almost|adv|neredeyse
+probably|adv|muhtemelen
+here|adv|burada
+there|adv|orada
+now|adv|şimdi
+then|adv|sonra, o zaman
+today|adv|bugün
+later|adv|daha sonra
+soon|adv|yakında
+far|adv|uzak, uzağa
+away|adv|uzakta, uzağa
+yet|adv|henüz
+once|adv|bir kez, bir zamanlar
+ever|adv|hiç (soru), şimdiye kadar
+quite|adv|oldukça
+rather|adv|oldukça, tercihen
+especially|adv|özellikle
+recently|adv|son zamanlarda
+finally|adv|sonunda
+perhaps|adv|belki
+maybe|adv|belki, olabilir
+quickly|adv|hızla
+certainly|adv|kesinlikle
+nearly|adv|neredeyse, hemen hemen
+about|prep|hakkında
+with|prep|ile
+from|prep|-den, -dan
+into|prep|-e, -ın içine
+over|prep|üzerinde, -den fazla
+after|prep|-den sonra
+before|prep|-den önce
+between|prep|arasında
+under|prep|altında
+without|prep|-sız, olmadan
+through|prep|içinden, boyunca
+during|prep|sırasında, süresince
+against|prep|karşı
+among|prep|arasında (çok şey)
+behind|prep|arkasında
+across|prep|karşısında, boyunca
+toward|prep|-e doğru
+around|prep|etrafında
+because|conj|çünkü
+if|conj|eğer
+when|conj|-dığında
+while|conj|-iken
+although|conj|-e rağmen, gerçi
+since|conj|-den beri, -dığı için
+until|conj|-e kadar
+unless|conj|-medikçe
+whether|conj|-ip -mediği
+something|pron|bir şey
+nothing|pron|hiçbir şey
+everything|pron|her şey
+someone|pron|birisi
+everyone|pron|herkes
+anyone|pron|herhangi biri, kimse
+nobody|pron|hiç kimse
+each|det|her bir
+every|det|her
+many|det|birçok, çok
+much|det|çok (sayılamayan)
+several|det|birkaç
+another|det|başka bir
+first|adj|ilk, birinci
+second|adj|ikinci
+last|adj|son, geçen
+next|adj|sonraki, gelecek
+half|n|yarım, yarı
+hundred|num|yüz (sayı)
+thousand|num|bin
+million|num|milyon
+mean|adj|cimri, kaba
+believe|v|inanmak

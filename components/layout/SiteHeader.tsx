@@ -1,0 +1,52 @@
+import Link from "next/link";
+import { logout } from "@/app/(auth)/actions";
+import { getCurrentPlayer, isAdmin } from "@/lib/auth";
+
+export async function SiteHeader() {
+  const [player, admin] = await Promise.all([getCurrentPlayer(), isAdmin()]);
+
+  return (
+    <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80">
+      <nav className="mx-auto flex max-w-5xl items-center gap-2 px-4 py-3">
+        <Link href="/" className="mr-auto text-lg font-bold">
+          🎯 Kelime Oyunu
+        </Link>
+
+        <Link href="/kelime-avi" className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
+          Kelime Avı
+        </Link>
+
+        <Link href="/about" className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
+          Hakkında
+        </Link>
+
+        {admin && (
+          <Link href="/admin" className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
+            Yönetim
+          </Link>
+        )}
+
+        {player ? (
+          <>
+            <Link
+              href="/profile"
+              className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800"
+              title="Profilim"
+            >
+              <span className="hidden text-slate-500 sm:inline">{player.displayName} · </span>⭐ {player.xp} XP
+            </Link>
+            <form action={logout}>
+              <button type="submit" className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
+                Çıkış
+              </button>
+            </form>
+          </>
+        ) : (
+          <Link href="/login" className="rounded-lg px-3 py-2 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+            Giriş
+          </Link>
+        )}
+      </nav>
+    </header>
+  );
+}

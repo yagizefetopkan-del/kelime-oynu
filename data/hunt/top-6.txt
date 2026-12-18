@@ -1,0 +1,524 @@
+# En sık kullanılan İngilizce kelimeler — 6. bölüm
+abandon|v|terk etmek
+absorb|v|emmek
+accompany|v|eşlik etmek
+accumulate|v|biriktirmek
+accuse|v|suçlamak
+acknowledge|v|kabul etmek
+acquire|v|edinmek
+adjust|v|ayarlamak
+admire|v|hayran olmak
+adopt|v|evlat edinmek; benimsemek
+advocate|v|savunmak
+allocate|v|tahsis etmek
+alter|v|değiştirmek
+amaze|v|hayrete düşürmek
+analyse|v|analiz etmek
+anticipate|v|öngörmek
+appeal|v|çekici gelmek; başvurmak
+assess|v|değerlendirmek
+assign|v|atamak, vermek (görev)
+associate|v|ilişkilendirmek
+assure|v|temin etmek
+attain|v|ulaşmak, erişmek
+behave|v|davranmak
+boast|v|övünmek
+boost|v|artırmak, desteklemek
+bounce|v|zıplamak, sekmek
+brush|v|fırçalamak
+bury|v|gömmek
+capture|v|yakalamak
+cease|v|sona ermek
+challenge|v|meydan okumak
+chase|v|kovalamak
+cite|v|alıntı yapmak
+clarify|v|açıklığa kavuşturmak
+classify|v|sınıflandırmak
+collapse|v|çökmek
+command|v|emretmek
+compensate|v|telafi etmek
+compose|v|bestelemek, oluşturmak
+comprehend|v|kavramak
+conceal|v|gizlemek
+confess|v|itiraf etmek
+confront|v|yüzleşmek
+consult|v|danışmak
+contrast|v|karşılaştırmak, zıtlık göstermek
+cooperate|v|iş birliği yapmak
+coordinate|v|koordine etmek
+cope|v|başa çıkmak
+crash|v|çarpmak, çökmek
+crawl|v|emeklemek, sürünmek
+cure|v|iyileştirmek
+dare|v|cesaret etmek
+deceive|v|kandırmak
+declare|v|ilan etmek
+dedicate|v|adamak
+defeat|v|yenmek
+delight|v|sevindirmek
+depict|v|tasvir etmek
+deprive|v|yoksun bırakmak
+derive|v|türetmek
+dominate|v|hâkim olmak
+donate|v|bağışlamak
+drown|v|boğulmak
+earn|v|kazanmak
+eliminate|v|ortadan kaldırmak
+embrace|v|kucaklamak, benimsemek
+emphasise|v|vurgulamak
+enable|v|olanak sağlamak
+endure|v|katlanmak
+engage|v|meşgul etmek, katılmak
+enhance|v|geliştirmek, artırmak
+enrol|v|kaydolmak
+equip|v|donatmak
+evolve|v|evrimleşmek
+exceed|v|aşmak
+exclude|v|hariç tutmak
+execute|v|yürütmek; idam etmek
+exhaust|v|tüketmek, yormak
+expose|v|maruz bırakmak, ifşa etmek
+facilitate|v|kolaylaştırmak
+fade|v|solmak
+flee|v|kaçmak
+flourish|v|gelişmek, serpilmek
+forbid|v|yasaklamak
+foster|v|teşvik etmek
+frown|v|kaşlarını çatmak
+fulfil|v|yerine getirmek
+generate|v|üretmek
+grant|v|vermek, bahşetmek
+grasp|v|kavramak
+guarantee|v|garanti etmek
+heal|v|iyileşmek
+highlight|v|vurgulamak
+hinder|v|engellemek
+imply|v|ima etmek
+impose|v|dayatmak
+impress|v|etkilemek
+incorporate|v|dahil etmek
+infer|v|çıkarım yapmak
+inherit|v|miras almak
+inspire|v|ilham vermek
+integrate|v|bütünleştirmek
+interact|v|etkileşimde bulunmak
+interpret|v|yorumlamak
+invest|v|yatırım yapmak
+isolate|v|yalıtmak, tecrit etmek
+lean|v|yaslanmak, eğilmek
+mature|v|olgunlaşmak
+merge|v|birleşmek
+migrate|v|göç etmek
+minimise|v|en aza indirmek
+modify|v|değiştirmek
+motivate|v|motive etmek
+neglect|v|ihmal etmek
+nominate|v|aday göstermek
+oblige|v|zorunlu kılmak
+offend|v|gücendirmek
+omit|v|atlamak, çıkarmak
+overcome|v|üstesinden gelmek
+overlook|v|gözden kaçırmak
+owe|v|borçlu olmak
+participate|v|katılmak
+perceive|v|algılamak
+persist|v|ısrar etmek, sürmek
+portray|v|canlandırmak, tasvir etmek
+precede|v|önce gelmek
+proceed|v|devam etmek, ilerlemek
+prohibit|v|yasaklamak
+prolong|v|uzatmak
+punish|v|cezalandırmak
+qualify|v|hak kazanmak
+quote|v|alıntı yapmak
+recruit|v|işe almak (eleman)
+reinforce|v|güçlendirmek
+relieve|v|rahatlatmak
+remark|v|söylemek, belirtmek
+render|v|kılmak, hâline getirmek
+renew|v|yenilemek
+resemble|v|benzemek
+reside|v|ikamet etmek
+retain|v|elde tutmak
+retrieve|v|geri almak
+revise|v|gözden geçirmek, tekrar etmek
+reward|v|ödüllendirmek
+roll|v|yuvarlanmak
+sacrifice|v|feda etmek
+scatter|v|saçmak
+secure|v|güvence altına almak
+shrink|v|küçülmek
+signify|v|anlamına gelmek
+simplify|v|basitleştirmek
+soak|v|ıslatmak
+sort|v|ayırmak, sıralamak
+spare|v|ayırmak (zaman)
+stimulate|v|uyarmak, canlandırmak
+strengthen|v|güçlendirmek
+stumble|v|tökezlemek
+summarise|v|özetlemek
+supervise|v|denetlemek
+sustain|v|sürdürmek
+swear|v|yemin etmek; küfretmek
+sweep|v|süpürmek
+tackle|v|ele almak, uğraşmak
+tend|v|eğiliminde olmak
+terminate|v|sonlandırmak
+tolerate|v|hoş görmek, katlanmak
+trace|v|izini sürmek
+transform|v|dönüştürmek
+undergo|v|geçirmek (ameliyat, değişim)
+undermine|v|baltalamak
+unite|v|birleştirmek
+utilise|v|kullanmak, faydalanmak
+verify|v|doğrulamak
+withdraw|v|geri çekmek, para çekmek
+yield|v|üretmek, sağlamak; yol vermek
+absolute|adj|mutlak
+abstract|adj|soyut
+academic|adj|akademik
+acceptable|adj|kabul edilebilir
+accessible|adj|erişilebilir
+adequate|adj|yeterli
+adjacent|adj|bitişik
+aggressive|adj|saldırgan
+alert|adj|uyanık, tetikte
+alive|adj|canlı, hayatta
+ambitious|adj|hırslı
+ample|adj|bol, yeterli
+apparent|adj|görünürdeki, açık
+appropriate|adj|uygun
+approximate|adj|yaklaşık
+artificial|adj|yapay
+ashamed|adj|utanmış
+asleep|adj|uykuda
+awake|adj|uyanık
+awkward|adj|garip, beceriksiz
+bare|adj|çıplak
+beneficial|adj|yararlı
+bitter|adj|acı (tat); kırgın
+bizarre|adj|tuhaf
+bold|adj|cesur; kalın (yazı)
+bored|adj|sıkılmış
+brilliant|adj|parlak, harika
+broken|adj|kırık, bozuk
+capable|adj|yetenekli, muktedir
+casual|adj|gündelik, rahat
+cautious|adj|temkinli
+chronic|adj|kronik
+civil|adj|sivil
+classic|adj|klasik
+coherent|adj|tutarlı
+compatible|adj|uyumlu
+competent|adj|yetkin
+competitive|adj|rekabetçi
+comprehensive|adj|kapsamlı
+compulsory|adj|zorunlu
+conscious|adj|bilinçli
+considerable|adj|hatırı sayılır
+consistent|adj|tutarlı
+constant|adj|sürekli, sabit
+contemporary|adj|çağdaş
+content|adj|memnun
+controversial|adj|tartışmalı
+convenient|adj|elverişli, uygun
+conventional|adj|geleneksel, alışılmış
+crucial|adj|hayati, kritik
+cute|adj|sevimli
+damp|adj|nemli
+decent|adj|düzgün, makul
+delicate|adj|narin, hassas
+dense|adj|yoğun
+desperate|adj|çaresiz
+determined|adj|kararlı
+digital|adj|dijital
+diverse|adj|çeşitli
+domestic|adj|evcil, yurt içi
+dramatic|adj|çarpıcı
+dull|adj|donuk, sıkıcı
+dynamic|adj|dinamik
+eager|adj|istekli, hevesli
+elderly|adj|yaşlı
+electric|adj|elektrikli
+elegant|adj|zarif
+emotional|adj|duygusal
+endless|adj|sonsuz
+enormous|adj|muazzam
+entertaining|adj|eğlenceli
+ethical|adj|etik
+evident|adj|açık, belli
+evil|adj|kötü, şeytani
+exhausted|adj|bitkin
+exotic|adj|egzotik
+explicit|adj|açık, net
+external|adj|dış
+faint|adj|soluk, belli belirsiz
+faithful|adj|sadık
+fake|adj|sahte
+fascinating|adj|büyüleyici
+fatal|adj|ölümcül
+feasible|adj|uygulanabilir
+fierce|adj|şiddetli, vahşi
+firm|adj|sağlam, sıkı
+flexible|adj|esnek
+fond|adj|düşkün
+fragile|adj|kırılgan
+frank|adj|açık sözlü
+frequent|adj|sık
+furious|adj|öfkeli
+genuine|adj|gerçek, samimi
+gorgeous|adj|nefis, çok güzel
+gradual|adj|kademeli
+grand|adj|büyük, görkemli
+harmful|adj|zararlı
+harsh|adj|sert
+hostile|adj|düşmanca
+humble|adj|alçakgönüllü
+ideal|adj|ideal
+identical|adj|aynı, özdeş
+illegal|adj|yasa dışı
+immense|adj|muazzam
+impatient|adj|sabırsız
+impressive|adj|etkileyici
+incredible|adj|inanılmaz
+inevitable|adj|kaçınılmaz
+infinite|adj|sonsuz
+informal|adj|resmî olmayan
+inner|adj|iç
+intense|adj|yoğun
+internal|adj|iç, dahilî
+intimate|adj|samimi, yakın
+invisible|adj|görünmez
+ironic|adj|ironik
+irrelevant|adj|alakasız
+keen|adj|hevesli, istekli
+lengthy|adj|uzun (süre)
+liberal|adj|liberal
+literary|adj|edebi
+logical|adj|mantıklı
+loyal|adj|sadık
+magnificent|adj|muhteşem
+manual|adj|elle yapılan
+marvellous|adj|harika
+massive|adj|devasa
+mature|adj|olgun
+mere|adj|sadece, yalnızca
+messy|adj|dağınık
+minimal|adj|asgari
+minor|adj|küçük, önemsiz
+mobile|adj|hareketli, taşınabilir
+moderate|adj|ılımlı, orta
+modest|adj|alçakgönüllü
+moral|adj|ahlaki
+multiple|adj|çoklu
+mutual|adj|karşılıklı
+naive|adj|saf
+nasty|adj|iğrenç, kötü
+neat|adj|düzenli, temiz
+necessary|adj|gerekli
+neutral|adj|tarafsız
+notable|adj|dikkate değer
+numerous|adj|çok sayıda
+odd|adj|tuhaf; tek (sayı)
+optimistic|adj|iyimser
+pessimistic|adj|kötümser
+ordinary|adj|sıradan
+outstanding|adj|olağanüstü
+overall|adj|genel
+painful|adj|acı veren
+pale|adj|solgun
+partial|adj|kısmi
+passive|adj|pasif
+permanent|adj|kalıcı
+persistent|adj|ısrarcı
+plain|adj|sade
+plausible|adj|akla yatkın
+polite|adj|kibar
+precious|adj|değerli
+precise|adj|kesin, tam
+pregnant|adj|hamile
+primary|adj|birincil, temel
+prime|adj|başlıca
+prior|adj|önceki
+productive|adj|verimli
+profound|adj|derin
+prominent|adj|önde gelen
+promising|adj|umut verici
+radical|adj|köklü, radikal
+random|adj|rastgele
+rational|adj|akılcı
+raw|adj|çiğ, ham
+relevant|adj|ilgili, alakalı
+reluctant|adj|isteksiz
+remarkable|adj|dikkate değer
+remote|adj|uzak
+rigid|adj|katı
+rural|adj|kırsal
+urban|adj|kentsel
+rusty|adj|paslı
+sacred|adj|kutsal
+satisfied|adj|memnun
+scary|adj|korkutucu
+secondary|adj|ikincil
+selfish|adj|bencil
+sensitive|adj|hassas
+severe|adj|şiddetli, ağır
+shallow|adj|sığ
+sincere|adj|içten
+slight|adj|hafif, ufak
+sophisticated|adj|gelişmiş, sofistike
+sore|adj|ağrılı
+spare|adj|yedek, boş
+spiritual|adj|manevi
+spontaneous|adj|kendiliğinden
+steady|adj|istikrarlı, düzenli
+steep|adj|dik
+sticky|adj|yapışkan
+stiff|adj|sert, katı
+stubborn|adj|inatçı
+subtle|adj|ince, belli belirsiz
+sufficient|adj|yeterli
+superb|adj|mükemmel
+superior|adj|üstün
+supreme|adj|en yüksek
+sustainable|adj|sürdürülebilir
+swift|adj|hızlı
+temporary|adj|geçici
+tense|adj|gergin
+thick|adj|kalın, koyu
+thorough|adj|eksiksiz, titiz
+tight|adj|sıkı, dar
+tough|adj|zorlu, sert
+toxic|adj|zehirli
+tremendous|adj|muazzam
+tropical|adj|tropik
+ultimate|adj|nihai
+underlying|adj|altta yatan
+unique|adj|eşsiz
+universal|adj|evrensel
+unknown|adj|bilinmeyen
+upper|adj|üst
+urgent|adj|acil
+vague|adj|belirsiz
+valid|adj|geçerli
+vast|adj|engin, çok geniş
+verbal|adj|sözlü
+virtual|adj|sanal
+vital|adj|hayati
+vivid|adj|canlı (renk, anı)
+vulnerable|adj|savunmasız
+wealthy|adj|varlıklı
+weird|adj|garip
+willing|adj|istekli
+worthwhile|adj|değer, zahmete değer
+absolutely|adv|kesinlikle
+accordingly|adv|buna göre
+additionally|adv|ek olarak
+afterwards|adv|sonrasında
+altogether|adv|tamamen, toplamda
+apparently|adv|görünüşe göre
+approximately|adv|yaklaşık olarak
+barely|adv|zar zor
+briefly|adv|kısaca
+consequently|adv|sonuç olarak
+constantly|adv|sürekli
+currently|adv|şu anda
+definitely|adv|kesinlikle, mutlaka
+deliberately|adv|bilerek, kasten
+directly|adv|doğrudan
+effectively|adv|etkili bir şekilde
+elsewhere|adv|başka bir yerde
+entirely|adv|tamamen
+equally|adv|eşit şekilde
+eventually|adv|sonunda, nihayet
+evidently|adv|açıkça, belli ki
+extremely|adv|son derece
+fairly|adv|oldukça; adilce
+frankly|adv|açıkçası
+frequently|adv|sıklıkla
+fully|adv|tamamen
+furthermore|adv|ayrıca, üstelik
+gently|adv|nazikçe
+gradually|adv|giderek, yavaş yavaş
+greatly|adv|büyük ölçüde
+hence|adv|bu yüzden
+highly|adv|son derece
+hopefully|adv|umarım
+increasingly|adv|giderek artan biçimde
+initially|adv|başlangıçta
+largely|adv|büyük ölçüde
+literally|adv|kelimenin tam anlamıyla
+merely|adv|sadece
+mostly|adv|çoğunlukla
+namely|adv|yani, şöyle ki
+necessarily|adv|zorunlu olarak
+nevertheless|adv|yine de
+newly|adv|yeni, yakın zamanda
+nonetheless|adv|buna rağmen
+occasionally|adv|ara sıra
+originally|adv|aslen, başlangıçta
+partly|adv|kısmen
+personally|adv|şahsen
+possibly|adv|muhtemelen, belki
+precisely|adv|tam olarak
+presumably|adv|tahminen
+previously|adv|önceden
+primarily|adv|öncelikle
+promptly|adv|derhal
+purely|adv|tamamen, sırf
+readily|adv|kolayca, seve seve
+regardless|adv|ne olursa olsun
+relatively|adv|nispeten
+reportedly|adv|söylendiğine göre
+roughly|adv|kabaca, yaklaşık
+seemingly|adv|görünüşte
+seriously|adv|ciddi şekilde
+significantly|adv|önemli ölçüde
+similarly|adv|benzer şekilde
+slightly|adv|biraz
+solely|adv|yalnızca
+somehow|adv|bir şekilde
+somewhat|adv|biraz, bir ölçüde
+specifically|adv|özellikle, açıkça
+strictly|adv|kesinlikle, sıkı bir şekilde
+strongly|adv|şiddetle
+subsequently|adv|daha sonra
+successfully|adv|başarıyla
+sufficiently|adv|yeterince
+thereby|adv|böylece
+thoroughly|adv|tamamen, iyice
+truly|adv|gerçekten
+typically|adv|genellikle, tipik olarak
+ultimately|adv|nihayetinde
+undoubtedly|adv|şüphesiz
+virtually|adv|neredeyse
+whereas|conj|oysa, -iken
+wherever|adv|her nerede
+whenever|adv|her ne zaman
+whatever|pron|her ne
+whoever|pron|her kim
+beside|prep|yanında
+beyond|prep|ötesinde
+despite|prep|-e rağmen
+except|prep|hariç
+inside|prep|içinde
+opposite|prep|karşısında
+outside|prep|dışında
+throughout|prep|boyunca
+towards|prep|-e doğru
+underneath|prep|altında
+unlike|prep|-in aksine
+upon|prep|üzerine
+via|prep|aracılığıyla
+within|prep|içinde, dahilinde
+anybody|pron|herhangi biri
+somebody|pron|birisi
+none|pron|hiçbiri
+either|det|ikisinden biri
+neither|det|hiçbiri (ikisinden)
+plenty|pron|bolca
+twice|adv|iki kez
+billion|num|milyar
+dozen|num|düzine
+quarter|n|çeyrek
+pair|n|çift

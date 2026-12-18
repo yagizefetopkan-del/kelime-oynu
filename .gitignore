@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# ortam değişkenleri (gizli anahtarlar)
+.env
+.env.local
+.env*.local
+
+# yerel oyuncu verileri
+.data/
+
+# büyük / indirilen veri dosyaları
+data/cache/
+data/tatoeba/
+data/ngsl.csv
+
+.vercel
+npm-debug.log*
+
+# Claude Code yerel ayarları
+.claude/

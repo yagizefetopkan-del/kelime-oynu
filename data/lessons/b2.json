@@ -1,0 +1,100 @@
+{
+  "_note": "B2 (Orta Üstü) dünyası. Türkçe anlamlar ve örnek cümleler bu proje için yazıldı (Oxford listelerinden kopyalanmadı).",
+  "lessons": [
+    {
+      "order": 1,
+      "topic": "society",
+      "title": "Toplum",
+      "words": [
+        { "term": "community", "meaning_tr": "topluluk, toplum", "pos": "noun", "example_en": "The local community built a new park.", "example_tr": "Yerel topluluk yeni bir park yaptı." },
+        { "term": "inequality", "meaning_tr": "eşitsizlik", "pos": "noun", "example_en": "Income inequality is growing.", "example_tr": "Gelir eşitsizliği artıyor." },
+        { "term": "poverty", "meaning_tr": "yoksulluk", "pos": "noun", "example_en": "Many families live in poverty.", "example_tr": "Birçok aile yoksulluk içinde yaşıyor." },
+        { "term": "welfare", "meaning_tr": "refah; sosyal yardım", "pos": "noun", "example_en": "The government spends a lot on welfare.", "example_tr": "Hükümet sosyal yardıma çok para harcıyor." },
+        { "term": "citizen", "meaning_tr": "vatandaş", "pos": "noun", "example_en": "Every citizen has the right to vote.", "example_tr": "Her vatandaşın oy kullanma hakkı vardır." },
+        { "term": "tradition", "meaning_tr": "gelenek", "pos": "noun", "example_en": "It is a tradition to visit relatives during holidays.", "example_tr": "Bayramlarda akrabaları ziyaret etmek bir gelenektir." },
+        { "term": "immigration", "meaning_tr": "göç (bir ülkeye gelen)", "pos": "noun", "example_en": "Immigration changed the city a lot.", "example_tr": "Göç şehri çok değiştirdi." },
+        { "term": "unemployment", "meaning_tr": "işsizlik", "pos": "noun", "example_en": "Unemployment fell last year.", "example_tr": "Geçen yıl işsizlik düştü." },
+        { "term": "generation", "meaning_tr": "kuşak, nesil", "pos": "noun", "example_en": "The young generation uses social media more.", "example_tr": "Genç kuşak sosyal medyayı daha çok kullanıyor." },
+        { "term": "volunteer", "meaning_tr": "gönüllü", "pos": "noun", "example_en": "She works as a volunteer at the hospital.", "example_tr": "Hastanede gönüllü olarak çalışıyor." },
+        { "term": "significant", "meaning_tr": "önemli, kayda değer", "pos": "adj", "example_en": "There was a significant change in prices.", "example_tr": "Fiyatlarda kayda değer bir değişiklik oldu." },
+        { "term": "decline", "meaning_tr": "düşüş; azalmak", "pos": "noun", "example_en": "There has been a decline in birth rates.", "example_tr": "Doğum oranlarında bir düşüş oldu." }
+      ]
+    },
+    {
+      "order": 2,
+      "topic": "environment",
+      "title": "Çevre",
+      "words": [
+        { "term": "sustainable", "meaning_tr": "sürdürülebilir", "pos": "adj", "example_en": "We need sustainable energy.", "example_tr": "Sürdürülebilir enerjiye ihtiyacımız var." },
+        { "term": "pollution", "meaning_tr": "kirlilik", "pos": "noun", "example_en": "Air pollution is a serious problem.", "example_tr": "Hava kirliliği ciddi bir sorun." },
+        { "term": "emission", "meaning_tr": "salınım, emisyon", "pos": "noun", "example_en": "The new law limits carbon emission from factories.", "example_tr": "Yeni yasa fabrikalardan karbon salınımını sınırlıyor." },
+        { "term": "renewable", "meaning_tr": "yenilenebilir", "pos": "adj", "example_en": "Solar power is a renewable source of energy.", "example_tr": "Güneş enerjisi yenilenebilir bir enerji kaynağıdır." },
+        { "term": "recycle", "meaning_tr": "geri dönüştürmek", "pos": "verb", "example_en": "We recycle paper and glass.", "example_tr": "Kâğıt ve camı geri dönüştürüyoruz." },
+        { "term": "waste", "meaning_tr": "atık; israf etmek", "pos": "noun", "example_en": "Plastic waste ends up in the sea.", "example_tr": "Plastik atıklar denize karışıyor." },
+        { "term": "climate", "meaning_tr": "iklim", "pos": "noun", "example_en": "The climate is getting warmer.", "example_tr": "İklim ısınıyor." },
+        { "term": "drought", "meaning_tr": "kuraklık", "pos": "noun", "example_en": "The drought destroyed the crops.", "example_tr": "Kuraklık ekinleri yok etti." },
+        { "term": "species", "meaning_tr": "(canlı) tür", "pos": "noun", "example_en": "This species is in danger.", "example_tr": "Bu tür tehlike altında." },
+        { "term": "habitat", "meaning_tr": "yaşam alanı", "pos": "noun", "example_en": "Forests are the habitat of many animals.", "example_tr": "Ormanlar birçok hayvanın yaşam alanıdır." },
+        { "term": "consequence", "meaning_tr": "sonuç (çoğunlukla olumsuz)", "pos": "noun", "example_en": "Floods are a consequence of heavy rain.", "example_tr": "Seller şiddetli yağmurun bir sonucudur." },
+        { "term": "protect", "meaning_tr": "korumak", "pos": "verb", "example_en": "We must protect the forests.", "example_tr": "Ormanları korumalıyız." }
+      ]
+    },
+    {
+      "order": 3,
+      "topic": "science",
+      "title": "Bilim",
+      "words": [
+        { "term": "evidence", "meaning_tr": "kanıt", "pos": "noun", "example_en": "There is no evidence for this theory.", "example_tr": "Bu teorinin hiçbir kanıtı yok." },
+        { "term": "experiment", "meaning_tr": "deney", "pos": "noun", "example_en": "The students did an experiment in the lab.", "example_tr": "Öğrenciler laboratuvarda bir deney yaptı." },
+        { "term": "theory", "meaning_tr": "kuram, teori", "pos": "noun", "example_en": "Darwin's theory changed biology.", "example_tr": "Darwin'in kuramı biyolojiyi değiştirdi." },
+        { "term": "discovery", "meaning_tr": "keşif", "pos": "noun", "example_en": "It was an important discovery.", "example_tr": "Önemli bir keşifti." },
+        { "term": "assume", "meaning_tr": "varsaymak", "pos": "verb", "example_en": "Let's assume that the data is correct.", "example_tr": "Verilerin doğru olduğunu varsayalım." },
+        { "term": "approach", "meaning_tr": "yaklaşım", "pos": "noun", "example_en": "We need a new approach to the problem.", "example_tr": "Soruna yeni bir yaklaşım gerekiyor." },
+        { "term": "analyse", "meaning_tr": "analiz etmek, çözümlemek", "pos": "verb", "example_en": "Scientists analyse the samples.", "example_tr": "Bilim insanları örnekleri analiz ediyor." },
+        { "term": "conclusion", "meaning_tr": "(varılan) sonuç", "pos": "noun", "example_en": "What is your conclusion?", "example_tr": "Vardığın sonuç ne?" },
+        { "term": "obvious", "meaning_tr": "apaçık, belli", "pos": "adj", "example_en": "The answer is obvious.", "example_tr": "Cevap apaçık." },
+        { "term": "accurate", "meaning_tr": "doğru, kesin", "pos": "adj", "example_en": "The measurements must be accurate.", "example_tr": "Ölçümler kesin olmalı." },
+        { "term": "data", "meaning_tr": "veri", "pos": "noun", "example_en": "We collected data from 500 people.", "example_tr": "500 kişiden veri topladık." },
+        { "term": "hypothesis", "meaning_tr": "hipotez, varsayım", "pos": "noun", "example_en": "The results support our hypothesis.", "example_tr": "Sonuçlar hipotezimizi destekliyor." }
+      ]
+    },
+    {
+      "order": 4,
+      "topic": "media",
+      "title": "Medya",
+      "words": [
+        { "term": "headline", "meaning_tr": "manşet, başlık", "pos": "noun", "example_en": "The headline was shocking.", "example_tr": "Manşet şok ediciydi." },
+        { "term": "journalist", "meaning_tr": "gazeteci", "pos": "noun", "example_en": "The journalist asked a difficult question.", "example_tr": "Gazeteci zor bir soru sordu." },
+        { "term": "broadcast", "meaning_tr": "yayın; yayınlamak", "pos": "noun", "example_en": "The broadcast starts at nine.", "example_tr": "Yayın dokuzda başlıyor." },
+        { "term": "advertisement", "meaning_tr": "reklam, ilan", "pos": "noun", "example_en": "I saw an advertisement for a new car.", "example_tr": "Yeni bir araba reklamı gördüm." },
+        { "term": "audience", "meaning_tr": "izleyici kitlesi, seyirci", "pos": "noun", "example_en": "The audience loved the show.", "example_tr": "Seyirciler gösteriyi çok sevdi." },
+        { "term": "reliable", "meaning_tr": "güvenilir", "pos": "adj", "example_en": "Is this source reliable?", "example_tr": "Bu kaynak güvenilir mi?" },
+        { "term": "influence", "meaning_tr": "etki; etkilemek", "pos": "noun", "example_en": "Social media has a big influence on young people.", "example_tr": "Sosyal medyanın gençler üzerinde büyük etkisi var." },
+        { "term": "bias", "meaning_tr": "önyargı, taraflılık", "pos": "noun", "example_en": "The article shows clear bias.", "example_tr": "Makale açık bir taraflılık gösteriyor." },
+        { "term": "reluctant", "meaning_tr": "isteksiz", "pos": "adj", "example_en": "He was reluctant to talk to the press.", "example_tr": "Basınla konuşmaya isteksizdi." },
+        { "term": "censorship", "meaning_tr": "sansür", "pos": "noun", "example_en": "Censorship limits free speech.", "example_tr": "Sansür ifade özgürlüğünü kısıtlar." },
+        { "term": "coverage", "meaning_tr": "(haberlerde) yer bulma, haber kapsamı", "pos": "noun", "example_en": "The election got a lot of coverage.", "example_tr": "Seçim haberlerde geniş yer buldu." },
+        { "term": "emphasise", "meaning_tr": "vurgulamak", "pos": "verb", "example_en": "I want to emphasise this point.", "example_tr": "Bu noktayı vurgulamak istiyorum." }
+      ]
+    },
+    {
+      "order": 5,
+      "topic": "debate",
+      "title": "Tartışma dili",
+      "words": [
+        { "term": "whereas", "meaning_tr": "oysa, -iken", "pos": "conj", "example_en": "I like tea, whereas my wife likes coffee.", "example_tr": "Ben çayı severim, oysa eşim kahveyi sever." },
+        { "term": "despite", "meaning_tr": "-e rağmen", "pos": "prep", "example_en": "Despite the rain, we went out.", "example_tr": "Yağmura rağmen dışarı çıktık." },
+        { "term": "moreover", "meaning_tr": "üstelik, ayrıca", "pos": "adv", "example_en": "It is cheap. Moreover, it is fast.", "example_tr": "Ucuz. Üstelik hızlı." },
+        { "term": "therefore", "meaning_tr": "bu yüzden, bu nedenle", "pos": "adv", "example_en": "He was ill; therefore, he stayed at home.", "example_tr": "Hastaydı; bu yüzden evde kaldı." },
+        { "term": "claim", "meaning_tr": "iddia; iddia etmek", "pos": "noun", "example_en": "There is no proof for this claim.", "example_tr": "Bu iddianın kanıtı yok." },
+        { "term": "convince", "meaning_tr": "ikna etmek", "pos": "verb", "example_en": "I tried to convince him to come.", "example_tr": "Onu gelmeye ikna etmeye çalıştım." },
+        { "term": "debate", "meaning_tr": "tartışma, münazara", "pos": "noun", "example_en": "There was a long debate about taxes.", "example_tr": "Vergiler hakkında uzun bir tartışma oldu." },
+        { "term": "justify", "meaning_tr": "gerekçelendirmek, haklı çıkarmak", "pos": "verb", "example_en": "How can you justify this decision?", "example_tr": "Bu kararı nasıl gerekçelendirebilirsin?" },
+        { "term": "controversial", "meaning_tr": "tartışmalı", "pos": "adj", "example_en": "It is a controversial topic.", "example_tr": "Tartışmalı bir konu." },
+        { "term": "perspective", "meaning_tr": "bakış açısı", "pos": "noun", "example_en": "Try to see it from a different perspective.", "example_tr": "Ona farklı bir bakış açısından bakmaya çalış." },
+        { "term": "nevertheless", "meaning_tr": "yine de", "pos": "adv", "example_en": "It was hard; nevertheless, we finished.", "example_tr": "Zordu; yine de bitirdik." },
+        { "term": "acknowledge", "meaning_tr": "kabul etmek", "pos": "verb", "example_en": "We must acknowledge our mistakes.", "example_tr": "Hatalarımızı kabul etmeliyiz." }
+      ]
+    }
+  ]
+}
