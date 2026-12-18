@@ -20,11 +20,18 @@ export async function SiteHeader() {
           Hakkında
         </Link>
 
-        {admin && (
-          <Link href="/admin" className="rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
-            Yönetim
-          </Link>
-        )}
+        {/* Yönetim butonu herkese görünür; panel yine şifreyle korunur */}
+        <Link
+          href="/admin"
+          className={`rounded-lg px-3 py-2 text-sm ${
+            admin
+              ? "bg-amber-100 font-semibold text-amber-800 hover:bg-amber-200 dark:bg-amber-950 dark:text-amber-200"
+              : "hover:bg-slate-100 dark:hover:bg-slate-800"
+          }`}
+          title={admin ? "Yönetim paneli (giriş yapıldı)" : "Yönetim paneli"}
+        >
+          🛠️ <span className="hidden sm:inline">Yönetim</span>
+        </Link>
 
         {player ? (
           <>

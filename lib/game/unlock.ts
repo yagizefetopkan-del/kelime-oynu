@@ -1,11 +1,7 @@
-// Bölüm kilidi kuralları — saf fonksiyonlar.
-//  - Dünya kapalıysa (oyuncunun seviyesi henüz oraya ulaşmadıysa) hiçbir bölümü açık değil
-//  - Açık dünyanın ilk bölümü her zaman açık
-//  - Sonraki bölüm, önceki bölüm en az 2 yıldızla bitince açılır
-//  - Boss, dünyadaki tüm bölümler en az 2 yıldızla bitince açılır
+// Bölüm kilidi: kaldırıldı. Her dünyanın tüm bölümleri ve Boss sınavı her zaman açık;
+// istenen bölümden başlanabilir. Yıldız ve "geçti" bilgisi yine kaydedilir.
 
 import type { Level } from "@/lib/content";
-import { unlocksNext } from "@/lib/scoring";
 
 export type LevelResult = {
   stars: number;
@@ -17,21 +13,14 @@ export type LevelResult = {
 
 export type LevelResults = Record<string, LevelResult>;
 
+/** Bölüm bu dünyada var mı (kilit yok; var olan her bölüm açık). */
 export function isLevelUnlocked(
   level: Level,
   worldLevels: Level[],
-  results: LevelResults,
-  /** Dünyanın kendisi açık mı (bkz. lib/worlds.ts isWorldOpen) */
-  worldOpen = true,
+  _results?: LevelResults,
+  _worldOpen?: boolean,
 ): boolean {
-  if (!worldOpen) return false;
-  const lessons = worldLevels.filter((l) => !l.isBoss).sort((a, b) => a.lessonOrder - b.lessonOrder);
-  if (level.isBoss) {
-    return lessons.length > 0 && lessons.every((l) => unlocksNext(results[l.id]?.stars ?? 0));
-  }
-  const index = lessons.findIndex((l) => l.id === level.id);
-  if (index <= 0) return true;
-  return unlocksNext(results[lessons[index - 1]!.id]?.stars ?? 0);
+  return worldLevels.some((l) => l.id === level.id);
 }
 
 /** Bu bölümden sonraki bölüm (yoksa Boss, o da yoksa null). */

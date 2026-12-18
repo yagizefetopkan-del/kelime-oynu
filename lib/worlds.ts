@@ -13,10 +13,9 @@ export function worldIndex(cefr: string): number {
 }
 
 /**
- * Dünya açık mı? Oyuncunun seviyesine (currentCefr) kadar olan dünyalar açıktır.
- * Seviye, Boss sınavını geçince ya da seviye testiyle yükselir.
+ * Dünya açık mı? Kilit kaldırıldı: tüm dünyalar herkese açık. (Oyuncunun seviyesi
+ * yine Boss sınavı ve seviye testiyle yükselir; yalnız erişimi kısıtlamaz.)
  */
-export function isWorldOpen(worldCefr: string, playerCefr: string): boolean {
-  const w = worldIndex(worldCefr);
-  return w >= 0 && w <= Math.max(0, worldIndex(playerCefr));
+export function isWorldOpen(worldCefr: string, _playerCefr?: string): boolean {
+  return worldIndex(worldCefr) >= 0;
 }
