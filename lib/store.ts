@@ -107,10 +107,41 @@ class FileStore implements Store {
 }
 
 // ---------------------------------------------------------------- Seçim
-function redisEnv() {
-  const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-  return url && token ? { url, token } : null;
+/**
+ * Upstash bağlantısı. Vercel entegrasyonu değişkenleri farklı adlarla ekleyebilir:
+ * KV_REST_API_URL/TOKEN, UPSTASH_REDIS_REST_URL/TOKEN, bunların önekli halleri
+ * (ör. STORAGE_KV_REST_API_URL) ya da yalnız REDIS_URL / KV_URL
+ * (rediss://default:<token>@<ad>.upstash.io:6379). Hepsi kabul edilir.
+ */
+function redisEnv(): { url: string; token: string } | null {
+  const env = process.env;
+  const val = (k: string) => (env[k] ?? "").trim();
+  const pairs: [string, string][] = [
+    ["KV_REST_API_URL", "KV_REST_API_TOKEN"],
+    ["UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"],
+  ];
+  // Önekli adlar: <ÖNEK>_KV_REST_API_URL gibi
+  for (const k of Object.keys(env)) {
+    for (const suffix of ["KV_REST_API_URL", "UPSTASH_REDIS_REST_URL", "REDIS_REST_API_URL"]) {
+      if (k !== suffix && k.endsWith("_" + suffix)) pairs.push([k, k.replace(/URL$/, "TOKEN")]);
+    }
+  }
+  for (const [u, t] of pairs) {
+    if (val(u) && val(t)) return { url: val(u), token: val(t) };
+  }
+  // Yalnız Redis bağlantı adresi verilmişse (Upstash): REST adresi ve anahtar ondan çıkarılır
+  for (const k of Object.keys(env)) {
+    if (!/(^|_)(REDIS_URL|KV_URL)$/.test(k)) continue;
+    try {
+      const u = new URL(val(k));
+      if (u.hostname.endsWith(".upstash.io") && u.password) {
+        return { url: `https://${u.hostname}`, token: decodeURIComponent(u.password) };
+      }
+    } catch {
+      /* geçersiz adres: atla */
+    }
+  }
+  return null;
 }
 
 export function storageMode(): "redis" | "file" | "missing" {
