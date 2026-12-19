@@ -33,7 +33,7 @@ export function mountHunt(root: HTMLElement, opts: Opts): () => void {
   const POS = { n: "isim", v: "fiil", adj: "sıfat", adv: "zarf", prep: "edat", phrase: "kalıp", "n pl": "isim, çoğul", pron: "zamir", conj: "bağlaç", det: "belirleyici", num: "sayı", noun: "isim", verb: "fiil", adjective: "sıfat", adverb: "zarf", preposition: "edat", pronoun: "zamir", conjunction: "bağlaç", determiner: "belirleyici", number: "sayı" };
   const LV = ["Yeni", "Tekrar", "Tanıdık", "İyi", "Ezber"];
   const MODES = { sec: "Seç", harf: "Harf Birleştir", cumle: "Cümle", es: "Eşleştir", kart: "Kart", yaz: "Yaz", edat: "Edat" };
-  const MODES_FOR = { B: ["sec", "harf", "es", "kart", "yaz", "edat"], F: ["sec", "harf", "es", "kart", "yaz"], K: ["sec", "cumle", "es", "kart", "yaz"], O: ["sec", "harf", "cumle", "es", "kart", "yaz"] };
+  const MODES_FOR = { B: ["sec", "harf", "es", "kart", "yaz", "edat"], F: ["sec", "harf", "es", "kart", "yaz"], K: ["sec", "cumle", "es", "kart", "yaz"], O: ["sec", "harf", "cumle", "es", "kart", "yaz"], S: ["sec", "cumle", "es", "kart", "yaz"] };
   const DIRS = { en: "EN → TR", tr: "TR → EN", mix: "Karışık" };
   const un = (u, b = S.book) => (UL[b] && UL[b][u] ? UL[b][u].split(" · ")[0] : u);
   const SPK = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -89,6 +89,16 @@ export function mountHunt(root: HTMLElement, opts: Opts): () => void {
       if (v.s && typeof v.s === "object") Object.assign(S, v.s);
       if (v.m && typeof v.m.day === "string" && v.m.day === today()) { M.day = v.m.day; M.n = +v.m.n || 0; }
     }
+    // Bağlantıyla doğrudan bir bölüm: /kelime-avi?src=S (&unit=3)
+    try {
+      const q = new URLSearchParams(window.location.search);
+      const src = q.get("src"), unit = q.get("unit");
+      if (src && UNITS[src]) {
+        S.book = src;
+        S.unit = unit && (unit === "all" || UNITS[src].includes(unit)) ? unit : "all";
+        if (!MODES_FOR[src].includes(S.mode)) S.mode = "sec";
+      }
+    } catch {}
     fixS();
   }
 
@@ -204,7 +214,7 @@ export function mountHunt(root: HTMLElement, opts: Opts): () => void {
     let body;
     if (q.mode === "cloze") {
       const [a, b] = q.prompt.split("_____");
-      body = `<div class="qw"><div><div class="sent" lang="en">${esc(a ?? "")}<span class="gap">&nbsp;</span>${esc(b ?? "")}</div><div class="meta">${w && w.b === "K" ? `<span class="tag">${esc(UL.K[w.u] || "")}</span>` : tagOf(w)}${q.hint ? `<span class="lbl">“${esc(q.hint)}”</span>` : ""}</div></div></div><p class="lbl" style="margin:8px 0 0">${esc(q.instruction)}</p>`;
+      body = `<div class="qw"><div><div class="sent" lang="en">${esc(a ?? "")}<span class="gap">&nbsp;</span>${esc(b ?? "")}</div><div class="meta">${w && (w.b === "K" || w.b === "S") ? `<span class="tag">${esc(UL[w.b][w.u] || "")}</span>` : tagOf(w)}${q.hint ? `<span class="lbl">“${esc(q.hint)}”</span>` : ""}</div></div></div><p class="lbl" style="margin:8px 0 0">${esc(q.instruction)}</p>`;
     } else if (q.mode === "prep") {
       body = `<div class="qw"><div><div class="word${q.prompt.length > 22 ? " long" : ""}" lang="en">${esc(q.prompt)}</div><div class="meta">${tagOf(w)}<span class="lbl">“${esc(q.hint || "")}”</span></div></div>${spk(w)}</div><p class="lbl" style="margin:8px 0 0">${esc(q.instruction)}</p>`;
     } else {
@@ -231,7 +241,7 @@ export function mountHunt(root: HTMLElement, opts: Opts): () => void {
     let said = "";
     if (!ok) {
       if (st.q.mode === "prep") said = `Bu kalıpta “${esc(chosen)}” değil, <b>${esc(fb.correctAnswer)}</b> kullanılır. Edatı fiille ya da sıfatla birlikte tek parça öğren.`;
-      else if (st.q.mode === "cloze") said = other ? `Seçtiğin “${esc(chosen)}” bu cümlenin anlamına uymuyor.` : `“${esc(chosen)}” diye bir kalıp yok; doğrusu <b>${esc(fb.correctAnswer)}</b>.`;
+      else if (st.q.mode === "cloze") said = other ? (w && w.b === "S" ? `“${esc(chosen)}” ( = ${esc(other.tr)}) bu söze uygun bir cevap değil.` : `Seçtiğin “${esc(chosen)}” bu cümlenin anlamına uymuyor.`) : `“${esc(chosen)}” diye bir kalıp yok; doğrusu <b>${esc(fb.correctAnswer)}</b>.`;
       else if (other) said = st.q.mode === "mc_en_tr" ? `Seçtiğin “${esc(other.tr)}”, <b>${esc(other.en)}</b> kelimesinin anlamı.` : `Seçtiğin <b>${esc(other.en)}</b>, “${esc(other.tr)}” demek.`;
       addMiss(w, { said: other, picked: chosen, mode: st.q.mode, right: fb.correctAnswer });
     }
@@ -461,7 +471,7 @@ export function mountHunt(root: HTMLElement, opts: Opts): () => void {
     $("#hpillT").textContent = SP ? SP.name : BSH[S.book] + " · " + (S.unit === "all" ? "Tümü" : UL[S.book][S.unit]);
     $("#hdirb").textContent = DIRS[S.dir];
     $("#hdirb").hidden = !["sec", "kart"].includes(S.mode);
-    $("#htabs").innerHTML = MODES_FOR[S.book].map((m) => `<button class="tab" role="tab" data-mode="${m}" aria-selected="${m === S.mode}">${MODES[m]}</button>`).join("");
+    $("#htabs").innerHTML = MODES_FOR[S.book].map((m) => `<button class="tab" role="tab" data-mode="${m}" aria-selected="${m === S.mode}">${S.book === "S" && m === "cumle" ? "Cevap ver" : MODES[m]}</button>`).join("");
     root.querySelectorAll("#hsrcs .src").forEach((b) => b.setAttribute("aria-pressed", b.dataset.src === S.book));
     $("#hunT").textContent = SRC[S.book].name;
   }

@@ -1,0 +1,135 @@
+# Sohbet: İzmir'de İngilizce konuşma cümleleri (bu proje için yazıldı).
+# Biçim: konu|İngilizce cümle|Türkçesi|karşı tarafın repliği (EN, isteğe bağlı)|repliğin Türkçesi
+# Replik varsa "Cevap ver" alıştırmasında sorulur: onun dediğine en uygun cevabı seçersin.
+# Aynı konudaki repliklerin her biri yalnız kendi cevabına uyacak biçimde yazıldı.
+
+1|Hi, nice to meet you!|Selam, tanıştığımıza memnun oldum!|Hi! I'm Lena, by the way.|Bu arada selam, ben Lena.
+1|Where in Germany are you from?|Almanya'nın neresindensin?|I'm from Germany.|Almanya'danım.
+1|What brings you to Izmir?|Seni İzmir'e ne getirdi?|I just moved here last month.|Geçen ay buraya taşındım.
+1|How do you like it here so far?|Şimdiye kadar burayı nasıl buldun?|I've been in Izmir for two weeks now.|İki haftadır İzmir'deyim.
+1|Your English is really good!|İngilizcen gerçekten çok iyi!|I learned English at school and from movies.|İngilizceyi okulda ve filmlerden öğrendim.
+1|Thank you! I'm still learning, so be patient with me.|Teşekkürler! Hâlâ öğreniyorum, bana sabırlı ol.|You speak English quite well!|Oldukça iyi İngilizce konuşuyorsun!
+1|I was born and raised in Izmir.|İzmir'de doğup büyüdüm.|Are you from here?|Sen buralı mısın?
+1|What do you do?|Ne iş yapıyorsun?||
+1|What about you?|Peki ya sen?||
+1|Can I ask you something?|Sana bir şey sorabilir miyim?||
+1|It's really nice to talk to you.|Seninle konuşmak gerçekten çok güzel.||
+
+2|Have you been to Kemeraltı yet?|Kemeraltı'na gittin mi?|I want to see an old bazaar while I'm here.|Buradayken eski bir çarşı görmek istiyorum.
+2|The sunset at Kordon is beautiful.|Kordon'da gün batımı çok güzel.|Where can I watch the sunset?|Gün batımını nerede izleyebilirim?
+2|We can take the ferry to Karşıyaka.|Karşıyaka'ya vapurla gidebiliriz.|How can I get to the other side of the bay?|Körfezin karşı tarafına nasıl geçebilirim?
+2|You should try boyoz and gevrek for breakfast.|Kahvaltıda boyoz ve gevrek denemelisin.|What should I eat for breakfast in Izmir?|İzmir'de kahvaltıda ne yemeliyim?
+2|Alsancak is the best place to go out at night.|Akşam dışarı çıkmak için en iyi yer Alsancak.|Where do young people go out at night?|Gençler akşamları nereye çıkıyor?
+2|The Clock Tower is in Konak Square.|Saat Kulesi Konak Meydanı'nda.|Where is the famous clock tower?|Meşhur saat kulesi nerede?
+2|The view from Asansör is amazing.|Asansör'den manzara muhteşem.|I want to see the whole city from above.|Bütün şehri yukarıdan görmek istiyorum.
+2|Çeşme and Alaçatı are great in summer.|Çeşme ve Alaçatı yazın harika.|Which beach towns are near Izmir?|İzmir'e yakın hangi sahil kasabaları var?
+2|Ephesus is only an hour away.|Efes sadece bir saat uzaklıkta.|I'd love to see some ancient ruins.|Antik kalıntılar görmeyi çok isterim.
+2|Şirince is a cute little village.|Şirince şirin, küçük bir köy.|Is there a nice village we could visit?|Gezebileceğimiz güzel bir köy var mı?
+2|Yes, people in Izmir are very relaxed.|Evet, İzmirliler çok rahattır.|People here seem so chill.|Buradaki insanlar çok rahat görünüyor.
+2|In summer it gets really hot here.|Yazın burası çok sıcak oluyor.|What's the weather like in summer?|Yazın hava nasıl oluyor?
+2|I can show you around if you want.|İstersen sana etrafı gezdirebilirim.|I don't know the city very well yet.|Şehri henüz pek iyi bilmiyorum.
+2|Let's walk along the seaside.|Sahil boyunca yürüyelim.|It's such a nice evening!|Ne güzel bir akşam!
+
+3|What do you miss most about Germany?|Almanya'da en çok neyi özlüyorsun?|Sometimes I feel a bit homesick.|Bazen biraz memleketimi özlüyorum.
+3|Do you work or study here?|Burada çalışıyor musun, okuyor musun?|I'm staying in Izmir for a year.|İzmir'de bir yıl kalacağım.
+3|What do you study?|Ne okuyorsun?|I'm an Erasmus student at the university.|Üniversitede Erasmus öğrencisiyim.
+3|That sounds really interesting.|Kulağa çok ilginç geliyor.|I'm studying marine biology.|Deniz biyolojisi okuyorum.
+3|Do you have any brothers or sisters?|Kardeşin var mı?|My family lives in Hamburg.|Ailem Hamburg'da yaşıyor.
+3|I can teach you some Turkish.|Sana biraz Türkçe öğretebilirim.|I want to learn some Turkish words.|Biraz Türkçe kelime öğrenmek istiyorum.
+3|Is it very different from Germany?|Almanya'dan çok farklı mı?|Everything here is new for me.|Burada her şey benim için yeni.
+3|Here it's sunny almost every day!|Burada neredeyse her gün güneşli!|It's always raining in Berlin.|Berlin'de hep yağmur yağıyor.
+3|How long are you staying?|Ne kadar kalacaksın?|I don't want to leave Izmir!|İzmir'den ayrılmak istemiyorum!
+3|I've always wanted to visit Germany.|Hep Almanya'yı görmek istemişimdir.|Have you ever been to Germany?|Hiç Almanya'ya gittin mi?
+3|Tell me more about your city.|Bana şehrini biraz daha anlat.|I grew up in a small town near Munich.|Münih yakınlarında küçük bir kasabada büyüdüm.
+3|What do you usually do on weekends?|Hafta sonları genelde ne yaparsın?||
+
+4|What kind of music do you listen to?|Ne tür müzik dinlersin?|Music is a big part of my life.|Müzik hayatımın büyük bir parçası.
+4|Have you seen any good movies lately?|Son zamanlarda iyi bir film izledin mi?|I love going to the cinema.|Sinemaya gitmeyi çok seviyorum.
+4|Do you do any sports?|Spor yapıyor musun?|I try to stay active.|Hareketli kalmaya çalışıyorum.
+4|I love traveling too.|Ben de seyahat etmeyi çok severim.|Traveling is my biggest passion.|Seyahat etmek en büyük tutkum.
+4|Can you recommend a good series?|İyi bir dizi önerebilir misin?|I watch a lot of Netflix.|Çok Netflix izliyorum.
+4|You should try windsurfing in Alaçatı.|Alaçatı'da rüzgâr sörfü denemelisin.|I want to try a water sport.|Bir su sporu denemek istiyorum.
+4|I'm a big football fan.|Koyu bir futbol hayranıyım.|Do you watch football?|Futbol izler misin?
+4|Who is your favorite singer?|En sevdiğin şarkıcı kim?|I've been to so many concerts.|Bir sürü konsere gittim.
+4|I've never tried that, but I'd love to.|Onu hiç denemedim ama çok isterim.|Have you ever tried yoga?|Hiç yoga denedin mi?
+4|We have a lot in common!|Çok ortak noktamız var!||
+4|What do you like to do in your free time?|Boş zamanlarında ne yapmayı seversin?||
+4|Do you like dancing?|Dans etmeyi sever misin?||
+
+5|Have you tried Turkish coffee?|Türk kahvesini denedin mi?|I drink a lot of coffee.|Çok kahve içerim.
+5|Do you like spicy food?|Acı yemek sever misin?|I tried a pepper yesterday and it was so hot!|Dün bir biber denedim, çok acıydı!
+5|I know a great place for kumru.|Kumru için harika bir yer biliyorum.|What's a typical Izmir snack?|Tipik bir İzmir atıştırmalığı ne?
+5|Are you vegetarian?|Vejetaryen misin?|Can we go somewhere with lots of vegetables?|Bol sebzeli bir yere gidebilir miyiz?
+5|Let's have tea by the sea.|Deniz kenarında çay içelim.|I'd like to sit somewhere and relax.|Bir yerde oturup dinlenmek istiyorum.
+5|What's your favorite German food?|En sevdiğin Alman yemeği ne?|I really miss German bread.|Alman ekmeğini çok özledim.
+5|I'll pay this time.|Bu sefer ben ödeyeceğim.|Can we have the bill, please?|Hesabı alabilir miyiz lütfen?
+5|Enjoy your meal!|Afiyet olsun!|The food is here!|Yemek geldi!
+5|You have to try the seafood here.|Buradaki deniz ürünlerini mutlaka denemelisin.|I love fish.|Balığı çok severim.
+5|Do you want to get some ice cream?|Dondurma almak ister misin?|It's so hot today!|Bugün çok sıcak!
+5|This is delicious!|Bu çok lezzetli!|How is your food?|Yemeğin nasıl?
+5|Can you cook?|Yemek yapabiliyor musun?||
+
+6|Would you like to grab a coffee sometime?|Bir ara kahve içmek ister misin?|I don't know many people here yet.|Burada henüz pek kimseyi tanımıyorum.
+6|Are you free this weekend?|Bu hafta sonu boş musun?|We should hang out sometime!|Bir ara takılmalıyız!
+6|How about Saturday evening?|Cumartesi akşamına ne dersin?|When are you free?|Ne zaman boşsun?
+6|Let's meet at the Clock Tower at seven.|Saat yedide Saat Kulesi'nde buluşalım.|Where should we meet?|Nerede buluşalım?
+6|I'll pick you up.|Seni ben alırım.|How will I get there?|Oraya nasıl gideceğim?
+6|That sounds perfect!|Harika olur!|How about a walk by the sea on Sunday?|Pazar günü deniz kenarında yürüyüşe ne dersin?
+6|Can I get your number?|Numaranı alabilir miyim?|It was really nice talking to you.|Seninle konuşmak gerçekten güzeldi.
+6|Do you want to join us?|Bize katılmak ister misin?|What are you doing tonight?|Bu akşam ne yapıyorsun?
+6|No worries, maybe another time.|Sorun değil, belki başka zaman.|Sorry, I'm busy on Saturday.|Kusura bakma, cumartesi meşgulüm.
+6|I had a great time today.|Bugün çok güzel vakit geçirdim.|Thanks for showing me around!|Bana etrafı gezdirdiğin için teşekkürler!
+6|Text me when you get home.|Eve varınca bana mesaj at.|I should go home now, it's late.|Artık eve gitmeliyim, geç oldu.
+6|I'm running a bit late, sorry!|Biraz geç kalıyorum, kusura bakma!||
+
+7|I really like your style.|Tarzını çok beğendim.|Do you like my new jacket?|Yeni ceketimi beğendin mi?
+7|You're really fun to be with.|Seninle vakit geçirmek çok eğlenceli.|You always make me laugh!|Beni hep güldürüyorsun!
+7|I'm glad I met you.|Seninle tanıştığıma sevindim.|Izmir feels more like home now.|İzmir artık daha çok ev gibi geliyor.
+7|You look great tonight.|Bu akşam harika görünüyorsun.|Sorry it took me so long to get ready!|Kusura bakma, hazırlanmam çok uzun sürdü!
+7|I was thinking about you.|Seni düşünüyordum.|Why did you text me?|Neden bana mesaj attın?
+7|I'd love to see you again.|Seni tekrar görmeyi çok isterim.|Tonight was really nice.|Bu akşam gerçekten güzeldi.
+7|You're making me blush.|Yüzümü kızartıyorsun.|You're actually really cute.|Aslında çok tatlısın.
+7|Take your time, no pressure.|Acele etme, hiçbir baskı yok.|I'm not sure I'm ready for a date.|Buluşmaya hazır mıyım, emin değilim.
+7|You have a beautiful smile.|Çok güzel bir gülüşün var.||
+7|You have beautiful eyes.|Gözlerin çok güzel.||
+7|I can't stop smiling when I'm with you.|Seninleyken gülümsemeden duramıyorum.||
+7|Can I hold your hand?|Elini tutabilir miyim?||
+
+8|Sorry, could you say that again?|Pardon, tekrar söyler misin?|Did you understand what I said?|Ne dediğimi anladın mı?
+8|Could you speak a bit slower, please?|Biraz daha yavaş konuşabilir misin lütfen?|Sorry, I talk too fast when I'm excited!|Kusura bakma, heyecanlanınca çok hızlı konuşuyorum!
+8|What does that mean?|O ne demek?|That movie was so cringe!|O film çok cringe'di (utandırıcıydı)!
+8|Let me think for a second.|Bir saniye düşüneyim.|So, what do you think about it?|Peki, sen bu konuda ne düşünüyorsun?
+8|Can you correct me if I make a mistake?|Hata yaparsam beni düzeltir misin?|Don't worry about mistakes.|Hataları dert etme.
+8|Let me check Google Translate.|Google Translate'e bakayım.|What's "Erdbeere" in Turkish?|"Erdbeere" Türkçede ne demek?
+8|No problem, take your time.|Sorun değil, acele etme.|Sorry, my Turkish is really bad!|Kusura bakma, Türkçem çok kötü!
+8|What's the word for it in English?|İngilizcede bunun kelimesi ne?||
+8|I know what I want to say, but I can't find the words.|Ne demek istediğimi biliyorum ama kelimeleri bulamıyorum.||
+8|Did I say that right?|Doğru söyledim mi?||
+8|What I mean is, I really like it here.|Demek istediğim, burayı çok seviyorum.||
+
+9|Sounds good!|Olur, güzel!|Coffee at five?|Saat beşte kahve?
+9|Sorry for the late reply.|Geç cevap verdiğim için kusura bakma.|Hey, are you there?|Hey, orada mısın?
+9|Have a great day!|İyi günler, güzel bir gün geçir!|I'm off to work now.|Şimdi işe gidiyorum.
+9|Sweet dreams!|Tatlı rüyalar!|I'm going to bed, good night!|Yatıyorum, iyi geceler!
+9|Haha, that's hilarious!|Haha, çok komik!|Look at this cat video!|Şu kedi videosuna bak!
+9|Can I call you?|Seni arayabilir miyim?|Texting is so slow.|Mesajlaşmak çok yavaş.
+9|I'm on my way.|Yoldayım.|Where are you?|Neredesin?
+9|Let me know when you're free.|Boş olduğunda haber ver.|I'm a bit busy today.|Bugün biraz meşgulüm.
+9|Hope you feel better soon.|Umarım yakında iyileşirsin.|I have a cold today.|Bugün nezleyim.
+9|Did you get home safe?|Eve sağ salim vardın mı?|I'm home now, by the way.|Bu arada eve vardım.
+9|Good morning! Did you sleep well?|Günaydın! İyi uyudun mu?||
+9|What are you up to?|Ne yapıyorsun?||
+9|I miss you already!|Şimdiden özledim!||
+
+10|Really? Tell me more!|Gerçekten mi? Biraz daha anlat!|I once lived in Spain for a year.|Bir zamanlar bir yıl İspanya'da yaşadım.
+10|That's amazing, congratulations!|Bu harika, tebrikler!|I got the job!|İşi aldım!
+10|Oh no, I'm sorry to hear that.|Ah hayır, buna üzüldüm.|I lost my phone yesterday.|Dün telefonumu kaybettim.
+10|I totally agree.|Kesinlikle katılıyorum.|I think Izmir is the most beautiful city in Turkey.|Bence İzmir Türkiye'nin en güzel şehri.
+10|Good question! Let me think.|Güzel soru! Bir düşüneyim.|If you could live anywhere, where would you live?|Herhangi bir yerde yaşayabilseydin nerede yaşardın?
+10|Same here!|Ben de öyle!|I'm so tired today.|Bugün çok yorgunum.
+10|No way! Are you serious?|Yok artık! Ciddi misin?|I met a famous actor on the ferry!|Vapurda ünlü bir oyuncuyla tanıştım!
+10|Fair enough.|Mantıklı, haklısın.|I prefer staying home on rainy days.|Yağmurlu günlerde evde kalmayı tercih ederim.
+10|I know what you mean.|Ne demek istediğini anlıyorum.||
+10|By the way, what are you doing tomorrow?|Bu arada, yarın ne yapıyorsun?||
+10|What do you think?|Sen ne düşünüyorsun?||
+10|Anyway, how was your day?|Neyse, günün nasıldı?||

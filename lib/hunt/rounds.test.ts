@@ -78,3 +78,23 @@ describe("Kelime Avı turları (sunucu)", () => {
     expect(edatOf("look after")).toBeNull();
   });
 });
+
+describe("Sohbet bölümü", () => {
+  it("10 konu, her konuda cümle var; Cevap ver sorusu onun repliğini gösterip doğru cevabı ister", () => {
+    const s = rows.filter((r) => r[1] === "S");
+    expect(s.length).toBeGreaterThanOrEqual(100);
+    expect(new Set(s.map((r) => r[2])).size).toBe(10);
+    for (const mode of HUNT_MODES_FOR.S!) {
+      const qs = buildHuntRound(rows, { src: "S", unit: "all", mode, dir: "en" }, {}, rng());
+      expect(qs.length, mode).toBeGreaterThan(0);
+    }
+    const qs = buildHuntRound(rows, { src: "S", unit: "6", mode: "cumle", dir: "en" }, {}, rng());
+    for (const q of qs) {
+      const pub = q.public;
+      if (pub.kind !== "choice") throw new Error("choice bekleniyordu");
+      expect(pub.prompt).toMatch(/^She: ".+" You: _____$/);
+      expect(pub.options).toContain(q.answer);
+      expect(new Set(pub.options).size).toBe(4);
+    }
+  });
+});

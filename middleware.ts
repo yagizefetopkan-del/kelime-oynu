@@ -19,7 +19,8 @@ export function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     url.search = "";
-    url.searchParams.set("next", pathname);
+    // Sorgu da korunur: /kelime-avi?src=S gibi bağlantılar girişten sonra aynı yere döner
+    url.searchParams.set("next", pathname + request.nextUrl.search);
     return NextResponse.redirect(url);
   }
 

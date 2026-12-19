@@ -15,6 +15,9 @@ CEFR seviyeli (A1 → C1) İngilizce kelime ve kalıp öğrenme oyunu.
 - **Oyun modları:** Çoktan Seçmeli (EN→TR, TR→EN), Harf Dizme, Boşluk Doldur (örnek cümlede
   boşluk + Türkçe ipucu), Dinle-Yaz (tarayıcının sesiyle; ses yoksa Türkçesi gösterilir),
   Eşleştir, Kalıp Tamamla ve Tuzak Avı.
+- **İzmir'de Sohbet** (`/sohbet`): yabancı biriyle İngilizce konuşmak için 10 konuda ~125 hazır cümle
+  (`data/hunt/sohbet.txt`), sesli okuma, konuşma ipuçları ve İzmir'de buluşma fikirleri. Alıştırması Kelime
+  Avı'nın **Sohbet** bölümündedir (`/kelime-avi?src=S`); "Cevap ver" modu karşı tarafın repliğine uygun cevabı sorar.
 - **Kelime Avı** (`/kelime-avi`): serbest çalışma alanı, dört bölüm:
   - Kitap: Elementary ve Pre-Int wordlist'leri tek listede, ünite 1–21 (`data/hunt/book-words.json`);
   - En Sık 3000 kelime (100'lük dilimler, `data/hunt/top-*.txt`);

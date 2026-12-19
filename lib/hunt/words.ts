@@ -2,6 +2,7 @@
 //  B : kitap wordlist'i (Elementary + Pre-Intermediate tek listede), ünite 1–21
 //  F : en sık kullanılan 3000 kelime (bu proje için yazıldı), 100'lük dilimler
 //  K : kalıplar (data/hunt/patterns.txt + data/patterns.json), türe göre
+//  S : İzmir'de sohbet cümleleri, konulara göre (data/hunt/sohbet.txt)
 //  O : dünyaların A1–C1 kelimeleri (içerikten, sayfa açılınca)
 //
 // Her satır ortak içerikteki bir öğeye bağlıdır (itemId). Aynı kelime ana oyunda da
@@ -147,6 +148,38 @@ export function patternEntries(): PatternEntry[] {
   return out;
 }
 
+/** Sohbet konuları (data/hunt/sohbet.txt'deki konu numaraları). */
+export const SOHBET_TOPICS: { id: string; label: string; emoji: string; about: string }[] = [
+  { id: "1", label: "Tanışma ve ilk sohbet", emoji: "👋", about: "Selamlaşma, nereli olduğunu sorma, buzları kırma" },
+  { id: "2", label: "İzmir'i anlatma ve gezdirme", emoji: "🌅", about: "Kordon, Kemeraltı, Alsancak, Asansör, vapur, Çeşme, Efes" },
+  { id: "3", label: "Onu tanımak: Almanya, okul, aile", emoji: "🇩🇪", about: "Memleketi, ne yaptığı, neyi özlediği" },
+  { id: "4", label: "Hobiler, müzik, film", emoji: "🎧", about: "Ortak noktaları bulma" },
+  { id: "5", label: "Yemek ve kahve", emoji: "☕", about: "Kumru, boyoz, Türk kahvesi, hesap ödeme" },
+  { id: "6", label: "Buluşma teklif etme", emoji: "📅", about: "Kahveye çağırma, gün-saat-yer ayarlama, numara isteme" },
+  { id: "7", label: "Hafif flört ve iltifat", emoji: "😊", about: "Kibar iltifatlar, ilgini gösterme, baskı yapmama" },
+  { id: "8", label: "Dil bariyeri kurtarıcıları", emoji: "🛟", about: "Anlamadığında, kelime bulamadığında ne denir" },
+  { id: "9", label: "Mesajlaşma", emoji: "💬", about: "Günaydın, eve vardın mı, yoldayım" },
+  { id: "10", label: "Sohbeti sürdürme ve tepkiler", emoji: "🔁", about: "Gerçekten mi? Bu harika! Ben de öyle!" },
+];
+
+export type SohbetEntry = { topic: string; en: string; tr: string; herEn: string; herTr: string };
+
+/** Sohbet cümleleri: konu|EN|TR|onun repliği EN|repliğin TR */
+export function sohbetEntries(): SohbetEntry[] {
+  const seen = new Set<string>();
+  const out: SohbetEntry[] = [];
+  for (const l of lines("sohbet.txt")) {
+    const [topic, en, tr, herEn = "", herTr = ""] = l.split("|").map((s) => s.trim());
+    if (!topic || !en || !tr || seen.has(en.toLowerCase())) continue;
+    seen.add(en.toLowerCase());
+    out.push({ topic, en, tr, herEn, herTr });
+  }
+  return out;
+}
+
+/** "Cevap ver" sorusunun cümlesi: onun repliği + boşluğa gelecek senin cevabın. */
+export const sohbetExample = (e: SohbetEntry) => (e.herEn ? `She: "${e.herEn}" You: ${e.en}` : "");
+
 /** İçeriğe eklenecek Kelime Avı öğesi (ana oyunda aynısı yoksa). */
 export type HuntItemSeed = {
   id: string;
@@ -204,6 +237,25 @@ function buildStatic(): Static {
     });
   }
 
+  // Sohbet: konuşma cümleleri (cümle kalıbı öğesi; tekrar kutusu ve Günlük Tekrar ortak)
+  for (const e of sohbetEntries()) {
+    const itemId = patternItemId("s", e.en);
+    const exEn = sohbetExample(e);
+    const exTr = e.herTr ? `Onun dediği: ${e.herTr}` : "";
+    rows.push([`S-${slug(e.en)}`, "S", e.topic, e.en, "phrase", e.tr, exEn, exTr, [], itemId]);
+    seed({
+      id: itemId,
+      type: "sentence_pattern",
+      term: e.en,
+      meaningTr: e.tr,
+      pos: "phrase",
+      cefr: "A2",
+      exampleEn: exEn || null,
+      exampleTr: exTr || null,
+      distractors: null,
+    });
+  }
+
   const topUnits = Math.ceil(rows.filter((r) => r[1] === "F").length / TOP_UNIT);
   const sources: HuntSource[] = [
     {
@@ -222,6 +274,12 @@ function buildStatic(): Static {
       })),
     },
     { id: "K", name: "Kalıplar", short: "Kalıplar", units: Object.entries(PATTERN_KINDS).map(([id, label]) => ({ id, label })) },
+    {
+      id: "S",
+      name: "İzmir'de sohbet cümleleri",
+      short: "Sohbet",
+      units: SOHBET_TOPICS.map((t) => ({ id: t.id, label: `${t.emoji} ${t.label}` })),
+    },
   ];
   return { data: { sources, rows }, seeds: [...seeds.values()] };
 }

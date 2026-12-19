@@ -4,8 +4,8 @@ import { huntData, patternEntries, topWords, TOP_COUNT } from "./words";
 describe("Kelime Avı verisi", () => {
   const data = huntData();
 
-  it("dört kaynak var ve her satırın kaynağı/ünitesi tanımlı", () => {
-    expect(data.sources.map((s) => s.id)).toEqual(["B", "F", "K"]);
+  it("kaynaklar (Kitap, En Sık, Kalıplar, Sohbet) var ve her satırın kaynağı/ünitesi tanımlı", () => {
+    expect(data.sources.map((s) => s.id)).toEqual(["B", "F", "K", "S"]);
     for (const r of data.rows) {
       const src = data.sources.find((s) => s.id === r[1]);
       expect(src, r[0]).toBeTruthy();

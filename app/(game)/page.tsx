@@ -72,6 +72,21 @@ export default async function MapPage() {
       )}
 
       <Link
+        href="/sohbet"
+        className="flex items-center gap-4 rounded-2xl border-2 border-pink-300 bg-pink-50 p-4 transition hover:bg-pink-100 dark:border-pink-900 dark:bg-pink-950/30 dark:hover:bg-pink-950/60"
+      >
+        <span className="text-3xl">💬</span>
+        <span className="flex-1">
+          <span className="block font-bold">İzmir&apos;de Sohbet</span>
+          <span className="text-sm text-slate-600 dark:text-slate-400">
+            Yabancı biriyle İngilizce konuşmak için hazır cümleler: tanışma, İzmir&apos;i gezdirme, buluşma, hafif
+            flört, dil bariyeri. Dinle, alıştırma yap.
+          </span>
+        </span>
+        <span className="font-semibold text-pink-700 dark:text-pink-300">Aç →</span>
+      </Link>
+
+      <Link
         href="/kelime-avi"
         className="flex items-center gap-4 rounded-2xl border border-slate-200 p-4 transition hover:border-indigo-400 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-900"
       >

@@ -16,6 +16,7 @@ export const HUNT_MODES_FOR: Record<string, HuntMode[]> = {
   F: ["sec", "harf", "es", "kart", "yaz"],
   K: ["sec", "cumle", "es", "kart", "yaz"],
   O: ["sec", "harf", "cumle", "es", "kart", "yaz"],
+  S: ["sec", "cumle", "es", "kart", "yaz"],
 };
 export const HUNT_MODE_TITLES: Record<HuntMode, string> = {
   sec: "Seç",
@@ -303,7 +304,8 @@ export function huntQuestion(w: HuntWord, mode: Exclude<HuntMode, "es">, dir: "e
           kind: "choice",
           mode: "cloze",
           ref: w.id,
-          instruction: w.src === "K" ? "Boşluğa hangi kalıp gelir?" : "Boşluğa hangi kelime gelir?",
+          instruction:
+            w.src === "S" ? "Ne cevap verirsin?" : w.src === "K" ? "Boşluğa hangi kalıp gelir?" : "Boşluğa hangi kelime gelir?",
           prompt: sentence,
           speak: null,
           hint: w.exTr,

@@ -20,7 +20,7 @@ type Props = {
 /** Yüklenirken son açılan bölümün rengi görünsün (yeşilden renge sıçramasın). */
 function startBook(meta: unknown): string {
   const b = (meta as { s?: { book?: unknown } } | null)?.s?.book;
-  return typeof b === "string" && ["B", "F", "K", "O"].includes(b) ? b : "F";
+  return typeof b === "string" && ["B", "F", "K", "O", "S"].includes(b) ? b : "F";
 }
 
 export function HuntGame({ meta, boxes, player, gameSource, gameRows }: Props) {
@@ -82,6 +82,7 @@ export function HuntGame({ meta, boxes, player, gameSource, gameRows }: Props) {
             <button className="src" data-src="F" aria-pressed="true">En Sık 3000</button>
             <button className="src" data-src="K" aria-pressed="false">Kalıplar</button>
             <button className="src" data-src="O" aria-pressed="false">Dünyalar</button>
+            <button className="src" data-src="S" aria-pressed="false">💬 Sohbet</button>
           </div>
           <div className="ctl">
             <button className="pill" id="hpill" aria-label="Ünite seç">
